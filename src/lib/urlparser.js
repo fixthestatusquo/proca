@@ -13,7 +13,7 @@
         });
         */
 
-import { get } from "@lib/object";
+import { get as getPath } from "@lib/object";
 
 const filter = (query, allowlist = null, prefix = "") => {
   if (!allowlist) return query;
@@ -203,7 +203,7 @@ const tokenize = (str, values = {}) => {
     const lookup = branch => {
       const [root, ...path] = branch.split(".");
       if (!path.length || !(root in values)) return undefined;
-      return get(values[root], path.join("."));
+      return getPath(values[root], path.join("."));
     };
     const value = branches
       .map(lookup)
