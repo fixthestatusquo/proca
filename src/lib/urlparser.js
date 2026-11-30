@@ -13,6 +13,8 @@
         });
         */
 
+import { get } from "@lib/object";
+
 const filter = (query, allowlist = null, prefix = "") => {
   if (!allowlist) return query;
   const r = {};
@@ -192,6 +194,30 @@ const displayUrl = url => {
   return target.replace(/([?&])/g, "$1\u200B");
 };
 
+// replace {config.a.b}, {get.param} placeholders; {a.b || c.d} picks the first non-empty
+// unknown roots ({amount}, {email}, ...) are left alone for the caller to fill in
+const tokenize = (str, values = {}) => {
+  if (!str) return "";
+  return str.replace(/\{([^}]+)\}/g, (match, expr) => {
+    const branches = expr.split("||").map(b => b.trim());
+    const lookup = branch => {
+      const [root, ...path] = branch.split(".");
+      if (!path.length || !(root in values)) return undefined;
+      return get(values[root], path.join("."));
+    };
+    const value = branches
+      .map(lookup)
+      .find(v => v !== undefined && v !== null && v !== "");
+    if (value !== undefined) return String(value);
+    // a known root with no value resolves to empty, an unknown one is kept for the caller
+    const known = branches.some(b => {
+      const [root, ...path] = b.split(".");
+      return path.length && root in values;
+    });
+    return known ? "" : match;
+  });
+};
+
 const urlParser = { utm: utm, data: data, config: config };
-export { utm, data, step, config, isTest, create, parse, displayUrl };
+export { utm, data, step, config, isTest, create, parse, displayUrl, tokenize };
 export default urlParser;
