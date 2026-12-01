@@ -58,6 +58,7 @@
           "char": "n",
           "description": "name (technical short name, also called slug)",
           "name": "name",
+          "required": false,
           "hasDynamicHelp": false,
           "helpValue": "<the_short_name>",
           "multiple": false,
@@ -264,6 +265,7 @@
           "char": "n",
           "description": "name (technical short name, also called slug)",
           "name": "name",
+          "required": false,
           "hasDynamicHelp": false,
           "helpValue": "<campaign>",
           "multiple": false,
@@ -445,6 +447,7 @@
           "char": "n",
           "description": "name (technical short name, also called slug)",
           "name": "name",
+          "required": false,
           "hasDynamicHelp": false,
           "helpValue": "<campaign>",
           "multiple": false,
@@ -557,6 +560,7 @@
           "char": "n",
           "description": "name (technical short name, also called slug)",
           "name": "name",
+          "required": false,
           "hasDynamicHelp": false,
           "helpValue": "<the_short_name>",
           "multiple": false,
@@ -654,6 +658,7 @@
           "char": "n",
           "description": "name (technical short name, also called slug)",
           "name": "name",
+          "required": false,
           "hasDynamicHelp": false,
           "helpValue": "<widget>",
           "multiple": false,
@@ -761,6 +766,7 @@
           "char": "n",
           "description": "name (technical short name, also called slug)",
           "name": "name",
+          "required": false,
           "hasDynamicHelp": false,
           "helpValue": "<the_short_name>",
           "multiple": false,
@@ -862,6 +868,7 @@
           "char": "n",
           "description": "name (technical short name, also called slug)",
           "name": "name",
+          "required": false,
           "hasDynamicHelp": false,
           "helpValue": "<the_short_name>",
           "multiple": false,
@@ -959,6 +966,7 @@
           "char": "n",
           "description": "name (technical short name, also called slug)",
           "name": "name",
+          "required": false,
           "hasDynamicHelp": false,
           "helpValue": "<the_short_name>",
           "multiple": false,
@@ -1184,6 +1192,7 @@
           "char": "n",
           "description": "name (technical short name, also called slug)",
           "name": "name",
+          "required": false,
           "hasDynamicHelp": false,
           "helpValue": "<the_short_name>",
           "multiple": false,
@@ -1293,6 +1302,7 @@
           "char": "n",
           "description": "name (technical short name, also called slug)",
           "name": "name",
+          "required": false,
           "hasDynamicHelp": false,
           "helpValue": "<the_short_name>",
           "multiple": false,
@@ -1393,6 +1403,7 @@
           "char": "n",
           "description": "name (technical short name, also called slug)",
           "name": "name",
+          "required": false,
           "hasDynamicHelp": false,
           "helpValue": "<campaign>",
           "multiple": false,
@@ -1504,6 +1515,7 @@
           "char": "n",
           "description": "name (technical short name, also called slug)",
           "name": "name",
+          "required": false,
           "hasDynamicHelp": false,
           "helpValue": "<widget>",
           "multiple": false,
@@ -1549,6 +1561,1088 @@
         "locale",
         "widget",
         "read.mjs"
+      ]
+    },
+    "campaign:set": {
+      "aliases": [],
+      "args": {
+        "id_name_dxid": {
+          "description": "convenience, but try to use -i <id> or -x <dxid> or -n <name> instead",
+          "hidden": true,
+          "name": "id_name_dxid"
+        }
+      },
+      "description": "set a value in the config of a campaign",
+      "examples": [
+        "<%= config.bin %> <%= command.id %> climate-action --component=donation.external.query --value=xxxx",
+        "<%= config.bin %> <%= command.id %> climate-action --key=component.donation.external.query --value=xxxx"
+      ],
+      "flags": {
+        "json": {
+          "description": "Format output as json",
+          "exclusive": [
+            "csv",
+            "markdown"
+          ],
+          "helpGroup": "OUTPUT",
+          "name": "json",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "env": {
+          "description": "allow to switch between configurations (server or users)",
+          "name": "env",
+          "default": "default",
+          "hasDynamicHelp": false,
+          "multiple": false,
+          "type": "option"
+        },
+        "csv": {
+          "description": "Format output as csv",
+          "helpGroup": "OUTPUT",
+          "name": "csv",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "markdown": {
+          "description": "Format output as markdown table",
+          "helpGroup": "OUTPUT",
+          "name": "markdown",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "simplify": {
+          "description": "flatten and filter to output only the most important attributes, mostly relevant for json",
+          "helpGroup": "OUTPUT",
+          "name": "simplify",
+          "allowNo": true,
+          "type": "boolean"
+        },
+        "name": {
+          "char": "n",
+          "description": "name (technical short name, also called slug)",
+          "name": "name",
+          "required": false,
+          "hasDynamicHelp": false,
+          "helpValue": "<campaign>",
+          "multiple": false,
+          "type": "option"
+        },
+        "component": {
+          "description": "path in the config of the component (prefixed with component.)",
+          "exclusive": [
+            "key"
+          ],
+          "name": "component",
+          "hasDynamicHelp": false,
+          "helpValue": "<component.path>",
+          "multiple": false,
+          "type": "option"
+        },
+        "key": {
+          "description": "path in the config",
+          "exclusive": [
+            "component"
+          ],
+          "name": "key",
+          "hasDynamicHelp": false,
+          "helpValue": "<config.path>",
+          "multiple": false,
+          "type": "option"
+        },
+        "value": {
+          "description": "value to set",
+          "name": "value",
+          "required": true,
+          "hasDynamicHelp": false,
+          "multiple": false,
+          "type": "option"
+        }
+      },
+      "hasDynamicHelp": false,
+      "hiddenAliases": [],
+      "id": "campaign:set",
+      "pluginAlias": "@proca/widget",
+      "pluginName": "@proca/widget",
+      "pluginType": "core",
+      "strict": true,
+      "isESM": true,
+      "relativePath": [
+        "bin",
+        "commands",
+        "campaign",
+        "set.mjs"
+      ]
+    },
+    "campaign:widget:fetch": {
+      "aliases": [],
+      "args": {},
+      "description": "fetch all the widgets of all the campaigns of an organisation",
+      "examples": [
+        "$ proca-cli campaign widget fetch -o climate-action"
+      ],
+      "flags": {
+        "json": {
+          "description": "Format output as json",
+          "exclusive": [
+            "csv",
+            "markdown"
+          ],
+          "helpGroup": "OUTPUT",
+          "name": "json",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "env": {
+          "description": "allow to switch between configurations (server or users)",
+          "name": "env",
+          "default": "default",
+          "hasDynamicHelp": false,
+          "multiple": false,
+          "type": "option"
+        },
+        "csv": {
+          "description": "Format output as csv",
+          "helpGroup": "OUTPUT",
+          "name": "csv",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "markdown": {
+          "description": "Format output as markdown table",
+          "helpGroup": "OUTPUT",
+          "name": "markdown",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "simplify": {
+          "description": "flatten and filter to output only the most important attributes, mostly relevant for json",
+          "helpGroup": "OUTPUT",
+          "name": "simplify",
+          "allowNo": true,
+          "type": "boolean"
+        },
+        "org": {
+          "char": "o",
+          "description": "name of the organisation",
+          "name": "org",
+          "required": true,
+          "hasDynamicHelp": false,
+          "helpValue": "<organisation name>",
+          "multiple": false,
+          "type": "option"
+        }
+      },
+      "hasDynamicHelp": false,
+      "hiddenAliases": [],
+      "id": "campaign:widget:fetch",
+      "pluginAlias": "@proca/widget",
+      "pluginName": "@proca/widget",
+      "pluginType": "core",
+      "strict": true,
+      "enableJsonFlag": true,
+      "hooks": {},
+      "isESM": true,
+      "relativePath": [
+        "bin",
+        "commands",
+        "campaign",
+        "widget",
+        "fetch.mjs"
+      ]
+    },
+    "campaign:widget:push": {
+      "aliases": [],
+      "args": {},
+      "description": "push all the widgets of all the campaigns of an organisation",
+      "examples": [
+        "$ proca-cli campaign widget push -o climate-action"
+      ],
+      "flags": {
+        "json": {
+          "description": "Format output as json",
+          "exclusive": [
+            "csv",
+            "markdown"
+          ],
+          "helpGroup": "OUTPUT",
+          "name": "json",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "env": {
+          "description": "allow to switch between configurations (server or users)",
+          "name": "env",
+          "default": "default",
+          "hasDynamicHelp": false,
+          "multiple": false,
+          "type": "option"
+        },
+        "csv": {
+          "description": "Format output as csv",
+          "helpGroup": "OUTPUT",
+          "name": "csv",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "markdown": {
+          "description": "Format output as markdown table",
+          "helpGroup": "OUTPUT",
+          "name": "markdown",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "simplify": {
+          "description": "flatten and filter to output only the most important attributes, mostly relevant for json",
+          "helpGroup": "OUTPUT",
+          "name": "simplify",
+          "allowNo": true,
+          "type": "boolean"
+        },
+        "org": {
+          "char": "o",
+          "description": "name of the organisation",
+          "name": "org",
+          "required": true,
+          "hasDynamicHelp": false,
+          "helpValue": "<organisation name>",
+          "multiple": false,
+          "type": "option"
+        }
+      },
+      "hasDynamicHelp": false,
+      "hiddenAliases": [],
+      "id": "campaign:widget:push",
+      "pluginAlias": "@proca/widget",
+      "pluginName": "@proca/widget",
+      "pluginType": "core",
+      "strict": true,
+      "enableJsonFlag": true,
+      "hooks": {},
+      "isESM": true,
+      "relativePath": [
+        "bin",
+        "commands",
+        "campaign",
+        "widget",
+        "push.mjs"
+      ]
+    },
+    "org:campaign:pull": {
+      "aliases": [],
+      "args": {
+        "id_name_dxid": {
+          "description": "convenience, but try to use -i <id> or -x <dxid> or -n <name> instead",
+          "hidden": true,
+          "name": "id_name_dxid"
+        }
+      },
+      "description": "pull all the campaigns of an organisation",
+      "examples": [
+        "$ proca-cli org campaign pull -o climate-action"
+      ],
+      "flags": {
+        "json": {
+          "description": "Format output as json",
+          "exclusive": [
+            "csv",
+            "markdown"
+          ],
+          "helpGroup": "OUTPUT",
+          "name": "json",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "env": {
+          "description": "allow to switch between configurations (server or users)",
+          "name": "env",
+          "default": "default",
+          "hasDynamicHelp": false,
+          "multiple": false,
+          "type": "option"
+        },
+        "csv": {
+          "description": "Format output as csv",
+          "helpGroup": "OUTPUT",
+          "name": "csv",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "markdown": {
+          "description": "Format output as markdown table",
+          "helpGroup": "OUTPUT",
+          "name": "markdown",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "simplify": {
+          "description": "flatten and filter to output only the most important attributes, mostly relevant for json",
+          "helpGroup": "OUTPUT",
+          "name": "simplify",
+          "allowNo": true,
+          "type": "boolean"
+        },
+        "name": {
+          "char": "n",
+          "charAliases": [
+            "n",
+            "o"
+          ],
+          "description": "name (technical short name, also called slug)",
+          "name": "name",
+          "required": false,
+          "hasDynamicHelp": false,
+          "helpValue": "<organisation>",
+          "multiple": false,
+          "type": "option"
+        }
+      },
+      "hasDynamicHelp": false,
+      "hiddenAliases": [],
+      "id": "org:campaign:pull",
+      "pluginAlias": "@proca/widget",
+      "pluginName": "@proca/widget",
+      "pluginType": "core",
+      "strict": true,
+      "isESM": true,
+      "relativePath": [
+        "bin",
+        "commands",
+        "org",
+        "campaign",
+        "pull.mjs"
+      ]
+    },
+    "org:campaign:push": {
+      "aliases": [],
+      "args": {
+        "id_name_dxid": {
+          "description": "convenience, but try to use -i <id> or -x <dxid> or -n <name> instead",
+          "hidden": true,
+          "name": "id_name_dxid"
+        }
+      },
+      "description": "push all the campaigns of an organisation",
+      "examples": [
+        "$ proca-cli org campaign push -o climate-action"
+      ],
+      "flags": {
+        "json": {
+          "description": "Format output as json",
+          "exclusive": [
+            "csv",
+            "markdown"
+          ],
+          "helpGroup": "OUTPUT",
+          "name": "json",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "env": {
+          "description": "allow to switch between configurations (server or users)",
+          "name": "env",
+          "default": "default",
+          "hasDynamicHelp": false,
+          "multiple": false,
+          "type": "option"
+        },
+        "csv": {
+          "description": "Format output as csv",
+          "helpGroup": "OUTPUT",
+          "name": "csv",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "markdown": {
+          "description": "Format output as markdown table",
+          "helpGroup": "OUTPUT",
+          "name": "markdown",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "simplify": {
+          "description": "flatten and filter to output only the most important attributes, mostly relevant for json",
+          "helpGroup": "OUTPUT",
+          "name": "simplify",
+          "allowNo": true,
+          "type": "boolean"
+        },
+        "name": {
+          "char": "n",
+          "charAliases": [
+            "n",
+            "o"
+          ],
+          "description": "name (technical short name, also called slug)",
+          "name": "name",
+          "required": false,
+          "hasDynamicHelp": false,
+          "helpValue": "<organisation>",
+          "multiple": false,
+          "type": "option"
+        }
+      },
+      "hasDynamicHelp": false,
+      "hiddenAliases": [],
+      "id": "org:campaign:push",
+      "pluginAlias": "@proca/widget",
+      "pluginName": "@proca/widget",
+      "pluginType": "core",
+      "strict": true,
+      "isESM": true,
+      "relativePath": [
+        "bin",
+        "commands",
+        "org",
+        "campaign",
+        "push.mjs"
+      ]
+    },
+    "org:campaign:set": {
+      "aliases": [],
+      "args": {
+        "id_name_dxid": {
+          "description": "convenience, but try to use -i <id> or -x <dxid> or -n <name> instead",
+          "hidden": true,
+          "name": "id_name_dxid"
+        }
+      },
+      "description": "set a value in the config of all the campaigns of an organisation",
+      "examples": [
+        "<%= config.bin %> <%= command.id %> -o climate-action --component=donation.external.query --value=xxxx",
+        "<%= config.bin %> <%= command.id %> -o climate-action --key=component.donation.external.query --value=xxxx"
+      ],
+      "flags": {
+        "json": {
+          "description": "Format output as json",
+          "exclusive": [
+            "csv",
+            "markdown"
+          ],
+          "helpGroup": "OUTPUT",
+          "name": "json",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "env": {
+          "description": "allow to switch between configurations (server or users)",
+          "name": "env",
+          "default": "default",
+          "hasDynamicHelp": false,
+          "multiple": false,
+          "type": "option"
+        },
+        "csv": {
+          "description": "Format output as csv",
+          "helpGroup": "OUTPUT",
+          "name": "csv",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "markdown": {
+          "description": "Format output as markdown table",
+          "helpGroup": "OUTPUT",
+          "name": "markdown",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "simplify": {
+          "description": "flatten and filter to output only the most important attributes, mostly relevant for json",
+          "helpGroup": "OUTPUT",
+          "name": "simplify",
+          "allowNo": true,
+          "type": "boolean"
+        },
+        "name": {
+          "char": "n",
+          "charAliases": [
+            "n",
+            "o"
+          ],
+          "description": "name (technical short name, also called slug)",
+          "name": "name",
+          "required": false,
+          "hasDynamicHelp": false,
+          "helpValue": "<organisation>",
+          "multiple": false,
+          "type": "option"
+        },
+        "component": {
+          "description": "path in the config of the component (prefixed with component.)",
+          "exclusive": [
+            "key"
+          ],
+          "name": "component",
+          "hasDynamicHelp": false,
+          "helpValue": "<component.path>",
+          "multiple": false,
+          "type": "option"
+        },
+        "key": {
+          "description": "path in the config",
+          "exclusive": [
+            "component"
+          ],
+          "name": "key",
+          "hasDynamicHelp": false,
+          "helpValue": "<config.path>",
+          "multiple": false,
+          "type": "option"
+        },
+        "value": {
+          "description": "value to set",
+          "name": "value",
+          "required": true,
+          "hasDynamicHelp": false,
+          "multiple": false,
+          "type": "option"
+        }
+      },
+      "hasDynamicHelp": false,
+      "hiddenAliases": [],
+      "id": "org:campaign:set",
+      "pluginAlias": "@proca/widget",
+      "pluginName": "@proca/widget",
+      "pluginType": "core",
+      "strict": true,
+      "isESM": true,
+      "relativePath": [
+        "bin",
+        "commands",
+        "org",
+        "campaign",
+        "set.mjs"
+      ]
+    },
+    "org:set": {
+      "aliases": [],
+      "args": {
+        "id_name_dxid": {
+          "description": "convenience, but try to use -i <id> or -x <dxid> or -n <name> instead",
+          "hidden": true,
+          "name": "id_name_dxid"
+        }
+      },
+      "description": "set a value in the config of an organisation",
+      "examples": [
+        "<%= config.bin %> <%= command.id %> -o climate-action --component=register --value=true",
+        "<%= config.bin %> <%= command.id %> -o climate-action --key=component.register --value=true"
+      ],
+      "flags": {
+        "json": {
+          "description": "Format output as json",
+          "exclusive": [
+            "csv",
+            "markdown"
+          ],
+          "helpGroup": "OUTPUT",
+          "name": "json",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "env": {
+          "description": "allow to switch between configurations (server or users)",
+          "name": "env",
+          "default": "default",
+          "hasDynamicHelp": false,
+          "multiple": false,
+          "type": "option"
+        },
+        "csv": {
+          "description": "Format output as csv",
+          "helpGroup": "OUTPUT",
+          "name": "csv",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "markdown": {
+          "description": "Format output as markdown table",
+          "helpGroup": "OUTPUT",
+          "name": "markdown",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "simplify": {
+          "description": "flatten and filter to output only the most important attributes, mostly relevant for json",
+          "helpGroup": "OUTPUT",
+          "name": "simplify",
+          "allowNo": true,
+          "type": "boolean"
+        },
+        "name": {
+          "char": "n",
+          "charAliases": [
+            "n",
+            "o"
+          ],
+          "description": "name (technical short name, also called slug)",
+          "name": "name",
+          "required": false,
+          "hasDynamicHelp": false,
+          "helpValue": "<organisation>",
+          "multiple": false,
+          "type": "option"
+        },
+        "component": {
+          "description": "path in the config of the component (prefixed with component.)",
+          "exclusive": [
+            "key"
+          ],
+          "name": "component",
+          "hasDynamicHelp": false,
+          "helpValue": "<component.path>",
+          "multiple": false,
+          "type": "option"
+        },
+        "key": {
+          "description": "path in the config",
+          "exclusive": [
+            "component"
+          ],
+          "name": "key",
+          "hasDynamicHelp": false,
+          "helpValue": "<config.path>",
+          "multiple": false,
+          "type": "option"
+        },
+        "value": {
+          "description": "value to set",
+          "name": "value",
+          "required": true,
+          "hasDynamicHelp": false,
+          "multiple": false,
+          "type": "option"
+        }
+      },
+      "hasDynamicHelp": false,
+      "hiddenAliases": [],
+      "id": "org:set",
+      "pluginAlias": "@proca/widget",
+      "pluginName": "@proca/widget",
+      "pluginType": "core",
+      "strict": true,
+      "isESM": true,
+      "relativePath": [
+        "bin",
+        "commands",
+        "org",
+        "set.mjs"
+      ]
+    },
+    "org:widget:pull": {
+      "aliases": [],
+      "args": {
+        "id_name_dxid": {
+          "description": "convenience, but try to use -i <id> or -x <dxid> or -n <name> instead",
+          "hidden": true,
+          "name": "id_name_dxid"
+        }
+      },
+      "description": "pull all the widgets of an organisation",
+      "examples": [
+        "$ proca-cli org widget pull -o climate-action"
+      ],
+      "flags": {
+        "json": {
+          "description": "Format output as json",
+          "exclusive": [
+            "csv",
+            "markdown"
+          ],
+          "helpGroup": "OUTPUT",
+          "name": "json",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "env": {
+          "description": "allow to switch between configurations (server or users)",
+          "name": "env",
+          "default": "default",
+          "hasDynamicHelp": false,
+          "multiple": false,
+          "type": "option"
+        },
+        "csv": {
+          "description": "Format output as csv",
+          "helpGroup": "OUTPUT",
+          "name": "csv",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "markdown": {
+          "description": "Format output as markdown table",
+          "helpGroup": "OUTPUT",
+          "name": "markdown",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "simplify": {
+          "description": "flatten and filter to output only the most important attributes, mostly relevant for json",
+          "helpGroup": "OUTPUT",
+          "name": "simplify",
+          "allowNo": true,
+          "type": "boolean"
+        },
+        "name": {
+          "char": "n",
+          "charAliases": [
+            "n",
+            "o"
+          ],
+          "description": "name (technical short name, also called slug)",
+          "name": "name",
+          "required": false,
+          "hasDynamicHelp": false,
+          "helpValue": "<organisation>",
+          "multiple": false,
+          "type": "option"
+        }
+      },
+      "hasDynamicHelp": false,
+      "hiddenAliases": [],
+      "id": "org:widget:pull",
+      "pluginAlias": "@proca/widget",
+      "pluginName": "@proca/widget",
+      "pluginType": "core",
+      "strict": true,
+      "isESM": true,
+      "relativePath": [
+        "bin",
+        "commands",
+        "org",
+        "widget",
+        "pull.mjs"
+      ]
+    },
+    "org:widget:rebuild": {
+      "aliases": [],
+      "args": {
+        "id_name_dxid": {
+          "description": "convenience, but try to use -i <id> or -x <dxid> or -n <name> instead",
+          "hidden": true,
+          "name": "id_name_dxid"
+        }
+      },
+      "description": "(re)build all the widgets of all the campaigns of an organisation",
+      "examples": [
+        "$ proca-cli org widget rebuild -o climate-action"
+      ],
+      "flags": {
+        "json": {
+          "description": "Format output as json",
+          "exclusive": [
+            "csv",
+            "markdown"
+          ],
+          "helpGroup": "OUTPUT",
+          "name": "json",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "env": {
+          "description": "allow to switch between configurations (server or users)",
+          "name": "env",
+          "default": "default",
+          "hasDynamicHelp": false,
+          "multiple": false,
+          "type": "option"
+        },
+        "csv": {
+          "description": "Format output as csv",
+          "helpGroup": "OUTPUT",
+          "name": "csv",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "markdown": {
+          "description": "Format output as markdown table",
+          "helpGroup": "OUTPUT",
+          "name": "markdown",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "simplify": {
+          "description": "flatten and filter to output only the most important attributes, mostly relevant for json",
+          "helpGroup": "OUTPUT",
+          "name": "simplify",
+          "allowNo": true,
+          "type": "boolean"
+        },
+        "name": {
+          "char": "n",
+          "charAliases": [
+            "n",
+            "o"
+          ],
+          "description": "name (technical short name, also called slug)",
+          "name": "name",
+          "required": false,
+          "hasDynamicHelp": false,
+          "helpValue": "<organisation>",
+          "multiple": false,
+          "type": "option"
+        }
+      },
+      "hasDynamicHelp": false,
+      "hiddenAliases": [],
+      "id": "org:widget:rebuild",
+      "pluginAlias": "@proca/widget",
+      "pluginName": "@proca/widget",
+      "pluginType": "core",
+      "strict": true,
+      "isESM": true,
+      "relativePath": [
+        "bin",
+        "commands",
+        "org",
+        "widget",
+        "rebuild.mjs"
+      ]
+    },
+    "org:widget:set": {
+      "aliases": [],
+      "args": {
+        "id_name_dxid": {
+          "description": "convenience, but try to use -i <id> or -x <dxid> or -n <name> instead",
+          "hidden": true,
+          "name": "id_name_dxid"
+        }
+      },
+      "description": "set a value in the config of all the widgets of an organisation",
+      "examples": [
+        "<%= config.bin %> <%= command.id %> -o climate-action --component=donation.external.query --value=xxxx",
+        "<%= config.bin %> <%= command.id %> -o climate-action --key=component.donation.external.query --value=xxxx"
+      ],
+      "flags": {
+        "json": {
+          "description": "Format output as json",
+          "exclusive": [
+            "csv",
+            "markdown"
+          ],
+          "helpGroup": "OUTPUT",
+          "name": "json",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "env": {
+          "description": "allow to switch between configurations (server or users)",
+          "name": "env",
+          "default": "default",
+          "hasDynamicHelp": false,
+          "multiple": false,
+          "type": "option"
+        },
+        "csv": {
+          "description": "Format output as csv",
+          "helpGroup": "OUTPUT",
+          "name": "csv",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "markdown": {
+          "description": "Format output as markdown table",
+          "helpGroup": "OUTPUT",
+          "name": "markdown",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "simplify": {
+          "description": "flatten and filter to output only the most important attributes, mostly relevant for json",
+          "helpGroup": "OUTPUT",
+          "name": "simplify",
+          "allowNo": true,
+          "type": "boolean"
+        },
+        "name": {
+          "char": "n",
+          "charAliases": [
+            "n",
+            "o"
+          ],
+          "description": "name (technical short name, also called slug)",
+          "name": "name",
+          "required": false,
+          "hasDynamicHelp": false,
+          "helpValue": "<organisation>",
+          "multiple": false,
+          "type": "option"
+        },
+        "component": {
+          "description": "path in the config of the component (prefixed with component.)",
+          "exclusive": [
+            "key"
+          ],
+          "name": "component",
+          "hasDynamicHelp": false,
+          "helpValue": "<component.path>",
+          "multiple": false,
+          "type": "option"
+        },
+        "key": {
+          "description": "path in the config",
+          "exclusive": [
+            "component"
+          ],
+          "name": "key",
+          "hasDynamicHelp": false,
+          "helpValue": "<config.path>",
+          "multiple": false,
+          "type": "option"
+        },
+        "value": {
+          "description": "value to set",
+          "name": "value",
+          "required": true,
+          "hasDynamicHelp": false,
+          "multiple": false,
+          "type": "option"
+        }
+      },
+      "hasDynamicHelp": false,
+      "hiddenAliases": [],
+      "id": "org:widget:set",
+      "pluginAlias": "@proca/widget",
+      "pluginName": "@proca/widget",
+      "pluginType": "core",
+      "strict": true,
+      "isESM": true,
+      "relativePath": [
+        "bin",
+        "commands",
+        "org",
+        "widget",
+        "set.mjs"
+      ]
+    },
+    "widget:set": {
+      "aliases": [],
+      "args": {
+        "id_name_dxid": {
+          "description": "convenience, but try to use -i <id> or -x <dxid> or -n <name> instead",
+          "hidden": true,
+          "name": "id_name_dxid"
+        }
+      },
+      "description": "set a value in the config of a widget",
+      "examples": [
+        "<%= config.bin %> <%= command.id %> -i 42 --component=donation.external.query --value=xxxx",
+        "<%= config.bin %> <%= command.id %> -i 42 --key=component.donation.external.query --value=xxxx"
+      ],
+      "flags": {
+        "json": {
+          "description": "Format output as json",
+          "exclusive": [
+            "csv",
+            "markdown"
+          ],
+          "helpGroup": "OUTPUT",
+          "name": "json",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "env": {
+          "description": "allow to switch between configurations (server or users)",
+          "name": "env",
+          "default": "default",
+          "hasDynamicHelp": false,
+          "multiple": false,
+          "type": "option"
+        },
+        "csv": {
+          "description": "Format output as csv",
+          "helpGroup": "OUTPUT",
+          "name": "csv",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "markdown": {
+          "description": "Format output as markdown table",
+          "helpGroup": "OUTPUT",
+          "name": "markdown",
+          "allowNo": false,
+          "type": "boolean"
+        },
+        "simplify": {
+          "description": "flatten and filter to output only the most important attributes, mostly relevant for json",
+          "helpGroup": "OUTPUT",
+          "name": "simplify",
+          "allowNo": true,
+          "type": "boolean"
+        },
+        "name": {
+          "char": "n",
+          "description": "name (technical short name, also called slug)",
+          "name": "name",
+          "required": false,
+          "hasDynamicHelp": false,
+          "helpValue": "<widget>",
+          "multiple": false,
+          "type": "option"
+        },
+        "id": {
+          "char": "i",
+          "exclusive": [
+            "name",
+            "dxid"
+          ],
+          "name": "id",
+          "hasDynamicHelp": false,
+          "multiple": false,
+          "type": "option"
+        },
+        "dxid": {
+          "char": "x",
+          "description": "dxid",
+          "name": "dxid",
+          "hasDynamicHelp": false,
+          "multiple": false,
+          "type": "option"
+        },
+        "component": {
+          "description": "path in the config of the component (prefixed with component.)",
+          "exclusive": [
+            "key"
+          ],
+          "name": "component",
+          "hasDynamicHelp": false,
+          "helpValue": "<component.path>",
+          "multiple": false,
+          "type": "option"
+        },
+        "key": {
+          "description": "path in the config",
+          "exclusive": [
+            "component"
+          ],
+          "name": "key",
+          "hasDynamicHelp": false,
+          "helpValue": "<config.path>",
+          "multiple": false,
+          "type": "option"
+        },
+        "value": {
+          "description": "value to set",
+          "name": "value",
+          "required": true,
+          "hasDynamicHelp": false,
+          "multiple": false,
+          "type": "option"
+        }
+      },
+      "hasDynamicHelp": false,
+      "hiddenAliases": [],
+      "id": "widget:set",
+      "pluginAlias": "@proca/widget",
+      "pluginName": "@proca/widget",
+      "pluginType": "core",
+      "strict": true,
+      "isESM": true,
+      "relativePath": [
+        "bin",
+        "commands",
+        "widget",
+        "set.mjs"
       ]
     }
   },
