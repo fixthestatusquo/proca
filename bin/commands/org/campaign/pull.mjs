@@ -1,0 +1,30 @@
+import { getCampaignList } from "proca/src/commands/campaign/list.mjs";
+import Command from "../../../builderCommand.mjs";
+import { pullCampaign } from "../../../campaign.js";
+
+export default class OrgCampaignPull extends Command {
+  static description = "pull all the campaigns of an organisation";
+
+  static examples = ["$ proca-cli org campaign pull -o climate-action"];
+
+  static args = this.multiid();
+
+  static flags = {
+    ...this.flagify({ multiid: false, name: "organisation", char: "o" }),
+  };
+
+  pull = async props => {
+    const campaigns = await getCampaignList(props.name);
+    const result = [];
+    for (const campaign of campaigns) {
+      // do not process all campaigns in parallel but in sequence
+      result.push(await pullCampaign(campaign.name));
+    }
+    return result;
+  };
+
+  async run() {
+    const { flags } = await this.parse();
+    return this.output(await this.pull(flags));
+  }
+}
