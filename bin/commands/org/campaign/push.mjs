@@ -17,6 +17,8 @@ export default class OrgCampaignPush extends Command {
     const campaigns = await getCampaignList(props.name);
     const result = [];
     for (const campaign of campaigns) {
+      // only the campaigns led by this organisation
+      if (campaign.org?.name !== props.name) continue;
       // do not process all campaigns in parallel but in sequence
       result.push(await pushCampaign(campaign.name));
     }
