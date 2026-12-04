@@ -35,7 +35,8 @@
     "loading": "AI at work",
     "check": "An AI wrote this message, we encourage you to read and customise it to maximise its impact",
     "another": "Generate another",
-    "too_long": "{{count}}/{{max}} characters, please shorten your text"
+    "too_long": "Your text is too long ({{count}}/{{max}}), please shorten it",
+    "wait": "Please wait until the AI has finished writing"
   },
   "submit": "Submit",
   "survey": "Survey",

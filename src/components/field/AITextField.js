@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 import { useTranslation } from "react-i18next";
 import { useCampaignConfig } from "@hooks/useConfig";
@@ -11,8 +11,14 @@ import Alert from "@material-ui/lab/Alert";
 import dispatch from "@lib/event";
 import { makeStyles } from "@material-ui/core/styles";
 
+// length as EUSurvey might count it, the strictest version: UTF-8 bytes (ä, é, č... are 2 bytes)
+// with every line break as \r\n (2 bytes), the way the browser submits a textarea
+const encoder = new TextEncoder();
+export const surveyLength = value =>
+  encoder.encode((value || "").replace(/\r?\n/g, "\r\n")).length;
+
 const useStyles = makeStyles({
-    alertStack: {
+  alertStack: {
     "& .proca-MuiAlert-action": {
       alignItems: "flex-start",
       paddingTop: 4,
@@ -71,7 +77,13 @@ const Comment = ({
   const fetchPrompted = config.component.message?.prompted || false;
   const [state, setState] = useState("untouched"); //untouched->loading->loaded
   const isLoading = state === "loading";
+  // refs, because validate and the stream loop need the current value, not the one of their render
+  const loadingRef = useRef(false);
+  const abortRef = useRef(null);
   const { t } = useTranslation();
+
+  // stop the stream if the field leaves the screen, so it can't keep writing
+  useEffect(() => () => abortRef.current?.abort(), []);
 
   if (!name) name = "comment";
   if (!label) label = t(name);
@@ -80,6 +92,10 @@ const Comment = ({
     return await fetchData();
   };
   const fetchData = async () => {
+    abortRef.current?.abort();
+    const controller = new AbortController();
+    abortRef.current = controller;
+    loadingRef.current = true;
     setState("loading");
     const formData = form.getValues();
     const data = {
@@ -118,6 +134,7 @@ const Comment = ({
             "Content-Type": "application/json",
           },
           body: JSON.stringify(data),
+          signal: controller.signal,
         }
       );
       if (!response.ok) {
@@ -132,13 +149,13 @@ const Comment = ({
         const data = await response.json();
         const d = data.response;
         form.setValue(name, d);
-        if (d.length > maxLength) {
-          console.log(`${d.length}/${maxLength}`);
+        if (surveyLength(d) > maxLength) {
           form.setError(name, {
             type: "length",
-            message: `${d.length}/${maxLength}`,
+            message: `${surveyLength(d)}/${maxLength}`,
           });
         }
+        loadingRef.current = false;
         setState("loaded");
         return;
       }
@@ -172,11 +189,12 @@ const Comment = ({
               aggregatedResponse += data.response || "";
             }
             form.setValue(name, aggregatedResponse);
-            if (aggregatedResponse.length > maxLength) {
-              console.log(`${aggregatedResponse.length}/${maxLength}`);
+            const length = surveyLength(aggregatedResponse);
+            if (length > maxLength) {
+              console.log(`${length}/${maxLength}`);
               form.setError(name, {
                 type: "length",
-                message: `${aggregatedResponse.length}/${maxLength}`,
+                message: `${length}/${maxLength}`,
               });
             }
           } catch (e) {
@@ -185,8 +203,11 @@ const Comment = ({
         }
       }
 
+      loadingRef.current = false;
       setState("loaded");
     } catch (error) {
+      loadingRef.current = false;
+      if (error.name === "AbortError") return; // unmounted or regenerated, nothing to update
       console.error("Fetch error:", error);
       form.setValue(name, "Failed to load the message");
       setState("error");
@@ -199,9 +220,10 @@ const Comment = ({
   const fieldError = form.formState.errors[name];
 
   // we need this to keep track of character number while editing the message
+  // and once the AI has finished, so a "please wait" error is replaced by the real check
   useEffect(() => {
     if (form.formState.errors[name]) form.trigger(name);
-  }, [text]);
+  }, [text, state]);
 
   return (
     <>
@@ -226,20 +248,27 @@ const Comment = ({
           onKeyDown={() => setState("modified")}
           maxLength={maxLength}
           // blocks next/submit: html maxlength doesn't apply to text set by code (defaults, AI)
-          validate={value =>
-            !maxLength ||
-            (value || "").length <= maxLength ||
-            t("ai.too_long", {
-              count: (value || "").length,
+          validate={value => {
+            // the AI is writing, no validation yet
+            if (loadingRef.current)
+              return t(
+                "ai.wait",
+                "Please wait until the AI has finished writing"
+              );
+            if (!maxLength || surveyLength(value) <= maxLength) return true;
+            return t("ai.too_long", {
+              count: surveyLength(value),
               max: maxLength,
               defaultValue:
-                "{{count}}/{{max}} characters, please shorten your text",
-            })
-          }
-          error={!!fieldError || text?.length > maxLength}
+                "Your text is too long ({{count}}/{{max}}), please shorten it",
+            });
+          }}
+          error={!!fieldError || surveyLength(text) > maxLength}
           helperText={
             fieldError?.message ||
-            (text?.length > maxLength ? `${text.length}/${maxLength}` : help)
+            (surveyLength(text) > maxLength
+              ? `${surveyLength(text)}/${maxLength}`
+              : help)
           }
         />
       </Grid>

@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import useData from "@hooks/useData";
 import Register from "@components/Register";
 import { useCampaignConfig, useSetActionType } from "@hooks/useConfig";
@@ -7,6 +7,7 @@ import { Stepper, Step, StepButton } from "@material-ui/core";
 
 import SurveyStep from "@components/survey/Questions";
 import Country from "@components/field/Country";
+import { surveyLength } from "@components/field/AITextField";
 import useConsultJson from "@components/survey/useQuestions";
 import { useTranslation } from "react-i18next";
 
@@ -45,6 +46,7 @@ const Consultation = props => {
   const { t } = useTranslation();
   const steps = [t("survey", "Survey"), t("submit", "Submit")];
   const [activeStep, setActiveStep] = useState(0);
+  const [revalidate, setRevalidate] = useState(false);
   const [data] = useData();
   useSetActionType("consultation");
   const config = useCampaignConfig();
@@ -81,9 +83,32 @@ const Consultation = props => {
     }),
   });
 
+  // last check before sending: a text can change after the survey step was validated
+  // (eg. an AI answer still streaming), and EUSurvey rejects anything over maxCharacters
   const prepareData = data => {
+    const tooLong = (questions || []).find(q => {
+      const value = data[q.attributeName || String(q.id)];
+      return (
+        q.type === "AIAssistedQuestion" && // the only field whose validation counts like EUSurvey
+        q.maxCharacters &&
+        typeof value === "string" &&
+        surveyLength(value) > q.maxCharacters
+      );
+    });
+    if (tooLong) {
+      console.error("too long answer", tooLong.id);
+      setActiveStep(0);
+      setRevalidate(true); // show the error once the survey step is displayed again
+      return false;
+    }
     return data;
   };
+
+  useEffect(() => {
+    if (!revalidate || activeStep !== 0) return;
+    setRevalidate(false);
+    validateAndFocus(form);
+  }, [revalidate, activeStep, form]);
 
   // @ivana, not used const isValid = Object.keys(form.formState.errors).length === 0;
 
