@@ -36,7 +36,8 @@
     "check": "An AI wrote this message, we encourage you to read and customise it to maximise its impact",
     "another": "Generate another",
     "too_long": "Your text is too long ({{count}}/{{max}}), please shorten it",
-    "wait": "Please wait until the AI has finished writing"
+    "wait": "Please wait until the AI has finished writing",
+    "error": "The AI couldn't write the message, please try again or write it yourself"
   },
   "submit": "Submit",
   "survey": "Survey",

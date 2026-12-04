@@ -91,13 +91,23 @@ const Comment = ({
     form.setValue("comment", "");
     return await fetchData();
   };
+  // stop the AI when the supporter starts typing
+  const stopAI = () => {
+    abortRef.current?.abort();
+    abortRef.current = null;
+    loadingRef.current = false;
+  };
+
   const fetchData = async () => {
     abortRef.current?.abort();
     const controller = new AbortController();
     abortRef.current = controller;
+    // a generation that was replaced by a newer one (regenerate) or stopped must not touch the state
+    const isCurrent = () => abortRef.current === controller;
     loadingRef.current = true;
     setState("loading");
     const formData = form.getValues();
+    const previous = formData[name] || ""; // restored if the AI fails
     const data = {
       firstname: formData.firstname,
       lang: config.lang,
@@ -115,8 +125,8 @@ const Comment = ({
         data[d] = formData[d];
       });
     }
-    if (formData[name].length < 200) {
-      data[name] = formData[name];
+    if (previous.length < 200) {
+      data[name] = previous;
     } else {
       data[name] = "";
     }
@@ -168,6 +178,7 @@ const Comment = ({
       while (true) {
         const { done, value } = await reader.read();
         if (done) break;
+        if (!isCurrent()) return; // stopped (eg. the supporter started typing)
         buffer += decoder.decode(value, { stream: true });
 
         // Process each complete line
@@ -203,13 +214,18 @@ const Comment = ({
         }
       }
 
+      if (!isCurrent()) return;
       loadingRef.current = false;
       setState("loaded");
     } catch (error) {
+      // stopped on purpose (unmounted, regenerated, the supporter typing): nothing to update
+      if (controller.signal.aborted || !isCurrent()) return;
+      console.error("AI error:", error);
       loadingRef.current = false;
-      if (error.name === "AbortError") return; // unmounted or regenerated, nothing to update
-      console.error("Fetch error:", error);
-      form.setValue(name, "Failed to load the message");
+      abortRef.current = null;
+      // the AI failed (not stopped by the supporter): put back what was there before,
+      // rather than an error message or the part of the AI text received before the failure
+      form.setValue(name, previous);
       setState("error");
     }
   };
@@ -245,7 +261,14 @@ const Comment = ({
           required={required}
           label={labelInside ? label : ""}
           maxRows="10"
-          onKeyDown={() => setState("modified")}
+          onKeyDown={e => {
+            // typing while the AI writes: the supporter takes over, the AI stops
+            const editing =
+              e.key.length === 1 ||
+              ["Backspace", "Delete", "Enter"].includes(e.key);
+            if (loadingRef.current && editing) stopAI();
+            setState("modified");
+          }}
           maxLength={maxLength}
           // blocks next/submit: html maxlength doesn't apply to text set by code (defaults, AI)
           validate={value => {
@@ -276,7 +299,7 @@ const Comment = ({
         {/* before generation: the tip with the button, replaced by AINotice once loaded */}
         {state !== "loaded" && (
           <Alert
-            severity="info"
+            severity={state === "error" ? "error" : "info"}
             classes={{ root: classes.alertStack }}
             action={
               <Button
@@ -300,9 +323,14 @@ const Comment = ({
               </Button>
             }
           >
-            {t("ai.tip", {
-              button: t("ai.button", "Help me write it"),
-            })}
+            {state === "error"
+              ? t(
+                  "ai.error",
+                  "The AI couldn't write the message, please try again or write it yourself"
+                )
+              : t("ai.tip", {
+                  button: t("ai.button", "Help me write it"),
+                })}
           </Alert>
         )}
         <AINotice state={state} regenerate={regenerate} />
