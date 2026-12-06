@@ -38,7 +38,7 @@
     "too_long": "Your text is too long ({{count}}/{{max}}), please shorten it",
     "wait": "Please wait until the AI has finished writing",
     "error": "The AI couldn't write the message, please try again or write it yourself",
-    "emoji": "Please remove the emojis, they can't be submitted"
+    "emoji": "Emojis can't be submitted. Remove them to continue."
   },
   "submit": "Submit",
   "survey": "Survey",

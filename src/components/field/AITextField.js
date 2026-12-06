@@ -288,7 +288,7 @@ const Comment = ({
             if (checkEmoji && hasEmoji(value))
               return t(
                 "ai.emoji",
-                "Please remove the emojis, they can't be submitted"
+                "Emojis can't be submitted. Remove them to continue."
               );
             if (!maxLength || surveyLength(value) <= maxLength) return true;
             return t("ai.too_long", {
