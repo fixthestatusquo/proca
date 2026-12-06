@@ -57,6 +57,9 @@ const TextFieldProca = props => {
       dom.setCustomValidity("");
     }
     dom.checkValidity();
+    // html5 required accepts an answer made only of spaces, we do not
+    if (dom.required && dom.value && !dom.value.trim())
+      return t("required field");
     if (dom.validity.valid) {
       clearErrors(name); // synchronise the status to material-ui
       return true;

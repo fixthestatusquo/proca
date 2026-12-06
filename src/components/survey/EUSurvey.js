@@ -86,6 +86,15 @@ const Consultation = props => {
   // last check before sending: a text can change after the survey step was validated
   // (eg. an AI answer still streaming), and EUSurvey rejects anything over maxCharacters
   const prepareData = data => {
+    // clean the text answers: no spaces before a line break, trim text
+    (questions || []).forEach(q => {
+      if (q.type !== "FreeTextQuestion" && q.type !== "AIAssistedQuestion")
+        return;
+      const key = q.attributeName || String(q.id);
+      if (typeof data[key] !== "string") return;
+      data[key] = data[key].replace(/[ \t]+(?=\r?\n)/g, "").trim();
+    });
+
     const tooLong = (questions || []).find(q => {
       const value = data[q.attributeName || String(q.id)];
       return (
@@ -95,6 +104,26 @@ const Consultation = props => {
         surveyLength(value) > q.maxCharacters
       );
     });
+    //  if required question without an answer (eg. the "submit" step was clicked before the
+    // questions were loaded
+    const missing = (qids.citizen?.questions || []).find(id => {
+      const q = (questions || []).find(q => String(q.id) === String(id));
+      const value = data[q?.attributeName || String(id)];
+      return (
+        q?.required &&
+        (value === undefined ||
+          value === null ||
+          (typeof value === "string" && value.trim() === "") ||
+          (Array.isArray(value) && value.length === 0))
+      );
+    });
+    if (missing || !questions) {
+      console.error("missing answer", missing);
+      setActiveStep(0);
+      setRevalidate(true);
+      return false;
+    }
+
     if (tooLong) {
       console.error("too long answer", tooLong.id);
       setActiveStep(0);
@@ -127,6 +156,7 @@ const Consultation = props => {
             <StepButton
               onClick={async () => {
                 if (index === 1 && activeStep === 0) {
+                  if (!questions) return; // not loaded yet, nothing would be validated
                   const valid = await validateAndFocus(form);
                   if (!valid) return;
                 }
