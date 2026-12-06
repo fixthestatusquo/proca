@@ -29,6 +29,7 @@ const localizeConfigQuestions = config => {
     if (q.margin) result.margin = q.margin;
 
     if (q.required) result.required = q.required;
+    if (q.checkEmoji === false) result.checkEmoji = false;
     if (q.maxCharacters) result.maxCharacters = q.maxCharacters;
     if (q.help) result.help = t(`campaign:fields.${q.id}.help`, q.help);
     return result;

@@ -170,7 +170,15 @@ const getDependentIds = (options, selected) => {
 
 const AITextQuestion = ({ json, form }) => {
   const classes = useStyles({ margin: +json.margin });
-  const { id, title, help, maxCharacters, required, attributeName } = json;
+  const {
+    id,
+    title,
+    help,
+    maxCharacters,
+    required,
+    attributeName,
+    checkEmoji = true, // EUSurvey seems to reject emojis
+  } = json;
 
   return (
     <Box className={classes.elementMarginTop}>
@@ -181,6 +189,7 @@ const AITextQuestion = ({ json, form }) => {
         maxLength={maxCharacters}
         required={required || false}
         help={help}
+        checkEmoji={checkEmoji}
       />
     </Box>
   );
