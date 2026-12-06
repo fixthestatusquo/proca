@@ -17,6 +17,12 @@ const encoder = new TextEncoder();
 export const surveyLength = value =>
   encoder.encode((value || "").replace(/\r?\n/g, "\r\n")).length;
 
+// only what is displayed as a picture. Not \p{Emoji}: it also matches digits, # and *
+// - Passes: 42, 8, #, *, space + line break, ©, ™
+// - Blocked: 💧 ⚡ ❤️ 🇩🇪 👍🏽
+const emojiRegex = /\p{Emoji_Presentation}|\p{Extended_Pictographic}\uFE0F/u;
+export const hasEmoji = value => emojiRegex.test(value || "");
+
 const useStyles = makeStyles({
   alertStack: {
     "& .proca-MuiAlert-action": {
@@ -69,6 +75,7 @@ const Comment = ({
   fields,
   recipient,
   help,
+  checkEmoji = false, // true: block texts with emojis
 }) => {
   //  const setConfig = useCallback((d) => _setConfig(d), [_setConfig]);
   const config = useCampaignConfig();
@@ -277,6 +284,11 @@ const Comment = ({
               return t(
                 "ai.wait",
                 "Please wait until the AI has finished writing"
+              );
+            if (checkEmoji && hasEmoji(value))
+              return t(
+                "ai.emoji",
+                "Please remove the emojis, they can't be submitted"
               );
             if (!maxLength || surveyLength(value) <= maxLength) return true;
             return t("ai.too_long", {
