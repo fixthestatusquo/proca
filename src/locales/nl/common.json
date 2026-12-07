@@ -8,7 +8,7 @@
   "Copied!": "Gekopieerd!",
   "Copy to clipboard": "Kopiëren naar klembord",
   "Country": "Land",
-  "Download": "Download",
+  "Download": "Downloaden",
   "Download explanation": "Uw document is nu klaar, we mailen het ook naar u",
   "Email": "E-mail",
   "First name": "Voornaam",
@@ -29,33 +29,38 @@
   "Your message": "Uw bericht",
   "action": {
     "consultation": "Stuur",
-    "default": "Actie ondernemen",
+    "default": "Onderneem actie",
     "donate": "Doneer",
     "eci": "eci",
-    "email": "Stuur een e-mail",
+    "email": "Een e-mail versturen",
     "join": "Word lid van",
-    "pledge": "Pledge nu!",
+    "pledge": "Doe nu een donatie!",
     "register": "Registreren",
     "remindeSent": "Herinnering verzonden",
-    "reminder": "Herinner me er later aan",
+    "reminder": "Herinner me er straks even aan",
     "reminderEmail": "Herinner mij per e-mail",
-    "share": "Deel",
+    "share": "Delen",
     "sign": "Teken",
     "stayInformed": "Hou mij op de hoogte",
-    "takeAction": "Neem actie!",
+    "takeAction": "Onderneem actie",
     "twitter": "Tweet"
   },
   "ai": {
+    "another": "Geef me nog een",
     "button": "Help me het te schrijven",
-    "tip": "Je kunt hier opsommingstekens invoegen om tekst op te stellen en vervolgens op de knop \"{{button}}\" klikken, of zelf een bericht schrijven",
-    "loading": "AI aan het werk",
     "check": "Een AI schreef dit bericht, we raden je aan het te lezen en aan te passen om de impact ervan te maximaliseren",
-    "another": "Geef me nog een"
+    "emoji": "Emoji's mogen niet worden ingediend. Verwijder ze om door te gaan.",
+    "error": "De AI kon het bericht niet schrijven. Probeer het nog eens of schrijf het zelf.",
+    "loading": "AI aan het werk",
+    "talkingPoint": "Een paar gespreksonderwerpen voor jou",
+    "tip": "Je kunt hier opsommingstekens invoegen om tekst op te stellen en vervolgens op de knop \"{{button}}\" klikken, of zelf een bericht schrijven",
+    "too_long": "Je tekst is te lang ({{count}}/{{max}}), maak hem alsjeblieft korter",
+    "wait": "Wacht even totdat de AI klaar is met schrijven"
   },
   "camera": {
-    "start": "start de camera",
+    "start": "de camera starten",
     "take": "Maak een foto",
-    "take-another": "Neem er nog een."
+    "take-another": "Neem er nog een"
   },
   "closed": "## Dankjewel aan alle {{total}} burgers!\n\nDeze petitie is nu afgesloten, maar ons werk eindigt hier niet. **Laat gerust je mailadres achter en blijf op de hoogte van de volgende stappen.**",
   "confirm": "Weet je het zeker?",
@@ -73,26 +78,26 @@
         "opt-out": "Nee, geen updates, alstublieft"
       }
     },
-    "confirm": "<0>Weet u het zeker? </0><1>Als u 'Nee' selecteert, zult u niet te weten komen of deze campagne succesvol was, of er meer gezamenlijke actie nodig is om deze campagne te winnen. Als u 'Ja' selecteert, houden we u op de hoogte van deze en onze andere dringende oproepen.</1><2>U kunt zich op elk moment uitschrijven.</2>",
-    "confirmAction": "Wij hebben een bevestigingslink per e-mail naar het volgende adres gestuurd:\n {{email}}\nGelieve de e-mail nu op te halen en op de link te klikken die erin staat (controleer uw spam-map!).\n Alleen dan telt uw actie!\nUw bevestiging is cruciaal voor het politieke gewicht van de actie. Dit garandeert dat er een echt persoon achter elke inzending staat. We wachten op je bevestiging...",
+    "confirm": "<0>Weet je het zeker?</0><1>Als je ‘Nee’ selecteert, kun je niet achterhalen of deze campagne succesvol is, of dat we samen nog meer moeten ondernemen om deze te laten slagen. Als je 'Ja' selecteert, houden we je op de hoogte van deze en onze andere urgente campagnes.</1><2>Je kunt je op elk moment uitschrijven.</2>",
+    "confirmAction": "Ga nu meteen naar je e-mail en klik op de link die daarin staat (kijk ook even in je spamfolder!).\nPas dan telt je actie mee!\nJe bevestiging is cruciaal voor het politieke gewicht van de actie. Dit garandeert dat er achter elke inzending een echt persoon schuilgaat. We wachten op je bevestiging...",
     "confirmOptIn": "Vergeet niet uw mailbox te controleren (ook uw spam-map!) en uw e-mailabonnement te bevestigen",
-    "emailSent": "We hebben je een e-mail gestuurd naar {email}!",
+    "emailSent": "We hebben je een e-mail gestuurd naar {{email}}!",
     "implicit": "Verstuur dit formulier om e-mails te ontvangen van {{name}}",
-    "intro": "Kom meer te weten over onze campagnes, acties en {{campaign}} updates",
+    "intro": "Lees meer over onze campagnes, acties en de voortgang van het ‘ {{campaign}} ’-initiatief",
     "opt-in": "Ja, ik wil dat {{partner}} mij via e-mail op de hoogte houdt",
     "opt-in-both": "Ja, ik wil dat {{partner}} en {{lead}} mij via e-mail op de hoogte houden",
-    "opt-out": "Nee, stuur me geen e-mails - hou me niet op de hoogte in de toekomst",
+    "opt-out": "Nee, stuur me in de toekomst geen e-mails en houd me niet op de hoogte",
     "optInConfirmed": "Abonnement bevestigd",
     "processing": "Uw persoonlijke informatie wordt vertrouwelijk behandeld en veilig bewaard. Door het verstrekken van informatie gaat u akkoord met het gebruik van gegevens en cookies in overeenstemming met ons <1>privacybeleid</1>",
     "processing-nocookie": "Uw persoonlijke informatie wordt vertrouwelijk behandeld en veilig bewaard. Door het verstrekken van informatie gaat u akkoord met het gebruik van gegevens in overeenstemming met onze <1>privacy policy</1>",
     "required": "Uw toestemming is nodig om deel te nemen"
   },
-  "customize_text": "We moedigen je aan om het te lezen en aan te passen om de impact te maximaliseren",
+  "customize_text": "We raden je aan om het door te lezen en aan te passen, zodat het zo veel mogelijk effect sorteert",
   "date": {
-    "error": "ongeldige datum. formaat: DD.MM.YYYY"
+    "error": "ongeldige datum. formaat: DD.MM.JJJJ"
   },
   "dateFormat": "DD/MM/JJJJ",
-  "dialogTitle": "Hou me op de hoogte van de campagne",
+  "dialogTitle": "Houd me op de hoogte van de campagne",
   "donation": {
     "amount": {
       "change": "Verander bedrag",
@@ -119,7 +124,7 @@
     },
     "form": {
       "error": {
-        "minimum": "De minimum donatie is {{ampount}}"
+        "minimum": "De minimale donatie bedraagt {{amount}}"
       }
     },
     "frequency": {
@@ -131,11 +136,11 @@
       "each": {
         "monthly": "elke maand",
         "oneoff": "Eenmaal",
-        "weekly": "elk jaar"
+        "weekly": "elke week"
       },
       "feedback": {
         "monthly": "Ik doneer {{amount}} {{frequency}}",
-        "oneoff": "Ik doneer {{amount}}"
+        "oneoff": "Ik doe een donatie {{amount}}"
       },
       "monthly": "maandelijks",
       "oneoff": "Eén keer",
@@ -143,7 +148,7 @@
       "yearly": "jaarlijks"
     },
     "iban": "iban",
-    "intro": "Doneer aan {{campaign}}",
+    "intro": "Doneer aan {{org}}",
     "payment": "Betaling",
     "payment_methods": {
       "card": "Kaart",
@@ -158,14 +163,14 @@
   },
   "email": {
     "invalid_domain": "{{domain}} kan geen emails ontvangen",
-    "salutation": "Geachte meneer/mevrouw",
+    "salutation": "Geachte heer/mevrouw {{target.last_name}}",
     "salutation_female": "Geachte mevrouw {{target.last_name}}",
     "salutation_info": "(de naam zal voor het verzenden worden gezet)",
     "salutation_male": "Geachte heer {{target.last_name}}",
     "salutation_placeholder": "Geachte [ontvanger]"
   },
   "error": {
-    "date": "formaat moet DD.MM.YYYY zijn"
+    "date": "het formaat moet DD.MM.JJJJ zijn"
   },
   "gender": {
     "female": "Vrouw",
@@ -178,26 +183,26 @@
     "addStickerTitle": "Klik/Tik om een sticker aan een foto toe te voegen",
     "benefit": "Het toevoegen van een afbeelding om te verzenden -en die u bij de volgende stap kunt delen- zou uw actie meer impact geven.",
     "options": "Wilt u",
-    "publish": "Ziet er goed uit, publiceren!",
+    "publish": "Ziet er goed uit, publiceer maar!",
     "select": "kies uw foto",
     "takeTitle": "Maak een foto met je telefoon",
     "upload": "Een foto uploaden",
-    "wanttoadd": "Wilt u een afbeelding toevoegen?"
+    "wanttoadd": "Wil je een afbeelding toevoegen?"
   },
   "no": "nee",
   "party": "Partij",
-  "party_helper": "Klik op een fiche van een partij om alle leden te selecteren.",
+  "party_helper": "Klik op een partijfiche om alle leden ervan te selecteren",
   "phone": {
     "INVALID_COUNTRY": "ontbrekende of ongeldige landcode",
     "INVALID_LENGTH": "Ongeldige lengte",
     "MISSING": "verplicht veld",
     "NOT_A_NUMBER": "Ongeldig telefoonnummer",
     "TOO_LONG": "nummer te lang",
-    "TOO_SHORT": "nummer te kort"
+    "TOO_SHORT": "het nummer is te kort"
   },
   "postcode": {
-    "notFound": "deze postcode lijkt niet te bestaan in uw land",
-    "wrongLength": "verwachte duur van {{length}} voor uw land"
+    "notFound": "Deze postcode lijkt in jouw land niet te bestaan",
+    "wrongLength": "verwachte duur van de {{length}} voor uw land"
   },
   "progress": {
     "donate": "{{total}} hebben gedoneerd.",
@@ -216,14 +221,14 @@
   "region": "Regio",
   "register": "Mijn naam toevoegen",
   "reminder": {
-    "intro": "We weten dat uw regering veel informatie vraagt. We sturen u een enkele e-mail om u eraan te herinneren het formulier later in te vullen"
+    "intro": "We begrijpen dat de overheid veel gegevens van je vraagt. We sturen je één e-mail om je eraan te herinneren het formulier later in te vullen."
   },
   "required": "Gelieve dit veld in te vullen",
   "required field": "Verplicht veld",
   "salutations": {
-    "f": "Mevrouw.",
-    "m": "Mr.",
-    "other": "Andere"
+    "f": "Geachte heer, {{name}}",
+    "m": "Geachte mevrouw, {{name}}",
+    "other": "Geachte {{name}}"
   },
   "select_all": "Alles selecteren",
   "select_options": "Je kunt maximaal {{opt}} selecteren",
@@ -237,9 +242,9 @@
       "secure": "beveiligde"
     }
   },
-  "submit": "Stuur  in",
+  "submit": "Verzenden",
   "supporter": {
-    "greeting": "Welkom {{firstname}}!",
+    "greeting": "Welkom, {{firstname}}!",
     "not_you": "jij niet?",
     "welcome": "Welkom terug {{firstname}}!"
   },
@@ -248,15 +253,15 @@
   "target": {
     "country": {
       "empty": "Kies een ander land, er is niemand te bereiken in {{country}}",
-      "undefined": "Selecteer een land"
+      "undefined": "Kies een land"
     },
-    "missing": "Kies ten minste één van de {{total}}",
+    "missing": "Kies ten minste 1 uit {{total}}",
     "postcode": {
       "empty": "is er niemand om contact mee op te nemen in {{area}}",
-      "undefined": "Voer uw postcode in"
+      "undefined": "Voer je postcode in"
     },
-    "random_one": "Een van onze {{total}} belangrijkste doelen geselecteerd",
-    "random_other": "Geselecteerde {{count}} van onze {{total}} belangrijkste doelen",
+    "random_one": "Een van onze {{total}} belangrijkste doelstellingen gekozen",
+    "random_other": "Een selectie van {{count}} van onze {{total}} belangrijkste doelstellingen",
     "selected": "{{total}} geselecteerde"
   },
   "twitter": {
