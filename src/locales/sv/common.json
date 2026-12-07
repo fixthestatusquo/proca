@@ -21,11 +21,11 @@
   "Phone": "Telefon",
   "Postal Code": "Postnummer",
   "Salutation": "Hälsning",
-  "Shareable link": "Delningsbar länk",
+  "Shareable link": "Delbar länk",
   "Sorry, we couldn't save": "Vi kunde tyvärr inte spara",
   "Street": "Gata",
   "Subject": "Ämne",
-  "Thank you": "Tack.",
+  "Thank you": "Tack",
   "Your message": "Ditt meddelande",
   "action": {
     "consultation": "Skicka",
@@ -34,7 +34,7 @@
     "eci": "eci",
     "email": "Skicka ett e-postmeddelande",
     "join": "Gå med i",
-    "pledge": "Pledge nu!",
+    "pledge": "Anmäl dig nu!",
     "register": "Registrera",
     "remindeSent": "Påminnelse skickad",
     "reminder": "Påminn mig senare",
@@ -42,26 +42,31 @@
     "share": "Dela",
     "sign": "Skriv under",
     "stayInformed": "Håll dig uppdaterad",
-    "takeAction": "Vidta åtgärder!",
+    "takeAction": "Vidta åtgärder",
     "twitter": "Tweet"
   },
   "ai": {
+    "another": "Ge mig en till",
     "button": "Hjälp mig att skriva det",
-    "tip": "Här kan du infoga punktlistor när du skriver text och klicka på knappen ”{{button}} ” eller skriva ett meddelande själv",
-    "loading": "AI på jobbet",
     "check": "En AI skrev detta meddelande, vi uppmanar dig att läsa och anpassa det för att maximera dess effekt",
-    "another": "Ge mig en till"
+    "emoji": "Emojis får inte skickas in. Ta bort dem för att fortsätta.",
+    "error": "AI:n kunde inte skriva meddelandet. Försök igen eller skriv det själv.",
+    "loading": "AI på jobbet",
+    "talkingPoint": "Några diskussionspunkter för dig",
+    "tip": "Här kan du infoga punktlistor när du skriver text och klicka på knappen ”{{button}} ” eller skriva ett meddelande själv",
+    "too_long": "Din text är för lång ({{count}}/{{max}}), var vänlig och förkorta den",
+    "wait": "Vänligen vänta tills AI:n har skrivit klart"
   },
   "camera": {
     "start": "starta kameran",
     "take": "Ta en bild",
     "take-another": "Ta en till"
   },
-  "closed": "##Tack till {{total}} supportrar!\n\nVi har avslutat denna aktion, men vårt arbete slutar inte här, så **lämna din e-postadress för att hålla dig informerad om nästa steg**.",
+  "closed": "##Tack till alla som stöttat ” {{total}} ”!\n\nVi har avslutat denna kampanj, men vårt arbete slutar inte här, så **lämna gärna din e-postadress för att hålla dig informerad om nästa steg**",
   "confirm": "Är du säker?",
   "consent": {
     "actionConfirmed": "Åtgärd bekräftad",
-    "actionRejected": "Åtgärden har avbrutits.",
+    "actionRejected": "Åtgärden avbröts utan problem",
     "button": {
       "opt-in": "och ta emot information.",
       "opt-out": "och inte håller mig informerad"
@@ -73,23 +78,23 @@
         "opt-out": "Nej, inga uppdateringar tack"
       }
     },
-    "confirm": "<0> Är du säker? </0> <1> Genom att välja \"Nej\" kan du inte ta reda på om den här kampanjen lyckas, eller om det finns fler åtgärder vi måste vidta för att vinna den. Om du väljer \"Ja\" håller vi dig uppdaterad om detta och våra andra brådskande kampanjer. </1> <2> Du kan när som helst avsluta prenumerationen. </2>",
-    "confirmAction": "Vi har skickat en bekräftelselänk via e-post till följande adress:\n {{email}}\nVänligen hämta e-postmeddelandet nu och klicka på länken som det innehåller (kontrollera din skräppostmapp!).\n Först då räknas din insats!\nDin bekräftelse är avgörande för åtgärdens politiska tyngd. Detta garanterar att det finns en verklig person bakom varje inlämning. Vi väntar på din bekräftelse...",
+    "confirm": "<0>Är du säker?</0><1>Om du väljer ”Nej” kommer du inte att kunna ta reda på om den här kampanjen lyckas eller om det finns ytterligare åtgärder vi behöver vidta tillsammans för att vinna den. Om du väljer ”Ja” kommer vi att hålla dig uppdaterad om denna och våra andra brådskande kampanjer.</1><2>Du kan avsluta prenumerationen när som helst.</2>",
+    "confirmAction": "Hämta e-postmeddelandet genast och klicka på länken i det (kolla i skräppostmappen!).\nFörst då räknas din insats!\nDin bekräftelse är avgörande för insatsens politiska tyngd. Det garanterar att det finns en riktig person bakom varje inlämning. Vi väntar på din bekräftelse...",
     "confirmOptIn": "Glöm inte att kontrollera din brevlåda (även din skräppostmapp!) och bekräfta din e-postprenumeration.",
-    "emailSent": "Vi har skickat ett e-postmeddelande till {email}!",
+    "emailSent": "Vi har skickat ett e-postmeddelande till {{email}}!",
     "implicit": "Skicka in det här formuläret för att få e-post från {{name}}",
-    "intro": "Jag godkänner att {{name}} kontaktar mig om viktiga kampanjer",
-    "opt-in": "Ja, håll mig informerad via e-post",
+    "intro": "Läs mer om våra kampanjer, insatser och framsteg inom ” {{campaign}} ”",
+    "opt-in": "Ja, jag vill att {{partner}} ska hålla mig informerad via e-post",
     "opt-in-both": "Ja, jag vill att {{partner}} och {{lead}} ska hålla mig informerad via e-post",
     "opt-out": "Nej, skicka inte mejl eller håll mig uppdaterad i framtiden",
-    "optInConfirmed": "Prenumeration bekräftad",
+    "optInConfirmed": "Prenumerationen har bekräftats",
     "processing": "Din personliga information kommer att hållas privat och förvaras säkert. Genom att skicka information samtycker du till användning av data och kakor i enlighet med vår <1> sekretesspolicy </1>",
     "processing-nocookie": "Din personliga information kommer att hållas privat och förvaras säkert. Genom att skicka information samtycker du till användning av data och kakor i enlighet med vår <1> sekretesspolicy </1>",
     "required": "Ditt samtycke krävs för att delta"
   },
-  "customize_text": "Vi uppmuntrar dig att läsa och anpassa den för att maximera dess effekt",
+  "customize_text": "Vi uppmanar dig att läsa igenom den och anpassa den för att maximera effekten",
   "date": {
-    "error": "ogiltigt datum. format: DD.MM.YYYYY"
+    "error": "Ogiltigt datum. Format: DD.MM.ÅÅÅÅ"
   },
   "dateFormat": "DD/MM/åååå",
   "dialogTitle": "Håll mig informerad om kampanjen",
@@ -114,12 +119,12 @@
           "iban": "iban"
         }
       },
-      "general": "Allmänt",
+      "general": "allmänt",
       "initialisation": "Initialisering"
     },
     "form": {
       "error": {
-        "minimum": "Den minsta donationen är {{ampount}}"
+        "minimum": "Minimibeloppet för en donation är {{amount}}"
       }
     },
     "frequency": {
@@ -131,11 +136,11 @@
       "each": {
         "monthly": "varje månad",
         "oneoff": "När",
-        "weekly": "varje år"
+        "weekly": "varje vecka"
       },
       "feedback": {
         "monthly": "Jag donerar {{amount}} {{frequency}}",
-        "oneoff": "Jag donerar {{amount}}"
+        "oneoff": "Jag skänker pengar {{amount}}"
       },
       "monthly": "månadsvis",
       "oneoff": "en gång",
@@ -143,7 +148,7 @@
       "yearly": "årligen"
     },
     "iban": "iban",
-    "intro": "Donera till {{campaign}}",
+    "intro": "Donera till {{org}}",
     "payment": "Betalning",
     "payment_methods": {
       "card": "Kort",
@@ -158,10 +163,10 @@
   },
   "email": {
     "invalid_domain": "{{domain}} kan inte ta emot e-postmeddelanden",
-    "salutation": "Kära herr/fru",
-    "salutation_female": "Kära {{target.name}}",
+    "salutation": "Bäste herr/fru {{target.last_name}}",
+    "salutation_female": "Bästa fru {{target.last_name}}",
     "salutation_info": "(namnet kommer att läggas till innan det skickas)",
-    "salutation_male": "Kära  {{target.name}}",
+    "salutation_male": "Bäste herr {{target.last_name}}",
     "salutation_placeholder": "Kära [mottagare],"
   },
   "error": {
@@ -174,30 +179,30 @@
     "trans": "Icke-binär"
   },
   "image": {
-    "addSticker": "lägga till klistermärken",
+    "addSticker": "lägg till klistermärken",
     "addStickerTitle": "Klicka/trycka för att lägga till klistermärke i fotot",
-    "benefit": "Om du lägger till en bild som du skickar - och som du kan dela med dig av i nästa steg - kan du göra din åtgärd mer effektfull.",
+    "benefit": "Om du lägger till en bild som du vill skicka – och som du kan dela i nästa steg – skulle det göra din insats mer effektfull",
     "options": "Skulle du vilja",
-    "publish": "Det ser bra ut, publicera!",
+    "publish": "Ser bra ut, publicera!",
     "select": "välj din bild",
-    "takeTitle": "Ta en bild med din telefon",
+    "takeTitle": "Ta en bild med din mobil",
     "upload": "Ladda upp en bild",
     "wanttoadd": "Vill du lägga till en bild?"
   },
   "no": "ingen",
-  "party": "Parti",
-  "party_helper": "Klicka på ett parti för att välja alla dess medlemmar.",
+  "party": "Fest",
+  "party_helper": "Klicka på en partigrupp för att markera alla dess medlemmar",
   "phone": {
-    "INVALID_COUNTRY": "landskod saknas eller är ogiltig",
+    "INVALID_COUNTRY": "saknad eller ogiltig landskod",
     "INVALID_LENGTH": "Ogiltig längd",
     "MISSING": "obligatoriskt fält",
     "NOT_A_NUMBER": "Ogiltigt telefonnummer",
-    "TOO_LONG": "nummer för långt",
-    "TOO_SHORT": "nummer för kort"
+    "TOO_LONG": "numret är för långt",
+    "TOO_SHORT": "numret är för kort"
   },
   "postcode": {
-    "notFound": "detta postnummer verkar inte finnas i ditt land",
-    "wrongLength": "förväntad längd på {{length}} för ditt land"
+    "notFound": "Det verkar som om det här postnumret inte finns i ditt land",
+    "wrongLength": "{{length}} ens förväntade längd för ditt land"
   },
   "progress": {
     "donate": "{{total}} har donerat.",
@@ -219,28 +224,28 @@
     "intro": "Vi vet att er regering begär mycket information. Vi kommer att skicka ett enda e-postmeddelande för att påminna dig om att fylla i formuläret senare."
   },
   "required": "Fyll i det här fältet",
-  "required field": "Obligatoriskt fält",
+  "required field": "obligatoriskt fält",
   "salutations": {
-    "f": "Ms.",
-    "m": "Herr.",
-    "other": "Övriga"
+    "f": "Bäste herr {{name}}",
+    "m": "Bästa fru {{name}}",
+    "other": "Kära {{name}}"
   },
-  "select_all": "Välj alla",
+  "select_all": "Markera allt",
   "select_options": "Du kan välja upp till {{opt}}",
   "share": {
     "intro": "Tack för din underskrift👍\nFör att sprida budskapet, dela gärna namninsamlingen med dina vänner!",
     "message": "Du borde underteckna detta!",
-    "title": "Nästan klar! Ta nästa steg."
+    "title": "Snart klart! Gå vidare till nästa steg."
   },
   "step": {
     "eci": {
       "secure": "säker"
     }
   },
-  "submit": "Skicka in",
+  "submit": "Skicka",
   "supporter": {
-    "greeting": "Välkommen {{firstname}}!",
-    "not_you": "inte du?",
+    "greeting": "Välkommen, {{firstname}}!",
+    "not_you": "Inte du?",
     "welcome": "Välkommen tillbaka {{firstname}}!"
   },
   "supporterHint": "{{name}}, {{area}}",
@@ -250,21 +255,21 @@
       "empty": "Välj ett annat land, det finns ingen att kontakta i {{country}}.",
       "undefined": "Välj ett land"
     },
-    "missing": "Välj minst en av följande {{total}}",
+    "missing": "Välj minst 1 av följande {{total}}",
     "postcode": {
       "empty": "Det finns ingen att kontakta i {{area}}",
       "undefined": "Ange ditt postnummer"
     },
-    "random_one": "Valde ut ett av våra {{total}} viktigaste mål",
-    "random_other": "Utvalda {{count}} av våra {{total}} viktigaste mål",
+    "random_one": "Valt ut ett av våra {{total}} viktigaste mål",
+    "random_other": "Ett urval av {{count}} våra {{total}} viktigaste mål",
     "selected": "{{total}} utvalda"
   },
   "twitter": {
     "actionText": "Jag skrev under. du borde också",
     "again": "Twittra till en annan person",
-    "choice": "Vad skulle du vilja göra härnäst?",
+    "choice": "Vad vill du göra härnäst?",
     "instruction": "Slutför sändningen av tweeten i det nya fönstret (på twitter.com).",
-    "organisation": "Din organisations twitterkonto",
+    "organisation": "Er organisations Twitter-konto",
     "screenName": "Twitter-konto"
   },
   "unknown postcode": "okänt postnummer",
