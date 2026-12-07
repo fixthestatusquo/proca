@@ -34,7 +34,7 @@
     "eci": "Nënshkruaj ECI",
     "email": "Dërgo një email",
     "join": "Bashkohuni",
-    "pledge": "Bëj një premtim tani!",
+    "pledge": "Premtoni tani!",
     "register": "Regjistrohuni",
     "remindeSent": "Kujtesa u dërgua",
     "reminder": "Më kujtoni më vonë",
@@ -46,11 +46,16 @@
     "twitter": "Cicëroni"
   },
   "ai": {
+    "another": "Gjeneroni një tjetër",
     "button": "Më ndihmo ta shkruaj",
-    "tip": "Ju mund të futni pika për krijimin e tekstit këtu dhe të klikoni butonin \"{{button}}\" ose të shkruani vetë një mesazh.",
-    "loading": "Inteligjenca artificiale në punë",
     "check": "Një inteligjencë artificiale shkroi këtë mesazh, ju inkurajojmë ta lexoni dhe ta personalizoni për të maksimizuar ndikimin e tij.",
-    "another": "Gjeneroni një tjetër"
+    "emoji": "Emojitë nuk mund të dërgohen. Hiqni ato për të vazhduar.",
+    "error": "Inteligjenca artificiale nuk mundi të shkruante mesazhin, ju lutem provoni përsëri ose shkruani vetë.",
+    "loading": "Inteligjenca artificiale në punë",
+    "talkingPoint": "Disa pika për diskutim për ju",
+    "tip": "Ju mund të futni pika për krijimin e tekstit këtu dhe të klikoni butonin \"{{button}}\" ose të shkruani vetë një mesazh.",
+    "too_long": "Teksti juaj është shumë i gjatë ({{count}}/{{max}}), ju lutem shkurtoni atë",
+    "wait": "Ju lutem prisni derisa AI të ketë përfunduar shkrimin."
   },
   "camera": {
     "start": "nisni kamerën",
@@ -129,9 +134,9 @@
         "weekly": "Bëjeni mujore?"
       },
       "each": {
-        "monthly": "çdo javë",
+        "monthly": "çdo muaj",
         "oneoff": "Një herë",
-        "weekly": "çdo muaj"
+        "weekly": "çdo javë"
       },
       "feedback": {
         "monthly": "Po dhuroj {{amount}} {{frequency}}",
@@ -158,7 +163,7 @@
   },
   "email": {
     "invalid_domain": "{{domain}} nuk mund të pranojë email",
-    "salutation": "I nderuar zotëri/zonjë",
+    "salutation": "I nderuar zotëri/zonjë {{target.last_name}}",
     "salutation_female": "E nderuar znj. {{target.last_name}}",
     "salutation_info": "(Emri i marrësit do të vendoset para dërgimit)",
     "salutation_male": "I nderuar z. {{target.last_name}}",
