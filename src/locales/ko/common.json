@@ -19,7 +19,7 @@
   "Organisation": "조직",
   "Other": "다른",
   "Phone": "핸드폰",
-  "Postal Code": "우편 번호",
+  "Postal Code": "우편번호",
   "Salutation": "인사말",
   "Shareable link": "공유 가능한 링크",
   "Sorry, we couldn't save": "죄송합니다. 저장할 수 없습니다.",
@@ -29,36 +29,41 @@
   "Your message": "당신의 메시지",
   "action": {
     "consultation": "보내기",
-    "default": "조치 취하기",
+    "default": "행동을 취하세요",
     "donate": "기부",
     "eci": "ECI 서명",
     "email": "이메일 보내기",
     "join": "가입하다",
-    "pledge": "지금 서약하세요!",
+    "pledge": "지금 바로 서약하세요!",
     "register": "등록하다",
     "remindeSent": "알림 전송",
-    "reminder": "나중에 알림",
+    "reminder": "나중에 알려줘",
     "reminderEmail": "이메일로 알림 받기",
     "share": "공유하다",
     "sign": "지금 서명하세요!",
     "stayInformed": "최신 정보 유지",
-    "takeAction": "행동하기",
+    "takeAction": "행동을 취하세요",
     "twitter": "트위터"
   },
   "ai": {
+    "another": "하나 더 주세요",
     "button": "작성하는 데 도움",
-    "tip": "여기에서 글 작성 시 글머리 기호를 삽입한 후 “{{button}} ” 버튼을 클릭하거나 직접 메시지를 작성할 수 있습니다.",
-    "loading": "직장에서의 AI",
     "check": "AI가 작성한 이 메시지를 읽고 맞춤 설정하여 그 효과를 극대화하는 것이 좋습니다.",
-    "another": "하나 더 주세요"
+    "emoji": "이모티콘은 제출할 수 없습니다. 계속하려면 이모티콘을 삭제해 주세요.",
+    "error": "AI가 메시지를 작성할 수 없습니다. 다시 시도해 주시거나 직접 작성해 주세요.",
+    "loading": "직장에서의 AI",
+    "talkingPoint": "여러분을 위한 몇 가지 논의 사항입니다",
+    "tip": "여기에서 글 작성 시 글머리 기호를 삽입한 후 “{{button}} ” 버튼을 클릭하거나 직접 메시지를 작성할 수 있습니다.",
+    "too_long": "글이 너무 깁니다 ({{count}}/{{max}}), 내용을 줄여 주세요",
+    "wait": "AI가 글 작성을 마칠 때까지 잠시 기다려 주세요"
   },
   "camera": {
-    "start": "카메라 시작",
+    "start": "카메라 켜기",
     "take": "사진 찍기",
-    "take-another": "하나 더 가져가세요."
+    "take-another": "한 개 더 드세요"
   },
-  "closed": "## {{total}} 서포터즈 여러분께 감사드립니다!\n\n이 활동은 종료되었지만, 우리의 작업은 여기서 끝나지 않으므로 다음 단계에 대한 정보를 계속 받으려면 **이메일을 남겨 주세요**.",
-  "confirm": "확실하신가요?",
+  "closed": "## {{total}} 지지자 여러분께 감사드립니다!\n\n이번 캠페인은 종료되었지만, 우리의 활동은 여기서 끝나지 않습니다. 따라서 **다음 단계에 대한 소식을 받아보시려면 이메일 주소를 남겨주세요**",
+  "confirm": "정말 괜찮으신가요?",
   "consent": {
     "actionConfirmed": "작업 확인됨",
     "actionRejected": "작업이 성공적으로 취소되었습니다.",
@@ -87,9 +92,9 @@
     "processing-nocookie": "귀하의 개인 정보는 비공개로 유지되며 안전하게 보관됩니다. 정보를 제출하면 <1>개인정보 보호정책</1>에 따른 데이터 사용에 동의하는 것입니다.",
     "required": "참여하려면 귀하의 동의가 필요합니다"
   },
-  "customize_text": "이 문서를 읽고 맞춤 설정하여 그 효과를 극대화하는 것이 좋습니다.",
+  "customize_text": "이 내용을 꼼꼼히 읽어보시고, 효과를 극대화할 수 있도록 내용을 수정해 보시기 바랍니다.",
   "date": {
-    "error": "잘못된 날짜 형식입니다: DD.MM.YYYY"
+    "error": "잘못된 날짜입니다. 형식: DD.MM.YYYY"
   },
   "dateFormat": "DD/MM/YYYY",
   "dialogTitle": "캠페인에 대한 정보 제공",
@@ -129,9 +134,9 @@
         "weekly": "월간으로 할까?"
       },
       "each": {
-        "monthly": "매주",
+        "monthly": "매월",
         "oneoff": "한 번",
-        "weekly": "매달"
+        "weekly": "매주"
       },
       "feedback": {
         "monthly": "기부합니다 {{amount}} {{frequency}}",
@@ -143,7 +148,7 @@
       "yearly": "매년"
     },
     "iban": "국제은행계좌번호",
-    "intro": "{{campaign}}에 기부",
+    "intro": "기부하기 {{org}}",
     "payment": "결제",
     "payment_methods": {
       "card": "카드",
@@ -158,14 +163,14 @@
   },
   "email": {
     "invalid_domain": "{{domain}} 이메일을 받을 수 없습니다",
-    "salutation": "친애하는 선생님/여사님",
-    "salutation_female": "대상 {{target.name}}",
+    "salutation": "존경하는 귀하께 {{target.last_name}}",
+    "salutation_female": "존경하는 ○○ 님, {{target.last_name}}",
     "salutation_info": "(수취인의 이름은 보내기 전에 입력됩니다)",
-    "salutation_male": "대상 {{target.name}}",
+    "salutation_male": "존경하는 ○○ 님 {{target.last_name}}",
     "salutation_placeholder": "친애하는 [받는 사람]"
   },
   "error": {
-    "date": "형식은 DD.MM.YYYY여야 합니다."
+    "date": "날짜 형식은 DD.MM.YYYY이어야 합니다."
   },
   "gender": {
     "female": "여성",
@@ -174,56 +179,56 @@
     "trans": "비이분법적"
   },
   "image": {
-    "addSticker": "스티커 추가",
+    "addSticker": "스티커 추가하기",
     "addStickerTitle": "사진에 스티커를 추가하려면 클릭/탭하세요.",
-    "benefit": "전송할 이미지를 추가하고 다음 단계에서 공유할 수 있다면 더욱 영향력 있는 작업이 될 것입니다.",
+    "benefit": "보낼 이미지에 -다음 단계에서 공유할 수 있는- 이미지를 추가하면 여러분의 행동이 더 큰 반향을 일으킬 것입니다",
     "options": "다음과 같이 하시겠습니까?",
-    "publish": "좋아 보입니다, 게시하세요!",
+    "publish": "좋아 보이네요, 게시하세요!",
     "select": "사진 선택",
-    "takeTitle": "휴대폰으로 사진 찍기",
+    "takeTitle": "휴대폰으로 사진을 찍어보세요",
     "upload": "사진 업로드",
     "wanttoadd": "이미지를 추가하시겠습니까?"
   },
   "no": "아니요",
   "party": "파티",
-  "party_helper": "파티 칩을 클릭하면 모든 멤버를 선택할 수 있습니다.",
+  "party_helper": "파티 칩을 클릭하면 해당 파티의 모든 구성원이 선택됩니다.",
   "phone": {
-    "INVALID_COUNTRY": "누락되었거나 잘못된 국가 코드",
-    "INVALID_LENGTH": "잘못된 길이",
-    "MISSING": "필수 필드",
-    "NOT_A_NUMBER": "잘못된 전화 번호",
-    "TOO_LONG": "숫자가 너무 길다",
-    "TOO_SHORT": "번호가 너무 짧음"
+    "INVALID_COUNTRY": "국가 코드가 없거나 유효하지 않습니다.",
+    "INVALID_LENGTH": "길이가 잘못되었습니다",
+    "MISSING": "필수 입력 항목",
+    "NOT_A_NUMBER": "잘못된 전화번호입니다",
+    "TOO_LONG": "숫자가 너무 깁니다",
+    "TOO_SHORT": "숫자가 너무 짧습니다"
   },
   "postcode": {
-    "notFound": "이 우편번호는 귀하의 국가에 존재하지 않는 것 같습니다.",
-    "wrongLength": "해당 국가의 예상 {{length}} 길이"
+    "notFound": "이 우편번호는 귀하의 국가에는 없는 것으로 보입니다.",
+    "wrongLength": "귀하의 국가에서 예상되는 ‘ {{length}} ’의 길이"
   },
   "progress": {
-    "donate": "{{total}}가 기부했습니다. {{goal}}로 가자",
-    "email": "{{total}}가 이메일을 보냈습니다. {{goal}}로 가자",
-    "pledge": "{{total}} 서약했습니다. 다음으로 이동합니다. {{goal}}",
-    "register": "{{total}}가 등록되었습니다. {{goal}}로 가자",
-    "share": "{{total}}가 공유했습니다. {{goal}}로 가자",
-    "sign": "{{total}}이(가) 서명했습니다. {{goal}}로 가자",
-    "twitter": "{{total}} 님이 트윗했습니다. {{goal}}로 가자"
+    "donate": "{{total}} 기부했습니다.",
+    "email": "{{total}} 이메일을 보냈습니다.",
+    "pledge": "{{total}} 약속했다.",
+    "register": "{{total}} 등록했습니다.",
+    "share": "{{total}} 공유했습니다.",
+    "sign": "{{total}} 서명했다.",
+    "twitter": "{{total}} 트윗을 올렸다."
   },
   "progressGoal": {
-    "default": "다음으로 이동해 보겠습니다. {{goal}}",
-    "sign": "다음으로 이동합니다. {{goal}}"
+    "default": "그럼 이제 {{goal}}",
+    "sign": "그럼 가보자 {{goal}}"
   },
-  "read more": "자세히 보기",
+  "read more": "더 보기",
   "region": "지역",
   "register": "내 이름 추가",
   "reminder": {
-    "intro": "정부에서 많은 정보를 요구하고 있다는 것을 알고 있습니다. 나중에 양식을 작성하도록 안내하는 이메일을 한 번 보내드리겠습니다."
+    "intro": "알고 있습니다. 정부에서 요구하는 정보가 꽤 많죠. 나중에 양식을 작성하도록 알려드리기 위해 이메일 한 통을 보내드리겠습니다."
   },
   "required": "필수의",
-  "required field": "필수 필드",
+  "required field": "필수 입력 항목",
   "salutations": {
-    "f": "친애하는 {{target.name}}",
-    "m": "친애하는 {{target.name}}",
-    "other": "친애하는 {{target.name}}"
+    "f": "존경하는 ○○ 님, {{name}}",
+    "m": "존경하는 ○○ 님, {{name}}",
+    "other": "친애하는 {{name}}"
   },
   "select_all": "모두 선택",
   "select_options": "최대 {{opt}} 옵션을 선택할 수 있습니다.",
@@ -237,26 +242,26 @@
       "secure": "보안"
     }
   },
-  "submit": "제출하기",
+  "submit": "제출",
   "supporter": {
-    "greeting": "환영합니다 {{firstname}}!",
+    "greeting": "{{firstname}} 님, 환영합니다!",
     "not_you": "너 말고?",
     "welcome": "다시 오신 것을 환영합니다, {{firstname}}!"
   },
   "supporterHint": "{{name}}, {{area}}",
-  "survey": "설문 조사",
+  "survey": "설문조사",
   "target": {
     "country": {
       "empty": "다른 국가를 선택하세요. {{country}}에 연락할 사람이 없습니다.",
       "undefined": "국가 선택"
     },
-    "missing": "다음 중 하나 이상을 선택합니다. {{total}}",
+    "missing": "다음 중에서 최소 1개를 선택하세요. {{total}}",
     "postcode": {
       "empty": "연락할 사람이 없는 경우 {{area}}",
-      "undefined": "우편번호 입력"
+      "undefined": "우편번호를 입력하세요"
     },
-    "random_one": "{{total}} 가장 중요한 목표 중 하나를 선택했습니다.",
-    "random_other": "{{total}} 가장 중요한 타겟 중 {{count}} 선정",
+    "random_one": "{{total}} 의 가장 중요한 목표 중 하나로 선정되었습니다",
+    "random_other": "{{total}} 의 가장 중요한 목표 중 엄선된 {{count}}",
     "selected": "{{total}} 선택됨"
   },
   "twitter": {
@@ -267,7 +272,7 @@
     "organisation": "귀하 단체의 트위터 계정",
     "screenName": "트위터 계정"
   },
-  "unknown postcode": "알 수 없는 우편 번호",
+  "unknown postcode": "알 수 없는 우편번호",
   "url": "기관 웹사이트",
   "yes": "yes",
   "you need to be 18 years old": "당신은 18 세가되어야합니다"
