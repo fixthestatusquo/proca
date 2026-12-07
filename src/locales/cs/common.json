@@ -21,7 +21,7 @@
   "Phone": "Telefon",
   "Postal Code": "PSČ",
   "Salutation": "Pozdrav",
-  "Shareable link": "Sdílený odkaz",
+  "Shareable link": "Odkaz ke sdílení",
   "Sorry, we couldn't save": "Litujeme, nemohli jsme uložit",
   "Street": "Ulice",
   "Subject": "Předmět",
@@ -29,12 +29,12 @@
   "Your message": "Vaše zpráva",
   "action": {
     "consultation": "Odeslat",
-    "default": "Přijměte opatření",
+    "default": "Jednejte",
     "donate": "Darovat",
     "eci": "Podepsat ECI",
     "email": "Odeslat e-mail",
     "join": "Připojte se",
-    "pledge": "Přijměte slib!",
+    "pledge": "Přispějte hned!",
     "register": "Registrace",
     "remindeSent": "Odeslána upomínka",
     "reminder": "Připomeňte mi to později",
@@ -46,11 +46,16 @@
     "twitter": "Twít"
   },
   "ai": {
+    "another": "Dejte mi další",
     "button": "Pomozte mi to napsat",
-    "tip": "Zde můžete při psaní textu vkládat odrážky a kliknout na tlačítko „{{button}} “ nebo napsat zprávu sami",
-    "loading": "Umělá inteligence při práci",
     "check": "Tuto zprávu napsala umělá inteligence, doporučujeme vám, abyste si ji přečetli a přizpůsobili, aby měla co největší dopad.",
-    "another": "Dejte mi další"
+    "emoji": "Emoji nelze odeslat. Odstraňte je, abyste mohli pokračovat.",
+    "error": "Umělá inteligence nedokázala zprávu napsat, zkuste to prosím znovu nebo ji napište sami",
+    "loading": "Umělá inteligence při práci",
+    "talkingPoint": "Pár podnětů k diskusi pro vás",
+    "tip": "Zde můžete při psaní textu vkládat odrážky a kliknout na tlačítko „{{button}} “ nebo napsat zprávu sami",
+    "too_long": "Váš text je příliš dlouhý ({{count}}/{{max}}), zkraťte jej prosím",
+    "wait": "Počkejte prosím, až umělá inteligence dokončí psaní"
   },
   "camera": {
     "start": "spuštění fotoaparátu",
@@ -87,7 +92,7 @@
     "processing-nocookie": "Na vašem soukromí nám záleží. Údaje, které jste nám poskytli, budou použity pouze v souladu s našimi <1>zásadami ochrany osobních údajů</1>. Odesláním vašich údajů s těmito zásadami souhlasíte",
     "required": "K účasti je nutný váš souhlas"
   },
-  "customize_text": "Doporučujeme vám, abyste si ji přečetli a přizpůsobili, abyste maximalizovali její dopad.",
+  "customize_text": "Doporučujeme vám, abyste si tento dokument přečetli a přizpůsobili jej tak, aby měl co největší účinek",
   "date": {
     "error": "neplatný datumový formát: DD.MM.YYYY"
   },
@@ -129,9 +134,9 @@
         "weekly": "Udělat z toho týdenní dar?"
       },
       "each": {
-        "monthly": "každý týden",
+        "monthly": "každý měsíc",
         "oneoff": "Jednou",
-        "weekly": "každý měsíc"
+        "weekly": "každý týden"
       },
       "feedback": {
         "monthly": "Přispívám {{amount}} {{frequency}}",
@@ -158,7 +163,7 @@
   },
   "email": {
     "invalid_domain": "{{domain}} nepřijímá e-maily",
-    "salutation": "Vážený pane/paní",
+    "salutation": "Vážený pane/vážená paní {{target.last_name}}",
     "salutation_female": "Vážená paní {{target.last_name}}",
     "salutation_info": "(jméno bude uvedeno před odesláním)",
     "salutation_male": "Vážený pane {{target.last_name}}",
@@ -186,7 +191,7 @@
   },
   "no": "ne",
   "party": "Strana",
-  "party_helper": "Kliknutím na žeton strany vyberete všechny její členy.",
+  "party_helper": "Kliknutím na žeton strany vyberete všechny její členy",
   "phone": {
     "INVALID_COUNTRY": "chybějící nebo neplatný kód země",
     "INVALID_LENGTH": "Nesprávná délka",
