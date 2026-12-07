@@ -20,8 +20,8 @@
   "Other": "Citi",
   "Phone": "Telefons",
   "Postal Code": "Pasta indekss",
-  "Salutation": "Sveiciens",
-  "Shareable link": "Koplietojamā saite",
+  "Salutation": "Vēstules sākums",
+  "Shareable link": "Dalāmā saite",
   "Sorry, we couldn't save": "Diemžēl mēs nevarējām saglabāt",
   "Street": "Ielas",
   "Subject": "Temats",
@@ -32,9 +32,9 @@
     "default": "Rīkojieties",
     "donate": "Ziedot",
     "eci": "Paraksti EPI",
-    "email": "Sūtīt e-pastu",
+    "email": "Nosūtīt e-pastu",
     "join": "Pievienojies",
-    "pledge": "Soliet tagad!",
+    "pledge": "Ziedo jau tagad!",
     "register": "Reģistrēties",
     "remindeSent": "Nosūtīts atgādinājums",
     "reminder": "Atgādini man vēlāk",
@@ -42,23 +42,28 @@
     "share": "Dalies",
     "sign": "Parakstīt",
     "stayInformed": "Gribu būt lietas kursā",
-    "takeAction": "Rīkojieties!",
+    "takeAction": "Rīkojieties",
     "twitter": "Tweet"
   },
   "ai": {
+    "another": "Dodiet man vēl vienu",
     "button": "Palīdziet man to uzrakstīt",
-    "tip": "Šeit varat ievietot uzskaitījuma punktus teksta veidošanai un noklikšķināt uz pogas „{{button}} ” vai arī pašrocīgi uzrakstīt ziņu",
-    "loading": "Mākslīgais intelekts darbā",
     "check": "Šo ziņu uzrakstīja mākslīgais intelekts, un mēs aicinām jūs to izlasīt un pielāgot, lai maksimāli palielinātu tās ietekmi.",
-    "another": "Dodiet man vēl vienu"
+    "emoji": "Emojis nevar iesniegt. Lai turpinātu, izdzēsiet tos.",
+    "error": "Mākslīgais intelekts nevarēja uzrakstīt šo ziņojumu. Lūdzu, mēģiniet vēlreiz vai uzrakstiet to paši.",
+    "loading": "Mākslīgais intelekts darbā",
+    "talkingPoint": "Daži apspriežamie jautājumi jums",
+    "tip": "Šeit varat ievietot uzskaitījuma punktus teksta veidošanai un noklikšķināt uz pogas „{{button}} ” vai arī pašrocīgi uzrakstīt ziņu",
+    "too_long": "Jūsu teksts ir pārāk garš ({{count}}/{{max}}), lūdzu, saīsiniet to",
+    "wait": "Lūdzu, pagaidiet, kamēr mākslīgais intelekts pabeigs rakstīšanu"
   },
   "camera": {
-    "start": "palaidiet kameru",
+    "start": "ieslēgt kameru",
     "take": "Uzņemiet attēlu",
-    "take-another": "Paņemiet vēl vienu"
+    "take-another": "Paņem vēl vienu"
   },
   "closed": "##Pateicība {{total}} atbalstītājiem!\n\nMēs esam noslēguši šo akciju, bet mūsu darbs ar to nebeidzas, tāpēc, lūdzu, **atstājiet savu e-pastu, lai saņemtu informāciju par nākamajiem soļiem**.",
-  "confirm": "Vai esat pārliecināts?",
+  "confirm": "Vai tu esi pārliecināts?",
   "consent": {
     "actionConfirmed": "Rīcība apstiprināta",
     "actionRejected": "Darbība tika veiksmīgi atcelta",
@@ -74,22 +79,22 @@
       }
     },
     "confirm": "<0> Vai esat pārliecināts? </0> <1> Izvēloties “Nē”, Jūs nevarēsiet saņemt ziņas par šīs kampaņas rezultātiem. Ja izvēlēsieties “Jā”, mēs informēsim Jūs par šo un citām kampaņām. </1> <2> Jūs varat pārtraukt ziņu saņemšanu jebkurā laikā. </2>",
-    "confirmAction": "Mēs esam nosūtījuši apstiprinājuma saiti uz šādu e-pasta adresi:\n {{email}}.\nLūdzu, saņemiet e-pastu tieši tagad un noklikšķiniet uz tajā esošās saites (pārbaudiet savu surogātpasta mapi!).\n Tikai tad jūsu darbība tiks ieskaitīta!\nJūsu apstiprinājumam ir izšķiroša nozīme, lai akcija būtu politiski nozīmīga. Tas garantē, ka aiz katra iesnieguma stāv reāla persona. Mēs gaidīsim jūsu apstiprinājumu...",
+    "confirmAction": "Lūdzu, nekavējoties atveriet e-pastu un noklikšķiniet uz tajā iekļautās saites (pārbaudiet arī savu mēstuļu mapi!).\nTikai tad jūsu rīcība tiks ņemta vērā!\nJūsu apstiprinājums ir ļoti svarīgs, lai šai akcijai būtu politisks svars. Tas garantē, ka aiz katras pieteikšanās stāv reāla persona. Gaidīsim jūsu apstiprinājumu...",
     "confirmOptIn": "Neaizmirstiet pārbaudīt savu pastkasti (ieskaitot surogātpasta mapi!) un apstiprināt e-pasta abonēšanu.",
-    "emailSent": "Mēs nosūtījām jums e-pastu uz {email}!",
+    "emailSent": "Mēs nosūtījām jums e-pastu uz adresi {{email}}!",
     "implicit": "Nosūtiet šo veidlapu, lai saņemtu e-pastus no {{name}}",
-    "intro": "Uzziniet vairāk par mūsu kampaņām, darbībām un {{campaign}} progresu",
+    "intro": "Uzziniet vairāk par mūsu kampaņām, pasākumiem un „ {{campaign}} ” panākumiem",
     "opt-in": "Jā, es vēlos, lai {{partner}} mani informētu e-pastā",
-    "opt-in-both": "Jā, es vēlos, lai {{partner}} un {{lead}} mani informētu pa e-pastu",
+    "opt-in-both": "Jā, es vēlos, lai „ {{partner}} ” un „ {{lead}} ” mani informētu pa e-pastu",
     "opt-out": "Nē, es nevēlos saņemt kampaņas jaunumus",
-    "optInConfirmed": "Apstiprināta abonēšana",
+    "optInConfirmed": "Abonements apstiprināts",
     "processing": "Jūsu personiskā informācija tiks glabāta kā privāta un droša. Iesniedzot informāciju, jūs piekrītat datu un sīkfailu izmantošanai saskaņā ar mūsu <1> konfidencialitātes politiku </1>",
     "processing-nocookie": "Jūsu personiskā informācija tiks glabāta kā privāta un droša. Iesniedzot informāciju, jūs piekrītat datu izmantošanai saskaņā ar mūsu <1> konfidencialitātes politiku </1>",
     "required": "Lai nosūtītu epastu, jāatzīmē viena no izvēlēm."
   },
-  "customize_text": "Aicinām to izlasīt un pielāgot, lai maksimāli palielinātu tās ietekmi.",
+  "customize_text": "Mēs aicinām jūs to izlasīt un pielāgot savām vajadzībām, lai panāktu maksimālu ietekmi",
   "date": {
-    "error": "nederīgs datums. formāts: DD.MM.GGGGG"
+    "error": "nepareizs datums. formāts: DD.MM.YYYY"
   },
   "dateFormat": "DD/MM/GGGG",
   "dialogTitle": "Informējiet mani par kampaņu",
@@ -119,7 +124,7 @@
     },
     "form": {
       "error": {
-        "minimum": "Minimālais ziedojums ir {{ampount}}"
+        "minimum": "Minimālais ziedojuma apmērs ir {{amount}}"
       }
     },
     "frequency": {
@@ -131,7 +136,7 @@
       "each": {
         "monthly": "katru mēnesi",
         "oneoff": "Pēc tam, kad",
-        "weekly": "katru gadu"
+        "weekly": "katru nedēļu"
       },
       "feedback": {
         "monthly": "Es ziedoju {{amount}} {{frequency}}",
@@ -140,32 +145,32 @@
       "monthly": "ikmēneša",
       "oneoff": "vienreizējs",
       "weekly": "iknedēļas",
-      "yearly": "gada"
+      "yearly": "ik gadu"
     },
     "iban": "iban",
-    "intro": "Ziedot {{campaign}}",
+    "intro": "Ziedojiet {{org}}",
     "payment": "Maksājums",
     "payment_methods": {
       "card": "Karte",
       "default": "Ziedot",
-      "intro": "Kā vēlaties ziedot?",
+      "intro": "Kā jūs vēlaties ziedot?",
       "paypal": "PayPal",
       "sepa": "SEPA",
       "title": "Maksājuma metode"
     },
-    "thanks": "Paldies par jūsu ziedojumu!",
+    "thanks": "Paldies par ziedojumu!",
     "to": "Ziedojums {{organisation}}"
   },
   "email": {
     "invalid_domain": "{{domain}} nevar saņemt e-pastus",
-    "salutation": "Cien. {{target.name}}",
-    "salutation_female": "Cien. {{target.name}}!",
+    "salutation": "Cienījamais kungs/kundze {{target.last_name}}",
+    "salutation_female": "Cienījamā kundze {{target.last_name}}",
     "salutation_info": "(vārds tiks norādīts pirms nosūtīšanas)",
-    "salutation_male": "Cien. {{target.name}}!",
+    "salutation_male": "Cienījamais kungs {{target.last_name}}",
     "salutation_placeholder": "Cien. [saņēmējs],"
   },
   "error": {
-    "date": "formātam jābūt DD.MM.GGGGG."
+    "date": "formātam jābūt DD.MM.YYYY"
   },
   "gender": {
     "female": "Sieviete",
@@ -176,28 +181,28 @@
   "image": {
     "addSticker": "pievienot uzlīmes",
     "addStickerTitle": "Noklikšķiniet/pieskarieties, lai pievienotu uzlīmi fotoattēlam",
-    "benefit": "Pievienojot attēlu, ko vēlaties nosūtīt un ar kuru varat dalīties nākamajā solī, jūsu rīcība būtu vēl iedarbīgāka.",
+    "benefit": "Ja pievienotu attēlu, ko nosūtīt — un ko nākamajā solī varētu dalīt —, jūsu rīcība būtu daudz iespaidīgāka",
     "options": "Vai vēlaties",
-    "publish": "Izskatās labi, publicēt!",
+    "publish": "Izskatās labi, publicē!",
     "select": "izvēlieties savu attēlu",
-    "takeTitle": "Uzņemiet fotoattēlu ar tālruni",
+    "takeTitle": "Uzņemiet fotogrāfiju ar savu tālruni",
     "upload": "Ielādēt attēlu",
     "wanttoadd": "Vai vēlaties pievienot attēlu?"
   },
   "no": "nav",
-  "party": "Puse",
-  "party_helper": "Noklikšķiniet uz partijas mikroshēmas, lai atlasītu visus tās dalībniekus.",
+  "party": "Vakars",
+  "party_helper": "Noklikšķiniet uz partijas žetona, lai atlasītu visus tās dalībniekus",
   "phone": {
-    "INVALID_COUNTRY": "trūkst valsts koda vai tas ir nederīgs.",
+    "INVALID_COUNTRY": "trūkstošs vai nederīgs valsts kods",
     "INVALID_LENGTH": "Nepareizs garums",
-    "MISSING": "obligātais lauks",
-    "NOT_A_NUMBER": "Nederīgs tālruņa numurs",
-    "TOO_LONG": "pārāk garš numurs",
-    "TOO_SHORT": "pārāk īss numurs"
+    "MISSING": "obligāts lauks",
+    "NOT_A_NUMBER": "Nepareizs tālruņa numurs",
+    "TOO_LONG": "numurs ir pārāk garš",
+    "TOO_SHORT": "numurs ir pārāk īss"
   },
   "postcode": {
-    "notFound": "šķiet, ka šis pasta indekss jūsu valstī neeksistē.",
-    "wrongLength": "paredzamais {{length}} ilgums jūsu valstī"
+    "notFound": "Šķiet, ka šis pasta indekss jūsu valstī nepastāv",
+    "wrongLength": "{{length}} paredzamais ilgums jūsu valstī"
   },
   "progress": {
     "donate": "{{total}} ir ziedojuši.",
@@ -216,16 +221,16 @@
   "region": "Reģions",
   "register": "Pievienojiet manu vārdu",
   "reminder": {
-    "intro": "Mēs zinām, ka jūsu valdība pieprasa daudz informācijas. Mēs nosūtīsim jums vienu e-pasta vēstuli, lai atgādinātu, ka veidlapa jāaizpilda vēlāk."
+    "intro": "Mēs zinām, ka jūsu valdība prasa daudz informācijas. Mēs jums nosūtīsim vienu e-pastu, lai atgādinātu, ka veidlapu varat aizpildīt vēlāk"
   },
   "required": "Lūdzu, aizpildiet šo lauku",
   "required field": "Obligātais lauks",
   "salutations": {
-    "f": "kundze.",
-    "m": "M.",
-    "other": "Citi"
+    "f": "Cienījamais kungs, {{name}}",
+    "m": "Cienījamā kundze, {{name}}",
+    "other": "Cienījamais {{name}}"
   },
-  "select_all": "Atlasiet visus",
+  "select_all": "Atlasīt visu",
   "select_options": "Varat izvēlēties līdz pat {{opt}}",
   "share": {
     "intro": "Lieliski, jūs esat parakstījis 👍. Lai vairotu savu ietekmi, dalieties tālu un plaši, lai pārliecinātos, ka visi redz šo petīciju🙏.",
@@ -239,8 +244,8 @@
   },
   "submit": "Iesniegt",
   "supporter": {
-    "greeting": "Laipni lūdzam {{firstname}}!",
-    "not_you": "ne jūs?",
+    "greeting": "Laipni lūdzam, „ {{firstname}} “!",
+    "not_you": "ne tu?",
     "welcome": "Laipni lūdzam atpakaļ {{firstname}}!"
   },
   "supporterHint": "{{name}}, {{area}}",
@@ -250,13 +255,13 @@
       "empty": "Izvēlieties citu valsti, nav ar ko sazināties {{country}}",
       "undefined": "Izvēlieties valsti"
     },
-    "missing": "Izvēlieties vismaz vienu no {{total}}",
+    "missing": "Izvēlieties vismaz 1 no {{total}}",
     "postcode": {
       "empty": "nav ar ko sazināties {{area}}",
       "undefined": "Ievadiet savu pasta indeksu"
     },
-    "random_one": "Izvēlēts viens no mūsu {{total}} svarīgākajiem mērķiem.",
-    "random_other": "Atlasīts {{count}} no mūsu {{total}} svarīgākajiem mērķiem.",
+    "random_one": "Izvēlējāmies vienu no mūsu „ {{total}} ” svarīgākajiem mērķiem",
+    "random_other": "Atsevišķi „ {{count}} ” no mūsu „ {{total}} ” svarīgākajiem mērķiem",
     "selected": "{{total}} atlasīts"
   },
   "twitter": {
@@ -264,8 +269,8 @@
     "again": "Tvit citai personai",
     "choice": "Ko jūs vēlētos darīt tālāk?",
     "instruction": "Lūdzu, pabeidziet čivināt sūtīšanu jaunā logā (twitter.com)",
-    "organisation": "Jūsu organizācijas tvitera konts",
-    "screenName": "Twitter konts"
+    "organisation": "Jūsu organizācijas „Twitter“ konts",
+    "screenName": "„Twitter“ konts"
   },
   "unknown postcode": "nezināms pasta indekss",
   "url": "Organizācijas tīmekļa vietne",
