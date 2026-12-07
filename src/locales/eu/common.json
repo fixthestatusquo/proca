@@ -8,7 +8,7 @@
   "Copied!": "Kopiatuta!",
   "Copy to clipboard": "Hautatutako testua kopiatuta mozteko buferera",
   "Country": "Herrialdea",
-  "Download": "Deskargatu",
+  "Download": "Jaistea",
   "Download explanation": "Zure dokumentua prest dago. Zuri ere mezu elektroniko bat bidaltzen dizugu.",
   "Email": "E-posta",
   "First name": "Izena",
@@ -19,8 +19,8 @@
   "Organisation": "Antolaketa",
   "Other": "Besteak",
   "Phone": "Telefonoa",
-  "Postal Code": "Posta kodea",
-  "Salutation": "Agurra",
+  "Postal Code": "Posta-kodea",
+  "Salutation": "Agur",
   "Shareable link": "Partekagarria den esteka",
   "Sorry, we couldn't save": "Ezin izan dugu gorde",
   "Street": "Kalea",
@@ -32,36 +32,41 @@
     "default": "Ekin",
     "donate": "Ekarpen egin",
     "eci": "eci",
-    "email": "Bidali mezu elektroniko bat",
+    "email": "Posta elektroniko bat bidali",
     "join": "Sartu",
     "pledge": "Orain konpromisoa hartu!",
     "register": "Erregistratu",
     "remindeSent": "Bidali da abisua",
-    "reminder": "Gogoratu geroago",
+    "reminder": "Gogorazi iezadazu geroago",
     "reminderEmail": "E-postaz gogorarazi",
     "share": "Partekatu",
     "sign": "Sinatu",
-    "stayInformed": "Egon informatuta",
-    "takeAction": "Hartu ekintza!",
+    "stayInformed": "Egon informaturik",
+    "takeAction": "Ekin",
     "twitter": "Txio egin"
   },
   "ai": {
+    "another": "Beste bat sortu",
     "button": "Lagundu iezadazu idazten",
-    "tip": "Hemen testu-sorkuntzarako puntu-markak txerta ditzakezu eta \"{{button}}\" botoia sakatu, edo zuk zeuk mezu bat idatzi dezakezu.",
-    "loading": "Adimen artifiziala lanean",
     "check": "Adimen Artifizial batek mezu hau idatzi du; haren eragina maximizatzeko, irakurtzea eta pertsonalizatzea gomendatzen dizugu.",
-    "another": "Beste bat sortu"
+    "emoji": "Emojiek ezin dira bidali. Kendu haiek jarraitzeko.",
+    "error": "Adimen artifizialak ezin izan du mezua idatzi, mesedez saiatu berriro edo idatzi zuk zeuk.",
+    "loading": "Adimen artifiziala lanean",
+    "talkingPoint": "Zuretzat eztabaidarako puntu batzuk",
+    "tip": "Hemen testu-sorkuntzarako puntu-markak txerta ditzakezu eta \"{{button}}\" botoia sakatu, edo zuk zeuk mezu bat idatzi dezakezu.",
+    "too_long": "Zure testua gehiegi luze da ({{count}}/{{max}}), mesedez laburbildu ezazu.",
+    "wait": "Mesedez, itxaron AIak idaztea amaitu arte."
   },
   "camera": {
-    "start": "kamera martxan jarri",
+    "start": "Hasi kamera",
     "take": "Atera argazkia",
     "take-another": "Hartu beste bat"
   },
   "closed": "##Esker {{total}} laguntzaileei!\n\nEkintza hau itxi dugu, baina gure lana ez da hemen amaitzen, beraz, mesedez **utzi zure posta elektronikoa hurrengo pausoen berri izateko**",
-  "confirm": "Ziur zaude?",
+  "confirm": "Ziur al zaude?",
   "consent": {
     "actionConfirmed": "Ekintza berretsi da",
-    "actionRejected": "Ekintza behar bezala bertan behera utzi da",
+    "actionRejected": "Ekintza arrakastaz bertan behera utzi zen",
     "button": {
       "opt-in": "eta informazioa jaso",
       "opt-out": "eta ez nazazu informatuta eduki"
@@ -73,26 +78,26 @@
         "opt-out": "Ez, mesedez, eguneratzerik ez."
       }
     },
-    "confirm": "<0> Ziur al zaude? </0> <1> \"Ez\" hautatuta, ezin izango duzu jakin kanpaina hau arrakastatsua den edo irabazteko ekintza gehiago egin behar ditugun elkarrekin. \"Bai\" hautatzen baduzu hau eta beste premiazko kanpainen berri emango dizugu. </1> <2> Edonoiz harpidetza kentzeko aukera izango duzu. </2>",
-    "confirmAction": "Berrespen-esteka bat bidali dugu posta elektronikoz helbide honetara:\n {{email}}\nMesedez, berreskuratu e-posta oraintxe bertan eta egin klik daukan estekan (begiratu zure spam karpeta!).\n Orduan bakarrik balioko du zure ekintzak!\nZure baieztapena funtsezkoa da ekintzaren pisu politikorako. Honek bidalketa bakoitzaren atzean benetako pertsona bat dagoela bermatzen du. Zure baieztapenaren zain egongo gara...",
+    "confirm": "<0>Ziur al zaude?</0><1>'Ez' hautatuz gero, ezin izango duzu jakin kanpaina honek arrakasta izango duen ala elkarrekin ekintza gehiago egin behar ditugun irabazteko. 'Bai' hautatzen baduzu, honi eta gure beste kanpaina premiazkoei buruz eguneratuta mantenduko zaitugu.</1><2>Noiznahi harpidetzatik baja har dezakezu.</2>",
+    "confirmAction": "Mesedez, berreskuratu mezu elektronikoa orain bertan eta egin klik bertan dagoen estekan (egiaztatu zure spam karpeta!).\nHorrela bakarrik kontatuko da zure ekintza!\nZure baieztapena ezinbestekoa da ekintza honen pisu politikoarentzat. Honek bermatzen du aurkezpen bakoitzaren atzean pertsona erreal bat dagoela. Zure baieztapena itxaroten dugu...",
     "confirmOptIn": "Ez ahaztu zure postontzia egiaztatzea (zure spam karpeta barne!) eta berretsi zure posta elektronikoko harpidetza",
-    "emailSent": "Mezu elektroniko bat bidali dizugu {email} helbidera!",
+    "emailSent": "{{email}} helbidera posta elektroniko bat bidali dizugu!",
     "implicit": "Bidali inprimaki hau {{name}} -ren mezu elektronikoak jasotzeko.",
-    "intro": "Ados nago Merkataritza eta Inbertsio Itunen kontrako Kanpaina nirekin harremanetan jartzearekin, kanpaina garrantzitsuei buruzko informazioa helarazteko.",
-    "opt-in": "Bai, posta elektroniko bidez informatuta egon nahi dut.",
-    "opt-in-both": "Bai, {{partner}} eta {{lead}} mezu elektronikoen bidez informatuta egotea nahi dut",
-    "opt-out": "Ez, ez nazazu mezu elektronikorik bidali edo aurrerantzean eguneratu nazazu",
-    "optInConfirmed": "Harpidetza berretsi da",
+    "intro": "Gure kanpainak, ekintzak eta ' {{campaign}} ' aurrerapenei buruz gehiago jakin.",
+    "opt-in": "Bai, nahi dut {{partner}} -ek posta elektroniko bidez jakinarazten jarraitzea.",
+    "opt-in-both": "Bai, nahi dut {{partner}} eta {{lead}} posta elektroniko bidez jakinarazten jarraitzea.",
+    "opt-out": "Ez, ez bidali mezu elektronikorik eta ez ninduzun etorkizunean eguneratuta mantendu.",
+    "optInConfirmed": "Harpidetza baieztatuta",
     "processing": "Zure informazio pertsonalaren pribatutasuna eta segurtasuna mantenduko da. Informazioa bidaltzen duzunean, datuak eta cookieak gure pribatutasun politikaren arabera erabiltzea onartzen ari zara.",
     "processing-nocookie": "Zure informazio pertsonala pribatu eta segurtasunez mantenduko da. Informazioa bidaliz gero, gure <1> pribatutasun politika </1> ren arabera datuak erabiltzea onartzen duzu",
     "required": "Zure baimena behar da parte hartzeko"
   },
   "customize_text": "Bere eragina maximizatzeko, irakurtzea eta pertsonalizatzea gomendatzen dizugu.",
   "date": {
-    "error": "data baliogabea. formatua: DD.MM.AAAA"
+    "error": "Data baliogabea. formatua: E.H.UUUU"
   },
   "dateFormat": "DD/MM/AAAA",
-  "dialogTitle": "Jarrai nazazu kanpainaren berri",
+  "dialogTitle": "Kanpainari buruz jakinarazi iezadazu",
   "donation": {
     "amount": {
       "change": "Aldatu zenbatekoa",
@@ -119,7 +124,7 @@
     },
     "form": {
       "error": {
-        "minimum": "Gutxieneko dohaintza {{ampount}} da"
+        "minimum": "Gutxieneko dohaintza da {{amount}}"
       }
     },
     "frequency": {
@@ -129,26 +134,26 @@
         "weekly": "Asteroko dohaintza bat egin nahi duzu?"
       },
       "each": {
-        "monthly": "hilero",
+        "monthly": "hilabete bakoitzean",
         "oneoff": "Behin",
-        "weekly": "urtero"
+        "weekly": "astean behin"
       },
       "feedback": {
         "monthly": "{{amount}} {{frequency}} ematen ari naiz",
-        "oneoff": "Dohaintzan ari naiz {{amount}}"
+        "oneoff": "Doneatzen ari naiz {{amount}}"
       },
       "monthly": "hilero",
       "oneoff": "bat off",
       "weekly": "astero",
-      "yearly": "urtero"
+      "yearly": "urteroko"
     },
     "iban": "iban",
-    "intro": "Dohaintza egin {{campaign}}",
+    "intro": "Ekarpen bat egin {{org}}",
     "payment": "Ordainketa",
     "payment_methods": {
       "card": "Txartela",
       "default": "Ekarpen egin",
-      "intro": "Nola eman nahi duzu dohaintza?",
+      "intro": "Nola eman nahi duzu?",
       "paypal": "PayPal",
       "sepa": "SEPA",
       "title": "Ordainketa modua"
@@ -157,11 +162,11 @@
     "to": "Dohaintza {{organisation}}"
   },
   "email": {
-    "invalid_domain": "{{domain}} ezin da mezu elektronikorik jaso",
-    "salutation": "Jaun/andrea agurgarria",
-    "salutation_female": "{{target.name}} maitea",
+    "invalid_domain": "{{domain}} Ezinezkoa da posta elektronikoak jasotzea",
+    "salutation": "Jaun/andre agurgarria {{target.last_name}}",
+    "salutation_female": "Agurgarria den andre {{target.last_name}}",
     "salutation_info": "(izena bidali aurretik jarriko da)",
-    "salutation_male": "{{target.name}} maitea",
+    "salutation_male": "Jaun agurgarria {{target.last_name}}",
     "salutation_placeholder": "[Hartzailea] maitea,"
   },
   "error": {
@@ -174,30 +179,30 @@
     "trans": "Ez-binarioa"
   },
   "image": {
-    "addSticker": "eranskailuak gehitu",
+    "addSticker": "Itsatsi pegatinak",
     "addStickerTitle": "Egin klik/Sakatu eranskailua argazkiari gehitzeko",
-    "benefit": "Bidaltzeko irudi bat gehitzeak -eta hurrengo urratsean parteka dezakezuna- zure ekintzak eragin handiagoa izango luke",
+    "benefit": "Bidaltzeko irudi bat gehitzeak –eta hurrengo urratsean parteka dezakezuna– zure ekintza eraginkorrago bihurtuko luke.",
     "options": "Gustatuko litzaizuke",
-    "publish": "Itxura ona du, argitaratu!",
+    "publish": "Ongi dirudi, argitaratu!",
     "select": "aukeratu zure argazkia",
-    "takeTitle": "Atera argazki bat telefonoarekin",
+    "takeTitle": "Atera argazki bat zure telefonoarekin",
     "upload": "Igo argazki bat",
     "wanttoadd": "Irudi bat gehitu nahi duzu?"
   },
   "no": "ez",
   "party": "Festa",
-  "party_helper": "Egin klik alderdi-txip batean bere kide guztiak hautatzeko.",
+  "party_helper": "Egin klik alderdi-txip batean bere kide guztiak hautatzeko",
   "phone": {
     "INVALID_COUNTRY": "Herrialde kodea falta da edo baliogabea da",
     "INVALID_LENGTH": "Luzera baliogabea",
     "MISSING": "Beharrezko eremua",
     "NOT_A_NUMBER": "Telefono zenbaki baliogabea",
     "TOO_LONG": "Zenbakia luzeegia",
-    "TOO_SHORT": "zenbakia laburregia"
+    "TOO_SHORT": "Zenbakia laburregia"
   },
   "postcode": {
-    "notFound": "Posta-kode hau ez dirudi zure herrialdean existitzen denik.",
-    "wrongLength": "Zure herrialderako {{length}} -en espero den iraupena"
+    "notFound": "Postal kode hau ez dirudi zure herrialdean existitzen denik.",
+    "wrongLength": "{{length}} -en zure herrialderako espero den luzera"
   },
   "progress": {
     "donate": "{{total}} dohaintza egin dute.",
@@ -221,12 +226,12 @@
   "required": "Mesedez, bete eremu hau",
   "required field": "Beharrezko eremua",
   "salutations": {
-    "f": "Anderea.",
-    "m": "Jauna.",
-    "other": "Bestela"
+    "f": "Mendeko Jauna {{name}}",
+    "m": "Agurgarri andre {{name}}",
+    "other": "Maitea {{name}}"
   },
   "select_all": "Denak hautatu",
-  "select_options": "Hainbeste arte hauta dezakezu {{opt}}",
+  "select_options": "Hainbat arte hauta dezakezu {{opt}}",
   "share": {
     "intro": "Primeran, sinatu duzu 👍. Zure eragina biderkatzeko, partekatu urrun eta zabaldu eskaera hau denek ikus dezaten🙏.",
     "message": "Hau sinatu beharko zenuke!",
@@ -240,7 +245,7 @@
   "submit": "Bidali",
   "supporter": {
     "greeting": "Ongi etorri {{firstname}}!",
-    "not_you": "zu ez?",
+    "not_you": "ez zu?",
     "welcome": "Ongi etorri berriro {{firstname}}!"
   },
   "supporterHint": "{{name}}, {{area}}",
@@ -250,25 +255,25 @@
       "empty": "Hautatu beste herrialde bat, ez dago inor harremanetan jartzeko {{country}}",
       "undefined": "Aukeratu herrialde bat"
     },
-    "missing": "Hautatu gutxienez bat {{total}}",
+    "missing": "Hauekietatik gutxienez bat hautatu {{total}}",
     "postcode": {
       "empty": "ez dago inor harremanetan jartzeko {{area}}",
       "undefined": "Sartu zure posta-kodea"
     },
-    "random_one": "Gure {{total}} helburu garrantzitsuenetako bat hautatu dugu",
-    "random_other": "Gure {{total}} helburu garrantzitsuenetatik {{count}} hautatu dugu",
+    "random_one": "{{total}} -eko gure helburu garrantzitsuenetako bat hautatu genuen.",
+    "random_other": "Gure {{total}} -eko helburu garrantzitsuenetako hautatutako {{count}}",
     "selected": "{{total}} hautatuta"
   },
   "twitter": {
     "actionText": "Sinatu nuen. zuk ere egin beharko zenuke",
     "again": "Txio egin beste pertsona bati",
-    "choice": "Zer egin nahiko zenuke hurrengoan?",
+    "choice": "Zer egin nahi duzu hurrengoan?",
     "instruction": "Mesedez, osatu txioa leiho berrian bidaltzen (twitter.com-en)",
-    "organisation": "Zure erakundearen twitter kontua",
+    "organisation": "Zure erakundearen Twitter kontua",
     "screenName": "Twitter kontua"
   },
-  "unknown postcode": "posta-kode ezezaguna",
+  "unknown postcode": "ezagutzen ez den posta-kodea",
   "url": "Erakundearen webgunea",
   "yes": "bai",
-  "you need to be 18 years old": "18 urte izan behar dituzu"
+  "you need to be 18 years old": "18 urteko izan behar duzu."
 }
