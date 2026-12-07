@@ -234,7 +234,9 @@ const TextQuestion = ({ json, form }) => {
       />
       {suggestion && (
         <Alert severity="info" title="suggestion">
-          <AlertTitle>some talking points for you</AlertTitle>
+          <AlertTitle>
+            {t("ai.talkingPoint", "Some talking points for you")}
+          </AlertTitle>
           {suggestion}
         </Alert>
       )}
