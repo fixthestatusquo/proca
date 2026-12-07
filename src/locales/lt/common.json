@@ -1,7 +1,7 @@
 {
   "Address": "Adresas",
   "Amount": "Suma",
-  "Another": "Kitas",
+  "Another": "Dar vienas",
   "Birthdate": "Gimimo data",
   "City": "Miestas",
   "Comment": "Komentaras",
@@ -20,8 +20,8 @@
   "Other": "Kita",
   "Phone": "telefonas",
   "Postal Code": "Pašto kodas",
-  "Salutation": "Pasveikinimas",
-  "Shareable link": "Dalijama nuoroda",
+  "Salutation": "Kreipinys",
+  "Shareable link": "Nuoroda, kurią galima dalytis",
   "Sorry, we couldn't save": "Deja, nepavyko išsaugoti",
   "Street": "Gatvė",
   "Subject": "Tema",
@@ -34,34 +34,39 @@
     "eci": "eci",
     "email": "Siųsti el. laišką",
     "join": "Prisijunkite prie",
-    "pledge": "Prisiekite dabar!",
+    "pledge": "Prisidėkite dabar!",
     "register": "Registruotis",
     "remindeSent": "Išsiųstas priminimas",
-    "reminder": "Primink man vėliau",
+    "reminder": "Vėliau man primink",
     "reminderEmail": "Priminkite man el. paštu",
     "share": "Dalintis",
     "sign": "Siųsti",
     "stayInformed": "Gauti naujausią informaciją",
-    "takeAction": "Imkitės veiksmų!",
+    "takeAction": "Imkitės veiksmų",
     "twitter": "Tweet"
   },
   "ai": {
+    "another": "Duokite man dar vieną",
     "button": "Padėkite man jį parašyti",
-    "tip": "Čia galite įterpti punktus, kuriuose bus pateiktas tekstas, ir paspausti mygtuką „{{button}} “ arba patys parašyti pranešimą",
-    "loading": "Dirbtinis intelektas darbe",
     "check": "Šią žinutę parašė dirbtinis intelektas, raginame ją perskaityti ir pritaikyti, kad ji būtų kuo paveikesnė.",
-    "another": "Duokite man dar vieną"
+    "emoji": "Emojių negalima įkelti. Norėdami tęsti, juos pašalinkite.",
+    "error": "Dirbtinis intelektas negalėjo parašyti šios žinutės, prašome pabandyti dar kartą arba parašykite ją patys",
+    "loading": "Dirbtinis intelektas darbe",
+    "talkingPoint": "Keletas temų, apie kurias galėtumėte pakalbėti",
+    "tip": "Čia galite įterpti punktus, kuriuose bus pateiktas tekstas, ir paspausti mygtuką „{{button}} “ arba patys parašyti pranešimą",
+    "too_long": "Jūsų tekstas per ilgas ({{count}}/{{max}}), prašome jį sutrumpinti",
+    "wait": "Prašome palaukti, kol dirbtinis intelektas baigs rašyti"
   },
   "camera": {
-    "start": "įjungti fotoaparatą",
+    "start": "įjunkite kamerą",
     "take": "Nufotografuokite",
-    "take-another": "Paimkite dar vieną"
+    "take-another": "Paimk dar vieną"
   },
-  "closed": "##Dėkojame {{total}} rėmėjams!\n\nŠią akciją užbaigėme, tačiau mūsų darbas čia nesibaigia, todėl prašome **palikti savo el. paštą, kad būtumėte informuoti apie tolesnius veiksmus**.",
-  "confirm": "Ar tikrai?",
+  "closed": "##Ačiū „ {{total}} “ rėmėjams!\n\nŠią akciją baigėme, tačiau mūsų darbas tuo nesibaigia, todėl **palikite savo el. pašto adresą, kad būtumėte informuoti apie tolesnius veiksmus**",
+  "confirm": "Ar esi tikras?",
   "consent": {
     "actionConfirmed": "Patvirtintas veiksmas",
-    "actionRejected": "Veiksmas sėkmingai atšauktas",
+    "actionRejected": "Veiksmas buvo sėkmingai atšauktas",
     "button": {
       "opt-in": "ir gauti informaciją",
       "opt-out": "ir neinformuokite manęs"
@@ -73,26 +78,26 @@
         "opt-out": "Ne, prašau, jokių naujienų"
       }
     },
-    "confirm": "<0> Ar tikrai? </0> <1> Pasirinkę „Ne“, negalėsite sužinoti, ar ši kampanija yra sėkminga, ar reikia imtis daugiau veiksmų, kad ją laimėtume. Jei pasirinksite „Taip“, informuosime jus apie šią ir kitas skubias kampanijas. </1> <2> Galite bet kada atsisakyti prenumeratos. </2>",
-    "confirmAction": "Patvirtinimo nuorodą išsiuntėme el. paštu šiuo adresu:\n {{email}}.\nPrašome dabar atsiimti laišką ir spustelėti jame esančią nuorodą (patikrinkite nepageidaujamų laiškų aplanką!).\n Tik tada jūsų veiksmas bus įskaitytas!\nJūsų patvirtinimas yra labai svarbus veiksmo politiniam svoriui. Taip užtikrinama, kad už kiekvieno pateikto dokumento slypi tikras asmuo. Lauksime jūsų patvirtinimo...",
+    "confirm": "<0>Ar esate tikri?</0><1>Pasirinkę „Ne“, negalėsite sužinoti, ar ši kampanija yra sėkminga, ar mums reikia imtis papildomų veiksmų, kad ją laimėtume. Jei pasirinksite „Taip“, mes jus informuosime apie šią ir kitas skubias mūsų kampanijas.</1><2>Galite atsisakyti prenumeratos bet kuriuo metu.</2>",
+    "confirmAction": "Prašome nedelsiant patikrinti savo el. paštą ir paspausti jame esančią nuorodą (patikrinkite ir šlamšto aplanką!).\nTik tada jūsų veiksmas bus įskaitytas!\nJūsų patvirtinimas yra itin svarbus, kad šis veiksmas turėtų politinę reikšmę. Tai užtikrina, kad už kiekvieno pateikto prašymo stovi realus asmuo. Laukiame jūsų patvirtinimo...",
     "confirmOptIn": "Nepamirškite patikrinti savo pašto dėžutės (įskaitant nepageidaujamų laiškų aplanką!) ir patvirtinti el. pašto prenumeratą.",
-    "emailSent": "Išsiuntėme jums laišką adresu {email}!",
+    "emailSent": "Jums išsiuntėme el. laišką adresu {{email}}!",
     "implicit": "Pateikite šią formą, kad gautumėte el. laiškus iš {{name}}",
-    "intro": "Sužinokite daugiau apie mūsų kampanijas, veiksmus ir {{campaign}} pažangą",
+    "intro": "Sužinokite daugiau apie mūsų kampanijas, veiksmus ir „ {{campaign}} “ pažangą",
     "opt-in": "Taip, noriu, kad {{partner}} informuotų mane el. paštu",
     "opt-in-both": "Taip, noriu, kad {{partner}} ir {{lead}} informuotų mane el. paštu",
-    "opt-out": "Ne, nesiųskite man el. Laiškų ir neatnaujinkite",
+    "opt-out": "Ne, ateityje man nesiųskite el. laiškų ir nepranešinėkite naujienų",
     "optInConfirmed": "Prenumerata patvirtinta",
     "processing": "Jūsų asmeninė informacija bus saugoma ir saugoma. Pateikdami informaciją sutinkate naudoti duomenis ir slapukus pagal mūsų <1> privatumo politiką </1>",
     "processing-nocookie": "Jūsų asmeninė informacija bus saugoma ir saugoma. Pateikdami informaciją sutinkate, kad duomenys būtų naudojami pagal mūsų <1> privatumo politiką </1>",
     "required": "Norint dalyvauti, reikia jūsų sutikimo."
   },
-  "customize_text": "Raginame jus perskaityti ir pritaikyti ją, kad poveikis būtų kuo didesnis.",
+  "customize_text": "Raginame jus jį perskaityti ir pritaikyti savo poreikiams, kad pasiektumėte kuo didesnį poveikį",
   "date": {
     "error": "negaliojanti data. formatas: DD.MM.MM.YYYYY"
   },
   "dateFormat": "DD/MM/YYYY",
-  "dialogTitle": "Informuokite mane apie kampaniją",
+  "dialogTitle": "Praneškite man apie kampaniją",
   "donation": {
     "amount": {
       "change": "Pakeisti sumą",
@@ -114,12 +119,12 @@
           "iban": "iban"
         }
       },
-      "general": "bendras",
+      "general": "bendrasis",
       "initialisation": "iniciacija"
     },
     "form": {
       "error": {
-        "minimum": "Mažiausia auka yra {{ampount}}"
+        "minimum": "Mažiausia auka yra {{amount}}"
       }
     },
     "frequency": {
@@ -131,7 +136,7 @@
       "each": {
         "monthly": "kiekvieną mėnesį",
         "oneoff": "Kai",
-        "weekly": "kiekvienais metais"
+        "weekly": "kiekvieną savaitę"
       },
       "feedback": {
         "monthly": "Aukoju {{amount}} {{frequency}}",
@@ -140,15 +145,15 @@
       "monthly": "kas mėnesį",
       "oneoff": "vienkartinis",
       "weekly": "savaitinis",
-      "yearly": "metinis"
+      "yearly": "kasmet"
     },
     "iban": "iban",
-    "intro": "Paaukoti {{campaign}}",
-    "payment": "Mokėjimas",
+    "intro": "Paaukokite {{org}}",
+    "payment": "Apmokėjimas",
     "payment_methods": {
       "card": "Kortelė",
       "default": "Paaukoti",
-      "intro": "Kaip norite aukoti?",
+      "intro": "Kaip norėtumėte paaukoti?",
       "paypal": "\"PayPal\"",
       "sepa": "SEPA",
       "title": "Mokėjimo būdas"
@@ -158,10 +163,10 @@
   },
   "email": {
     "invalid_domain": "{{domain}} negalima gauti el. laiškų",
-    "salutation": "Gerbiamasis ponas (ponia)",
-    "salutation_female": "Gerbiama {{target.name}}",
+    "salutation": "Gerbiamas pone / ponia {{target.last_name}}",
+    "salutation_female": "Gerb. ponia {{target.last_name}}",
     "salutation_info": "(vardas bus įrašytas prieš siunčiant)",
-    "salutation_male": "Gerbiamas {{target.name}}",
+    "salutation_male": "Gerbiamas pone {{target.last_name}}",
     "salutation_placeholder": "Gerbiamas [gavėjas],"
   },
   "error": {
@@ -174,63 +179,63 @@
     "trans": "Ne binarinis"
   },
   "image": {
-    "addSticker": "pridėti lipdukų",
+    "addSticker": "pridėti lipdukus",
     "addStickerTitle": "Spustelėkite / bakstelėkite, jei norite pridėti lipduką prie nuotraukos",
-    "benefit": "Pridėjus siunčiamą paveikslėlį, kuriuo galėsite pasidalyti kitame žingsnyje, jūsų veiksmas taptų paveikesnis.",
+    "benefit": "Pridėjus siunčiamą paveikslėlį – kurį kitame žingsnyje galėsite pasidalinti – jūsų veiksmas turės didesnį poveikį",
     "options": "Ar norėtumėte",
-    "publish": "Atrodo gerai, paskelbti!",
+    "publish": "Atrodo gerai, publikuok!",
     "select": "pasirinkite nuotrauką",
-    "takeTitle": "Nufotografuokite nuotrauką telefonu",
+    "takeTitle": "Nufotografuokite savo telefonu",
     "upload": "Įkelti nuotrauką",
-    "wanttoadd": "Ar norite pridėti paveikslėlį?"
+    "wanttoadd": "Ar norite įkelti paveikslėlį?"
   },
   "no": "ne",
-  "party": "Šalis",
-  "party_helper": "Spustelėkite partijos žetoną, kad pasirinktumėte visus jos narius.",
+  "party": "Vakarėlis",
+  "party_helper": "Spustelėkite partijos žetoną, kad pažymėtumėte visus jos narius",
   "phone": {
-    "INVALID_COUNTRY": "trūkstamas arba negaliojantis šalies kodas.",
-    "INVALID_LENGTH": "Netinkamas ilgis",
+    "INVALID_COUNTRY": "trūksta šalies kodo arba jis neteisingas",
+    "INVALID_LENGTH": "Neteisingas ilgis",
     "MISSING": "privalomas laukas",
-    "NOT_A_NUMBER": "Netinkamas telefono numeris",
-    "TOO_LONG": "per ilgas skaičius",
-    "TOO_SHORT": "per trumpas skaičius"
+    "NOT_A_NUMBER": "Neteisingas telefono numeris",
+    "TOO_LONG": "skaičius per ilgas",
+    "TOO_SHORT": "skaičius per trumpas"
   },
   "postcode": {
-    "notFound": "šis pašto indeksas jūsų šalyje neegzistuoja",
-    "wrongLength": "numatoma {{length}} trukmė jūsų šalyje"
+    "notFound": "Atrodo, kad šio pašto kodo jūsų šalyje nėra",
+    "wrongLength": "numatoma „ {{length}} “ trukmė jūsų šalyje"
   },
   "progress": {
-    "donate": "{{total}} paaukojo. Eikime į {{goal}}",
-    "email": "{{total}} išsiuntė el. laišką. Eikime į {{goal}}",
-    "pledge": "{{total}} įsipareigojo. Eikime į {{goal}}",
-    "register": "{{total}} užsiregistravo. Eikime į {{goal}}",
-    "share": "{{total}} dalijosi. Eikime į {{goal}}",
-    "sign": "{{total}} pasirašė. Pasiekime {{goal}}",
-    "twitter": "{{total}} twitted. Eikime į {{goal}}"
+    "donate": "{{total}} paaukojo.",
+    "email": "{{total}} išsiuntėme el. laišką.",
+    "pledge": "{{total}} yra įsipareigoję.",
+    "register": "{{total}} yra užsiregistravę.",
+    "share": "{{total}} pasidalino.",
+    "sign": "{{total}} pasirašė.",
+    "twitter": "{{total}} parašiau „Twitter“ žinutę."
   },
   "progressGoal": {
-    "default": "Keliaukime į {{goal}}",
-    "sign": "Keliaukime į {{goal}}"
+    "default": "Pereikime prie {{goal}}",
+    "sign": "Eikime į {{goal}}"
   },
   "read more": "skaityti daugiau",
   "region": "Regionas",
   "register": "Pridėti mano vardą",
   "reminder": {
-    "intro": "Žinome, kad jūsų vyriausybė prašo daug informacijos. Išsiųsime jums vieną el. laišką, kad primintume užpildyti formą vėliau."
+    "intro": "Žinome, kad jūsų vyriausybė prašo pateikti daug informacijos. Jums išsiųsime vieną el. laišką, kad primintume vėliau užpildyti formą"
   },
   "required": "Užpildykite šį laukelį",
   "required field": "Privalomas laukas",
   "salutations": {
-    "f": "M.",
-    "m": "Mr.",
-    "other": "Kita"
+    "f": "Gerbiamas pone, {{name}}",
+    "m": "Gerb. ponia, {{name}}",
+    "other": "Gerbiamas {{name}}"
   },
-  "select_all": "Pasirinkite visus",
+  "select_all": "Pažymėti viską",
   "select_options": "Galite pasirinkti iki {{opt}}",
   "share": {
     "intro": "Puiku, jūs pasirašėte 👍. Norėdami padauginti savo poveikį, dalinkitės toli ir plačiai, kad visi matytų šią peticiją🙏.",
     "message": "Turėtumėte tai pasirašyti!",
-    "title": "Beveik baigta! Ženkite kitą žingsnį."
+    "title": "Jau beveik baigta! Ženkite kitą žingsnį."
   },
   "step": {
     "eci": {
@@ -239,8 +244,8 @@
   },
   "submit": "Pateikti",
   "supporter": {
-    "greeting": "Sveiki atvykę į {{firstname}}!",
-    "not_you": "ne jūs?",
+    "greeting": "Sveiki atvykę, „ {{firstname}} “!",
+    "not_you": "ne tu?",
     "welcome": "Sveiki sugrįžę {{firstname}}!"
   },
   "supporterHint": "{{name}}, {{area}}",
@@ -250,24 +255,24 @@
       "empty": "Pasirinkite kitą šalį, nėra su kuo susisiekti {{country}}",
       "undefined": "Pasirinkite šalį"
     },
-    "missing": "Pasirinkite bent vieną iš {{total}}",
+    "missing": "Pasirinkite bent 1 iš {{total}}",
     "postcode": {
       "empty": "nėra su kuo susisiekti {{area}}",
       "undefined": "Įveskite savo pašto kodą"
     },
-    "random_one": "Pasirinktas vienas iš mūsų {{total}} svarbiausių tikslų.",
-    "random_other": "Atrinkta {{count}} iš mūsų {{total}} svarbiausių tikslų.",
+    "random_one": "Pasirinkome vieną iš svarbiausių mūsų „ {{total}} “ tikslų",
+    "random_other": "Pasirinkti „ {{count}} “ iš mūsų „ {{total}} “ svarbiausių objektų",
     "selected": "{{total}} pasirinktas"
   },
   "twitter": {
     "actionText": "Aš pasirašiau. tu taip pat turėtum",
     "again": "Tweet kitam asmeniui",
-    "choice": "Ką norėtumėte daryti toliau?",
+    "choice": "Ką norėtum daryti toliau?",
     "instruction": "Užpildykite tweet siuntimą naujame lange (twitter.com)",
-    "organisation": "Jūsų organizacijos \"Twitter\" paskyra",
-    "screenName": "\"Twitter\" paskyra"
+    "organisation": "Jūsų organizacijos „Twitter“ paskyra",
+    "screenName": "„Twitter“ paskyra"
   },
-  "unknown postcode": "nežinomas pašto indeksas",
+  "unknown postcode": "nežinomas pašto kodas",
   "url": "Organizacijos svetainė",
   "yes": "taip",
   "you need to be 18 years old": "jums reikia 18 metu"
