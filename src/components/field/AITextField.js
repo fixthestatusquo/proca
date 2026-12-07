@@ -9,6 +9,7 @@ import SvgIcon from "@material-ui/core/SvgIcon";
 import { useTheme } from "@material-ui/core/styles";
 import Alert from "@material-ui/lab/Alert";
 import dispatch from "@lib/event";
+import { hasEmoji } from "@lib/text";
 import { makeStyles } from "@material-ui/core/styles";
 
 // length as EUSurvey might count it, the strictest version: UTF-8 bytes (ä, é, č... are 2 bytes)
@@ -16,12 +17,6 @@ import { makeStyles } from "@material-ui/core/styles";
 const encoder = new TextEncoder();
 export const surveyLength = value =>
   encoder.encode((value || "").replace(/\r?\n/g, "\r\n")).length;
-
-// only what is displayed as a picture. Not \p{Emoji}: it also matches digits, # and *
-// - Passes: 42, 8, #, *, space + line break, ©, ™
-// - Blocked: 💧 ⚡ ❤️ 🇩🇪 👍🏽
-const emojiRegex = /\p{Emoji_Presentation}|\p{Extended_Pictographic}\uFE0F/u;
-export const hasEmoji = value => emojiRegex.test(value || "");
 
 const useStyles = makeStyles({
   alertStack: {

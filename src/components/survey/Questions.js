@@ -12,6 +12,7 @@ import Ranking from "@components/field/Ranking";
 import AITextField from "@components/field/AITextField";
 import SnowflakeTextField from "@components/field/SnowflakeTextField";
 import { useTranslation } from "react-i18next";
+import { hasEmoji } from "@lib/text";
 import Select from "@components/field/Select";
 import { validateAndFocus } from "./EUSurvey";
 
@@ -197,8 +198,11 @@ const AITextQuestion = ({ json, form }) => {
 
 const TextQuestion = ({ json, form }) => {
   const classes = useStyles({ margin: +json.margin });
+  const { t } = useTranslation();
   const multiline = json.title.length > 30 && json.maxCharacters > 100;
   const labelInside = json.title.length <= 30;
+  const checkEmoji = json.checkEmoji ?? true; // EUSurvey seems to reject emojis
+  const errorMessage = form.formState.errors[json.attributeName]?.message;
   return (
     <Box className={classes.elementMarginTop}>
       {!labelInside && <FormLabel component="legend">{json.title}</FormLabel>}
@@ -212,9 +216,18 @@ const TextQuestion = ({ json, form }) => {
         inputProps={{
           maxLength: json.maxCharacters || 100,
         }}
+        validate={value =>
+          !checkEmoji || !hasEmoji(value)
+            ? true
+            : t(
+                "ai.emoji",
+                "Emojis can't be submitted. Remove them to continue."
+              )
+        }
         helperText={
-          !labelInside &&
-          `${(form.watch(json.attributeName) || "").length}/${json.maxCharacters || 100} characters`
+          errorMessage ||
+          (!labelInside &&
+            `${(form.watch(json.attributeName) || "").length}/${json.maxCharacters || 100} characters`)
         }
       />
     </Box>
@@ -287,8 +300,6 @@ const MultipleChoiceInput = ({ json, form, findQuestionById }) => {
 };
 
 const SelectionQuestion = ({ json, answers, form, findQuestionById }) => {
-  const labelInside = json.title.length <= 85;
-
   // for this type, the dependent depends on all responses to a question
   // example 160002720 from animalconsult
   const dependentIds = json?.dependentElements || [];
@@ -365,7 +376,6 @@ const Survey = ({
   handleNext = undefined,
   ids: questionIds,
   questions,
-  selection, // { selection: [id, ...] or undefined
 }) => {
   const { t } = useTranslation();
 

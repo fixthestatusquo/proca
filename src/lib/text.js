@@ -115,6 +115,12 @@ const truncate = (text, nbParagraphs) => {
   return paragraphs.slice(0, max).join("\n\n");
 };
 
+// only what is displayed as a picture. Not \p{Emoji}: it also matches digits, # and *
+// - Passes: 42, 8, #, *, space + line break, ©, ™
+// - Blocked: 💧 ⚡ ❤️ 🇩🇪 👍🏽
+const emojiRegex = /\p{Emoji_Presentation}|\p{Extended_Pictographic}\uFE0F/u;
+const hasEmoji = value => emojiRegex.test(value || "");
+
 export {
   toArray,
   toObject,
@@ -124,4 +130,5 @@ export {
   homoSpacify,
   truncate,
   decodeHtmlEntities,
+  hasEmoji,
 };
