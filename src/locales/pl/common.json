@@ -29,12 +29,12 @@
   "Your message": "Twoja wiadomość",
   "action": {
     "consultation": "Wyślij",
-    "default": "Podejmij działanie",
+    "default": "Zacznij działać",
     "donate": "Przekaż darowiznę",
     "eci": "Podpisz EIO",
     "email": "Wyślij wiadomość e-mail",
     "join": "Dołącz",
-    "pledge": "Zastaw się teraz!",
+    "pledge": "Złóż deklarację już teraz!",
     "register": "Zarejestruj",
     "remindeSent": "Przypomnienie wysłane",
     "reminder": "Przypomnij mi później",
@@ -46,11 +46,16 @@
     "twitter": "Tweetnij"
   },
   "ai": {
+    "another": "Daj mi jeszcze jeden",
     "button": "Pomóż mi to napisać",
-    "tip": "W tym miejscu możesz wstawić punktory do tekstu, a następnie kliknąć przycisk „{{button}} ” lub samodzielnie wpisać wiadomość",
-    "loading": "Sztuczna inteligencja w pracy",
     "check": "Ta wiadomość została napisana przez sztuczną inteligencję, zachęcamy do jej przeczytania i dostosowania, aby zmaksymalizować jej wpływ",
-    "another": "Daj mi jeszcze jeden"
+    "emoji": "Nie można przesyłać emotikonów. Usuń je, aby kontynuować.",
+    "error": "Sztuczna inteligencja nie mogła napisać tej wiadomości. Spróbuj ponownie lub napisz ją samodzielnie.",
+    "loading": "Sztuczna inteligencja w pracy",
+    "talkingPoint": "Kilka punktów do omówienia",
+    "tip": "W tym miejscu możesz wstawić punktory do tekstu, a następnie kliknąć przycisk „{{button}} ” lub samodzielnie wpisać wiadomość",
+    "too_long": "Twój tekst jest zbyt długi ({{count}}/{{max}}), proszę go skrócić",
+    "wait": "Proszę poczekać, aż sztuczna inteligencja zakończy pisanie"
   },
   "camera": {
     "start": "uruchom kamerkę",
@@ -87,7 +92,7 @@
     "processing-nocookie": "Twoje dane osobowe będą zachowane w tajemnicy i bezpiecznie przechowywane. Przesyłając informacje wyrażasz zgodę na wykorzystanie danych zgodnie z naszą <1>polityką prywatności</1>",
     "required": "Aby wziąć udział w programie, potrzebna jest zgoda użytkownika"
   },
-  "customize_text": "Zachęcamy do zapoznania się z nim i dostosowania go, aby zmaksymalizować jego wpływ",
+  "customize_text": "Zachęcamy do zapoznania się z tym tekstem i dostosowania go do własnych potrzeb, aby osiągnąć jak najlepszy efekt",
   "date": {
     "error": "Nieprawidłowa data. format: DD.MM.RRRR"
   },
@@ -129,12 +134,12 @@
         "weekly": "Czy ma to być cotygodniowa darowizna?"
       },
       "each": {
-        "monthly": "każdego miesiąca",
+        "monthly": "co miesiąc",
         "oneoff": "Raz",
-        "weekly": "każdego roku"
+        "weekly": "co tydzień"
       },
       "feedback": {
-        "monthly": "Przekazuję darowiznę {{amount}} {{currency}}",
+        "monthly": "Przekazuję darowiznę {{amount}} {{frequency}}",
         "oneoff": "Przekazuję datki {{amount}}"
       },
       "monthly": "miesięcznie",
@@ -143,7 +148,7 @@
       "yearly": "corocznie"
     },
     "iban": "iban",
-    "intro": "Przekaż darowiznę na rzecz {{campaign}}.",
+    "intro": "Przekaż darowiznę na rzecz {{org}}",
     "payment": "Płatność",
     "payment_methods": {
       "card": "Karta",
@@ -158,10 +163,10 @@
   },
   "email": {
     "invalid_domain": "{{domain}} nie może odbierać e-maili",
-    "salutation": "Szanowny Panie/Pani",
-    "salutation_female": "Szanowna Pani",
+    "salutation": "Szanowny Panie/Szanowna Pani {{target.last_name}}",
+    "salutation_female": "Szanowna Pani {{target.last_name}}",
     "salutation_info": "(nazwa zostanie umieszczona przed wysłaniem)",
-    "salutation_male": "Szanowny Panie",
+    "salutation_male": "Szanowny Panie {{target.last_name}}",
     "salutation_placeholder": "Szanowna:y [adresat],"
   },
   "error": {
@@ -186,18 +191,18 @@
   },
   "no": "nie",
   "party": "Partia",
-  "party_helper": "Kliknij żeton imprezy, aby wybrać wszystkich jej członków.",
+  "party_helper": "Kliknij żeton partii, aby zaznaczyć wszystkich jej członków",
   "phone": {
     "INVALID_COUNTRY": "brakujący lub nieprawidłowy kod kraju",
     "INVALID_LENGTH": "Nieprawidłowa długość",
-    "MISSING": "wymagane pole",
+    "MISSING": "pole obowiązkowe",
     "NOT_A_NUMBER": "Nieprawidłowy numer telefonu",
-    "TOO_LONG": "zbyt długi numer",
-    "TOO_SHORT": "zbyt krótki numer"
+    "TOO_LONG": "numer jest zbyt długi",
+    "TOO_SHORT": "numer jest za krótki"
   },
   "postcode": {
-    "notFound": "Wydaje się, że ten kod pocztowy nie istnieje w Twoim kraju.",
-    "wrongLength": "Przewidywana długość {{length}} dla danego kraju"
+    "notFound": "Wygląda na to, że ten kod pocztowy nie istnieje w Twoim kraju",
+    "wrongLength": "przewidywana długość adresu {{length}} dla Twojego kraju"
   },
   "progress": {
     "donate": "Przekazano {{total}}.",
@@ -221,9 +226,9 @@
   "required": "Proszę wypełnić to pole",
   "required field": "Wymagane pole",
   "salutations": {
-    "f": "Pani.",
-    "m": "Pan.",
-    "other": "Inne"
+    "f": "Szanowny Panie, {{name}}",
+    "m": "Szanowna Pani, {{name}}",
+    "other": "Szanowny {{name}}"
   },
   "select_all": "Wybierz wszystko",
   "select_options": "Możesz wybrać maksymalnie {{opt}}",
@@ -239,7 +244,7 @@
   },
   "submit": "Prześlij",
   "supporter": {
-    "greeting": "Witamy {{firstname}}!",
+    "greeting": "Witaj, {{firstname}}!",
     "not_you": "to nie ty?",
     "welcome": "Witamy z powrotem {{firstname}}!"
   },
@@ -250,10 +255,10 @@
       "empty": "Wybierz inny kraj, nie ma nikogo, z kim można się skontaktować w {{country}}.",
       "undefined": "Wybierz kraj"
     },
-    "missing": "Wybierz co najmniej jeden z następujących {{total}}",
+    "missing": "Wybierz co najmniej 1 z poniższych: {{total}}",
     "postcode": {
       "empty": "nie ma z kim się skontaktować w {{area}}",
-      "undefined": "Wprowadź swój kod pocztowy"
+      "undefined": "Wpisz swój kod pocztowy"
     },
     "random_one": "Wybrano jeden z naszych {{total}} najważniejszych celów",
     "random_other": "Wybrano {{count}} z naszych {{total}} najważniejszych celów",
