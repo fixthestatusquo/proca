@@ -8,19 +8,19 @@
   "Copied!": "Kopieéiert!",
   "Copy to clipboard": "Kopie op d'Ausschnëttstafel",
   "Country": "Land",
-  "Download": "Download",
+  "Download": "Eroflueden",
   "Download explanation": "Ärt Dokument ass elo fäerdeg, mir schécken Iech et och per E-Mail",
   "Email": "E-Mail",
   "First name": "Virnumm",
   "Language": "Sprooch",
   "Last name": "Familljennumm",
-  "Locality": "Uertschaft",
+  "Locality": "Lokalitéit",
   "Next": "Nächst",
   "Organisation": "Organisatioun",
   "Other": "Aneres",
   "Phone": "Telefon",
-  "Postal Code": "Postleitzuel",
-  "Salutation": "Salut",
+  "Postal Code": "Postcode",
+  "Salutation": "Salutatioun",
   "Shareable link": "Deelbare Link",
   "Sorry, we couldn't save": "Pardon, mir konnten net späicheren",
   "Street": "Strooss",
@@ -32,36 +32,41 @@
     "default": "Handelt",
     "donate": "Spenden",
     "eci": "Ënnerschreift d'ECI",
-    "email": "Schéckt eng E-Mail",
+    "email": "E-Mail schécken",
     "join": "Maacht mat",
     "pledge": "Verspriech elo!",
     "register": "Registréieren",
     "remindeSent": "Erënnerung geschéckt",
-    "reminder": "Erënnert mech méi spéit",
+    "reminder": "Erënner mech spéider",
     "reminderEmail": "Erënnert mech per E-Mail",
     "share": "Deelen",
     "sign": "Ënnerschreift elo!",
     "stayInformed": "Bleift informéiert",
-    "takeAction": "Gidd aktiv",
+    "takeAction": "Handelt",
     "twitter": "Tweet"
   },
   "ai": {
+    "another": "Generéiert en aneren",
     "button": "Hëlleft mir et ze schreiwen.",
-    "tip": "Dir kënnt hei Bulletpoints fir d'Textererstellung asetzen an op de Knäppchen \"{{button}}\" klicken oder selwer eng Noriicht schreiwen.",
-    "loading": "KI bei der Aarbecht",
     "check": "Eng KI huet dës Noriicht geschriwwen, mir encouragéieren Iech, se ze liesen an unzepassen, fir hiren Impakt ze maximéieren.",
-    "another": "Generéiert en aneren"
+    "emoji": "Emojis kënnen net agereecht ginn. Ewechzehuelen se fir weiderzemaachen.",
+    "error": "D'KI konnt d'Noriicht net schreiwen, probéier et w.e.g. nach eng Kéier oder schreif se selwer.",
+    "loading": "KI bei der Aarbecht",
+    "talkingPoint": "E puer Diskussiounspunkten fir dech",
+    "tip": "Dir kënnt hei Bulletpoints fir d'Textererstellung asetzen an op de Knäppchen \"{{button}}\" klicken oder selwer eng Noriicht schreiwen.",
+    "too_long": "Äre Text ass ze laang ({{count}}/{{max}}), w.e.g. verkierzt en.",
+    "wait": "W.e.g. waart bis d'KI fäerdeg ass mat schreiwen."
   },
   "camera": {
-    "start": "Start der Kamera",
+    "start": "Fänks d'Kamera un",
     "take": "Foto maachen",
-    "take-another": "Huelt eng aner"
+    "take-another": "Huelt nach een."
   },
-  "closed": "##Merci un {{total}} Supporter!\n\nMir hunn dës Aktioun zougemaach, awer eis Aarbecht ass net hei op en Enn, also **Loosst w.e.g. Är E-Mail fir iwwer déi nächst Schrëtt informéiert ze bleiwen**",
-  "confirm": "Bass du secher?",
+  "closed": "##Merci un d'Ënnerstëtzer vum {{total}}!\n\nMir hu dës Aktioun ofgeschloss, mee eis Aarbecht geet hei net op en Enn. Gitt w.e.g. **ären E-Mail un, fir iwwer déi nächst Schrëtt informéiert ze bleiwen**.",
+  "confirm": "Bass du sécher?",
   "consent": {
     "actionConfirmed": "Aktioun confirméiert",
-    "actionRejected": "D'Aktioun gouf erfollegräich annuléiert",
+    "actionRejected": "D'Aktioun gouf erfollegräich ofgesot.",
     "button": {
       "opt-in": "a kréien Informatiounen",
       "opt-out": "an haalt mech net um Laafenden"
@@ -76,7 +81,7 @@
     "confirm": "<0>Sidd Dir sécher?</0><1> Andeems Dir 'Nee' auswielt, kënnt Dir net erausfannen ob dës Campagne erfollegräich ass, oder ob et méi Aktioune gëtt, déi mir zesumme mussen ënnerhuelen fir ze gewannen. Wann Dir 'Jo' auswielt, halen mir Iech iwwer dës an eis aner dréngend Campagnen um Lafenden.</1><2>Dir kënnt Iech zu all Moment ofmellen.</2>",
     "confirmAction": "Rufft w.e.g. d'E-Mail direkt ob a klickt op de Link deen se enthält (kuckt Äre Spam-Dossier!).\n Nëmmen da wäert Är Aktioun zielen!\nÄr Bestätegung ass entscheedend fir d'politesch Gewiicht vun der Aktioun. Dëst garantéiert datt et eng real Persoun hannert all Soumissioun ass. Mir waarden op Är Bestätegung ...",
     "confirmOptIn": "Vergiesst net Är Mailbox ze kontrolléieren (inklusiv Äre Spam-Dossier!)",
-    "emailSent": "Mir hunn Iech eng E-Mail op {{email}} geschéckt!",
+    "emailSent": "Mir hunn Iech eng E-Mail un {{email}} geschéckt!",
     "implicit": "Schéckt dëse Formulaire of fir E-Maile vum {{name}} ze kréien",
     "intro": "Fannt méi iwwer eis Campagnen, Aktiounen an {{campaign}} Fortschrëtter eraus",
     "opt-in": "Jo, ech wëll datt {{partner}} mech per E-Mail informéiert",
@@ -89,10 +94,10 @@
   },
   "customize_text": "Mir encouragéieren Iech, et ze liesen an unzepassen, fir säi Impakt ze maximéieren.",
   "date": {
-    "error": "ongëlteg Datum. Format: DD.MM.JJJJ"
+    "error": "ongëltegt Datum. Format: DD.MM.JJJJ"
   },
   "dateFormat": "DD/MM/JJJJ",
-  "dialogTitle": "Halt mech iwwer d'Campagne informéiert",
+  "dialogTitle": "Halt mech iwwert d'Kampagne op dem neiste Stand.",
   "donation": {
     "amount": {
       "change": "Betrag änneren",
@@ -101,7 +106,7 @@
     "average": "Den Duerchschnëttsdon ass {{amount}}",
     "button": {
       "cta": {
-        "monthly": "Spenden {{amount}} all Mount",
+        "monthly": "Spent {{amount}} all Mount",
         "oneoff": "Spenden {{amount}}"
       }
     },
@@ -119,7 +124,7 @@
     },
     "form": {
       "error": {
-        "minimum": "De Minimum Don ass {{amount}}"
+        "minimum": "Déi minimal Spende ass {{amount}}"
       }
     },
     "frequency": {
@@ -129,9 +134,9 @@
         "weekly": "Maacht et all Mount?"
       },
       "each": {
-        "monthly": "all Woch",
+        "monthly": "all Mount",
         "oneoff": "Eemol",
-        "weekly": "all Mount"
+        "weekly": "all Woch"
       },
       "feedback": {
         "monthly": "Ech spenden {{amount}} {{frequency}}",
@@ -140,28 +145,28 @@
       "monthly": "monatlecht",
       "oneoff": "eemol",
       "weekly": "wöchentlech",
-      "yearly": "jäerlech"
+      "yearly": "jährlech"
     },
     "iban": "IBAN",
-    "intro": "Spenden op {{campaign}}",
+    "intro": "Spenden un {{org}}",
     "payment": "Bezuelung",
     "payment_methods": {
       "card": "Kaart",
       "default": "Spenden",
       "intro": "Wéi wëllt Dir spenden?",
       "paypal": "PayPal",
-      "sepa": "SEPA",
+      "sepa": "Eenheetlech Euro-Bezuelungsberäich",
       "title": "Bezuelmethod"
     },
-    "thanks": "Merci fir Ären Don!",
+    "thanks": "Merci fir Är Spende!",
     "to": "Don un {{organisation}}"
   },
   "email": {
     "invalid_domain": "{{domain}} kann kéng E-Maile kréien",
-    "salutation": "Léif Här / Madame",
-    "salutation_female": "Léif {{target.name}}",
+    "salutation": "Léif Här/Madamm {{target.last_name}}",
+    "salutation_female": "Léif Madame {{target.last_name}}",
     "salutation_info": "(Den Numm vum Empfänger gëtt virum Versand agesat)",
-    "salutation_male": "Léif {{target.name}}",
+    "salutation_male": "Léif Här {{target.last_name}}",
     "salutation_placeholder": "Léif [Empfänger]"
   },
   "error": {
@@ -174,21 +179,21 @@
     "trans": "net-binär"
   },
   "image": {
-    "addSticker": "addéiere Stickeren",
+    "addSticker": "Füügt Sticker derbäi",
     "addStickerTitle": "Klickt / Tippen fir Sticker op d'Foto ze addéieren",
-    "benefit": "E Bild bäizefügen fir ze schécken - an dat Dir kënnt um nächste Schrëtt deelen - géif Är Handlung méi beaflosst maachen",
+    "benefit": "Wann Dir e Bild derbäisetzt, dat Dir verschécke kënnt – an dat Dir am nächsten Schrëtt deelen kënnt – géif dat Är Aktioun méi wierzvoll maachen.",
     "options": "Wéils du gären",
-    "publish": "Gesäit gutt aus, publizéieren!",
+    "publish": "Kuckt gutt aus, publizéier!",
     "select": "wielt Är Bild",
-    "takeTitle": "Maacht eng Foto mat Ärem Telefon",
+    "takeTitle": "Maacht e Bild mat dengem Handy.",
     "upload": "Eroplueden eng Foto",
-    "wanttoadd": "Wëllt Dir e Bild addéieren?"
+    "wanttoadd": "Wëllt Dir e Bild derbäisetzen?"
   },
   "no": "Nee",
   "party": "Party",
   "party_helper": "Klickt op e Parteichip, fir all seng Memberen auszewielen.",
   "phone": {
-    "INVALID_COUNTRY": "Fehlt de Lännercode oder ass en ongëlteg.",
+    "INVALID_COUNTRY": "Feelende oder ongëlteg Lännerkennzeechen",
     "INVALID_LENGTH": "Onvalidé Längt",
     "MISSING": "Pflichtfeld",
     "NOT_A_NUMBER": "Onvalidé Telefonsnummer",
@@ -197,7 +202,7 @@
   },
   "postcode": {
     "notFound": "Dëse Postcode schéngt an Ärem Land net ze existéieren.",
-    "wrongLength": "erwaart Längt vun engem {{length}} fir Äert Land"
+    "wrongLength": "erwaart Längt vun der {{length}} fir Äert Land"
   },
   "progress": {
     "donate": "{{total}} hunn gespent.",
@@ -212,25 +217,25 @@
     "default": "Loosst eis op {{goal}}",
     "sign": "Loosst eis {{goal}} erreechen"
   },
-  "read more": "liesen méi",
+  "read more": "Weider liesen",
   "region": "Regioun",
   "register": "Füügt mäi Numm dobäi",
   "reminder": {
-    "intro": "Mir wëssen, Är Regierung freet vill Informatioun. Mir schécken Iech eng eenzeg E-Mail fir Iech drun ze erënneren de Formulaire méi spéit auszefëllen"
+    "intro": "Mir wëssen, datt Är Regierung vill Informatiounen freet. Mir schécken Iech eng eenzeg E-Mail, fir Iech drun ze erënneren, de Formulaire méi spéit auszefëllen."
   },
   "required": "néideg",
   "required field": "néidegt Feld",
   "salutations": {
-    "f": "Léif {{target.name}}",
-    "m": "Léiwen {{target.name}}",
-    "other": "Léif {{target.name}}"
+    "f": "Léif Här {{name}}",
+    "m": "Léif Madame {{name}}",
+    "other": "Léif {{name}}"
   },
   "select_all": "Alles auswielen",
   "select_options": "Dir kënnt bis zu auswielen. {{opt}}",
   "share": {
-    "intro": "Super, du hues ënnerschriwwen 👍. Fir Ären Impakt ze multiplizéieren, deelt wäit a breet fir sécherzestellen datt jiddereen dës Petitioun gesäit 🙏.",
+    "intro": "Super, du hues ënnerschriwwen 👍. Fir däi Afloss ze vergréisseren, deelt et wäit a breet, sou datt jiddereen dës Petitioun gesäit 🙏.",
     "message": "Dir sollt dëst ënnerschreiwen!",
-    "title": "Bal fäerdeg! Huelt de nächste Schrëtt."
+    "title": "Bal fäerdeg! Maacht de nächste Schrëtt."
   },
   "step": {
     "eci": {
@@ -250,19 +255,19 @@
       "empty": "Wielt en anert Land, et gëtt keen ze kontaktéieren an {{country}}",
       "undefined": "Wielt e Land"
     },
-    "missing": "Wielt op d'mannst een aus {{total}}",
+    "missing": "Wielt op d'mannst 1 aus {{total}}",
     "postcode": {
       "empty": "et gëtt keen ze kontaktéieren an {{area}}",
       "undefined": "Gitt Äre Postcode an"
     },
-    "random_one": "Wielt ee vun eise {{total}} wichtegsten Ziler",
-    "random_other": "Ausgewielt {{count}} vun eise {{total}} wichtegst Ziler",
+    "random_one": "Eent vun eise wichtegste Ziler am Kader vun der Strategie {{total}}, gouf ausgewielt.",
+    "random_other": "Ausgewielte {{count}} vun eise wichtegste Ziler am {{total}}",
     "selected": "{{total}} ausgewielt"
   },
   "twitter": {
-    "actionText": "actionText",
+    "actionText": "aktiounstext",
     "again": "Tweet un eng aner Persoun",
-    "choice": "Wat wëllt Dir als nächst maachen?",
+    "choice": "Wat wëlls du als nächst maachen?",
     "instruction": "Vervollstännegt w.e.g. den Tweet an enger neier Fënster (op twitter.com)",
     "organisation": "Twitter Account vun Ärer Organisatioun",
     "screenName": "Twitter-Kont"
@@ -270,5 +275,5 @@
   "unknown postcode": "onbekannt Postleitzuel",
   "url": "Websäit vun der Organisatioun",
   "yes": "Jo",
-  "you need to be 18 years old": "Dir musst 18 Joer al sinn"
+  "you need to be 18 years old": "du muss 18 joer al sinn"
 }
