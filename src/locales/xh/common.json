@@ -34,7 +34,7 @@
     "eci": "Sayina i-ECI",
     "email": "Thumela i-imeyile",
     "join": "Joyina",
-    "pledge": "Tshepisa ngoku!",
+    "pledge": "Thembisa ngoku!",
     "register": "Bhalisa",
     "remindeSent": "Isikhumbuzo sithunyelwe",
     "reminder": "Ndikhumbuze kamva",
@@ -46,11 +46,16 @@
     "twitter": "Tweet"
   },
   "ai": {
+    "another": "Yenza enye",
     "button": "Ndicele ukuba ndikuncede ukuyibhala.",
-    "tip": "Ungafaka iibala zokudala umbhalo apha uze ucofe iqhosha elithi \"{{button}}\", okanye uzibhalele umyalezo ngokwakho.",
-    "loading": "Ubukrelekrele obuyingenzelwano emsebenzini",
     "check": "Lo myalezo ubhalwe yi-AI, siyakukhuthaza ukuba uwufunde uze uwulungise ngendlela oyithandayo ukuze wona umphumo wawo.",
-    "another": "Yenza enye"
+    "emoji": "Ii-emoji azinakufakwa. Zisuse ukuze uqhubeke.",
+    "error": "I-AI ayikwazanga ukubhala umyalezo, nceda uzame kwakhona okanye uwubhale ngokwakho.",
+    "loading": "Ubukrelekrele obuyingenzelwano emsebenzini",
+    "talkingPoint": "Iingongoma ezithile onokuthetha ngazo",
+    "tip": "Ungafaka iibala zokudala umbhalo apha uze ucofe iqhosha elithi \"{{button}}\", okanye uzibhalele umyalezo ngokwakho.",
+    "too_long": "Umbhalo wakho mde kakhulu ({{count}}/{{max}}), nceda uwufutshane.",
+    "wait": "Nceda ulinde de i-AI igqibe ukubhala."
   },
   "camera": {
     "start": "qala ikhamera",
@@ -87,7 +92,7 @@
     "processing-nocookie": "Ulwazi lwakho lobuqu luya kugcinwa luyimfihlo kwaye luphephile. Ngokuthumela ulwazi uvuma ukusetyenziswa kwedatha ngokwe-<1>nkqubo yethu yobumfihlo</1>",
     "required": "Imvume yakho iyadingeka ukuze uthathe inxaxheba"
   },
-  "customize_text": "Siyakukhuthaza ukuba uyifunde kwaye uyilungise ngendlela oyithandayo ukuze yandise impembelelo yayo.",
+  "customize_text": "Siyakukhuthaza ukuba uyifunde kwaye uyilungise ukuze yandise impembelelo yayo.",
   "date": {
     "error": "umhla ongavumelekanga. ifomethi: DD.MM.YYYY"
   },
@@ -129,9 +134,9 @@
         "weekly": "Yenza kube nyangazonke?"
       },
       "each": {
-        "monthly": "ngeveki nganye",
+        "monthly": "inyanga nganye",
         "oneoff": "Kanye",
-        "weekly": "ngenyanga nganye"
+        "weekly": "iveki nganye"
       },
       "feedback": {
         "monthly": "Ndiyanikela ngo-{{amount}} {{frequency}}",
@@ -143,7 +148,7 @@
       "yearly": "ngonyaka"
     },
     "iban": "IBAN",
-    "intro": "Nikela ku-{{campaign}}",
+    "intro": "Nikela kwi {{org}}",
     "payment": "Intlawulo",
     "payment_methods": {
       "card": "Ikhadi",
@@ -158,7 +163,7 @@
   },
   "email": {
     "invalid_domain": "{{domain}} ayikwazi ukufumana ii-imeyile",
-    "salutation": "Mhlekazi/nti",
+    "salutation": "Mhlekazi/Nkosazana {{target.last_name}}",
     "salutation_female": "Nkskz {{target.last_name}}",
     "salutation_info": "(Igama lomamkeli liya kubekwa ngaphambi kokuthunyelwa)",
     "salutation_male": "Mnu {{target.last_name}}",
@@ -213,7 +218,7 @@
     "sign": "Masiye {{goal}}"
   },
   "read more": "funda ngakumbi",
-  "region": "Ummandla",
+  "region": "ummandla",
   "register": "Faka igama lam",
   "reminder": {
     "intro": "Siyazi, urhulumente wakho ucelwa ulwazi oluninzi. Siza kukuthumela i-imeyile enye ukukukhumbuza ukuba ugcwalise ifomu kamva"
@@ -221,8 +226,8 @@
   "required": "kuyafuneka",
   "required field": "intsimi efunekayo",
   "salutations": {
-    "f": "Nksz {{name}}",
-    "m": "Mnu {{name}}",
+    "f": "Mhlekazi {{name}}",
+    "m": "Nkosazana {{name}}",
     "other": "Mhlekazi/Nkskz {{name}}"
   },
   "select_all": "Khetha konke",
@@ -247,13 +252,13 @@
     "welcome": "Wamkelekile emuva, {{firstname}}!"
   },
   "supporterHint": "{{name}}, {{area}}",
-  "survey": "Uphando",
+  "survey": "Uvavanyo",
   "target": {
     "country": {
       "empty": "Khetha elinye ilizwe, akukho mntu unokudibana naye e-{{country}}",
       "undefined": "Khetha ilizwe"
     },
-    "missing": "Khetha ubuncinci omnye ku-{{total}}",
+    "missing": "Khetha ubuncinane enye kwezi {{total}}",
     "postcode": {
       "empty": "akukho mntu unokudibana naye e-{{area}}",
       "undefined": "Faka ikhodi yakho yeposi"

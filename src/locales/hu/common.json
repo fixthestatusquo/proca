@@ -19,7 +19,7 @@
   "Organisation": "Szervezet",
   "Other": "Egyéb",
   "Phone": "Telefon",
-  "Postal Code": "irányítószám",
+  "Postal Code": "Irányítószám",
   "Salutation": "Üdvözlés",
   "Shareable link": "Megosztható link",
   "Sorry, we couldn't save": "Sajnáljuk, nem sikerült megmenteni",
@@ -29,33 +29,38 @@
   "Your message": "Az Ön üzenete",
   "action": {
     "consultation": "Küldje el a",
-    "default": "Tegyen lépéseket",
+    "default": "Cselekedj!",
     "donate": "Adományozni",
     "eci": "eci",
     "email": "E-mail küldése",
     "join": "Csatlakozzon a",
-    "pledge": "Jelentkezzen most!",
+    "pledge": "Támogass minket most!",
     "register": "Regisztráció",
     "remindeSent": "Emlékeztető küldött",
-    "reminder": "Emlékeztess később",
+    "reminder": "Később emlékeztess rá",
     "reminderEmail": "Emlékeztessen e-mailben",
     "share": "Megosztás",
     "sign": "Aláírom a petíciót!",
     "stayInformed": "Tájékoztatás kérése",
-    "takeAction": "Lépjetek akcióba!",
+    "takeAction": "Cselekedj!",
     "twitter": "Tweet"
   },
   "ai": {
+    "another": "Adj még egy",
     "button": "Segíts megírni",
-    "tip": "Itt beilleszthet felsorolási pontokat a szöveg megírásához, majd rákattinthat a „{{button}} ” gombra, vagy saját maga is írhat üzenetet",
-    "loading": "AI munka közben",
     "check": "Ezt az üzenetet egy mesterséges intelligencia írta, javasoljuk, hogy olvassa el és szabja testre, hogy maximalizálja a hatását.",
-    "another": "Adj még egy"
+    "emoji": "Az emojikat nem lehet beküldeni. A folytatáshoz távolítsd el őket.",
+    "error": "A mesterséges intelligencia nem tudta megírni az üzenetet. Kérjük, próbálja meg újra, vagy írja meg saját maga!",
+    "loading": "AI munka közben",
+    "talkingPoint": "Néhány beszélgetési téma számodra",
+    "tip": "Itt beilleszthet felsorolási pontokat a szöveg megírásához, majd rákattinthat a „{{button}} ” gombra, vagy saját maga is írhat üzenetet",
+    "too_long": "A szöveged túl hosszú ({{count}}/{{max}}), kérlek, rövidítsd le!",
+    "wait": "Kérjük, várjon, amíg a mesterséges intelligencia befejezi az írását!"
   },
   "camera": {
-    "start": "indítsa el a kamerát",
+    "start": "indítsd el a kamerát",
     "take": "Fényképezzen",
-    "take-another": "Vegyél még egyet"
+    "take-another": "Vegyél még egyet!"
   },
   "closed": "##Köszönjük a {{total}} támogatóinak!\n\nAz akciót lezártuk, de a munkánk itt még nem ér véget, ezért kérjük **hagyja meg az e-mail címét, hogy értesüljön a következő lépésekről**.",
   "confirm": "Biztos vagy benne?",
@@ -74,25 +79,25 @@
       }
     },
     "confirm": "<0>Biztos vagy benne?</0> <1> A „Nem” kiválasztásával nem fogsz értesülni róla, hogy a kampány sikeres-e, vagy lesznek-e egyéb akcióink a témában, amihez csatlakozhatsz. Ha az “Igen” lehetőséget választod, akkor folyamatosan tájékoztatunk majd erről a kampányról, és egyéb, jövőbeni kampányainkról is. </1> <2>Ezekről a levelekről bármikor leiratkozhatsz.</2>",
-    "confirmAction": "Küldtünk egy megerősítő linket e-mailben az alábbi címre:\n {{email}}\nKérjük, hogy most azonnal hívja le az e-mailt, és kattintson a benne található linkre (ellenőrizze a spam mappát!).\n Csak akkor számít az akciója!\nAz Ön megerősítése döntő fontosságú az akció politikai súlya szempontjából. Ez garantálja, hogy minden beadvány mögött egy valós személy áll. Várjuk a megerősítésedet...",
+    "confirmAction": "Kérjük, azonnal nyissa meg az e-mailt, és kattintson a benne található linkre (nézze meg a spam mappát is!).\nCsak így lesz érvényes a cselekedete!\nA visszaigazolása elengedhetetlen a kezdeményezés politikai súlyának biztosításához. Ez garantálja, hogy minden beküldés mögött valódi személy áll. Várjuk a visszaigazolását...",
     "confirmOptIn": "Ne felejtse el ellenőrizni postafiókját (beleértve a spam mappát is!) és erősítse meg e-mail feliratkozását!",
-    "emailSent": "Küldtünk egy e-mailt a {email} címre!",
+    "emailSent": "Küldtünk neked egy e-mailt a {{email}} címre!",
     "implicit": "Küldje el ezt az űrlapot, hogy e-maileket kapjon {{name}}",
     "intro": "Tudj meg többet kampányainkról, akcióinkról és a futó {{campaign}} kampány előrehaladásáról",
     "opt-in": "Igen, szeretném, hogy a {{partner}} e-mailben értesítéseket küldjön Nekem",
     "opt-in-both": "Igen, szeretném, hogy a {{partner}} és {{lead}} e-mailben értesítéseket küldjön Nekem",
     "opt-out": "Nem, ne küldjön e-mailt, és ne tájékoztasson a jövőben",
-    "optInConfirmed": "Előfizetés megerősítve",
+    "optInConfirmed": "Az előfizetés megerősítve",
     "processing": "Személyes adataidat bizalmasan kezeljük. Az információk megadásával elfogadod adataid és a sütik használatát <1>adatvédelmi irányelveinknek</1> megfelelően",
     "processing-nocookie": "Személyes adatait bizalmasan kezeljük. Az információk benyújtásával Ön elfogadja az adatok és a sütik használatát az <1> adatvédelmi irányelveinknek </1> megfelelően",
     "required": "A részvételhez az Ön hozzájárulása szükséges"
   },
-  "customize_text": "Arra bátorítjuk, hogy olvassa el és szabja testre, hogy maximalizálja a hatását.",
+  "customize_text": "Javasoljuk, hogy olvassa el és igazítsa saját igényeihez, hogy a lehető legnagyobb hatást érje el vele",
   "date": {
-    "error": "érvénytelen dátum. formátum: MM.YYYY"
+    "error": "Érvénytelen dátum. Formátum: DD.MM.ÉÉÉÉ"
   },
   "dateFormat": "NN/HH/EEEE",
-  "dialogTitle": "Tájékoztasson a kampányról",
+  "dialogTitle": "Kérem, tájékoztassanak a kampányról",
   "donation": {
     "amount": {
       "change": "Változás összege",
@@ -107,7 +112,7 @@
     },
     "error": {
       "card": {
-        "missing": "A hitelkártya száma hiányzik"
+        "missing": "Hiányzik a hitelkártya száma"
       },
       "form": {
         "invalid": {
@@ -119,7 +124,7 @@
     },
     "form": {
       "error": {
-        "minimum": "A minimális adomány összege {{ampount}}"
+        "minimum": "A minimális adomány összege {{amount}}"
       }
     },
     "frequency": {
@@ -131,19 +136,19 @@
       "each": {
         "monthly": "minden hónapban",
         "oneoff": "Egyszer",
-        "weekly": "minden évben"
+        "weekly": "minden héten"
       },
       "feedback": {
         "monthly": "Adományozom {{amount}} {{frequency}}",
-        "oneoff": "Adományozom {{amount}}"
+        "oneoff": "Adományozok {{amount}}"
       },
       "monthly": "havonta",
       "oneoff": "egyszeri",
       "weekly": "heti",
-      "yearly": "évente"
+      "yearly": "éves"
     },
     "iban": "iban",
-    "intro": "Adományozni a {{campaign}} címre",
+    "intro": "Adományozzon a {{org}}",
     "payment": "Fizetés",
     "payment_methods": {
       "card": "Kártya",
@@ -153,19 +158,19 @@
       "sepa": "SEPA",
       "title": "Fizetési mód"
     },
-    "thanks": "Köszönjük adományát!",
+    "thanks": "Köszönjük az adományát!",
     "to": "Adomány a {{organisation}}"
   },
   "email": {
     "invalid_domain": "{{domain}} nem tud e-maileket fogadni",
-    "salutation": "Tisztelt Uram/hölgyem",
-    "salutation_female": "Kedves {{target.last_name}} {{target.first_name}}",
+    "salutation": "Tisztelt Uram/Hölgyem! {{target.last_name}}",
+    "salutation_female": "Tisztelt Hölgyem! {{target.last_name}}",
     "salutation_info": "(a név a küldés előtt kerül beírásra)",
-    "salutation_male": "Kedves {{target.last_name}} {{target.first_name}}",
+    "salutation_male": "Tisztelt Uram! {{target.last_name}}",
     "salutation_placeholder": "Kedves [címzett],"
   },
   "error": {
-    "date": "a formátumnak DD.MM.YYYY-nek kell lennie."
+    "date": "A formátumnak DD.MM.ÉÉÉÉ-nek kell lennie"
   },
   "gender": {
     "female": "Nő",
@@ -176,28 +181,28 @@
   "image": {
     "addSticker": "matricák hozzáadása",
     "addStickerTitle": "Kattintson a gombra/koppintásra a matrica fotóhoz való hozzáadásához",
-    "benefit": "Egy kép hozzáadása a küldéshez - amit a következő lépésben megoszthatsz - még hatásosabbá tenné az akciódat.",
+    "benefit": "Ha hozzáadsz egy képet az elküldéshez – amelyet a következő lépésben meg is oszthatsz –, az még hatásosabbá tenné a cselekedetedet",
     "options": "Szeretne",
-    "publish": "Jól néz ki, publikáld!",
+    "publish": "Jól néz ki, tegyük közzé!",
     "select": "válasszon képet",
-    "takeTitle": "Készítsen egy képet a telefonjával",
+    "takeTitle": "Csinálj egy fotót a telefonoddal!",
     "upload": "Kép feltöltése",
-    "wanttoadd": "Szeretne egy képet hozzáadni?"
+    "wanttoadd": "Szeretnél képet hozzáadni?"
   },
   "no": "nincs",
-  "party": "Party",
-  "party_helper": "Kattintson egy pártchipre az összes tagjának kiválasztásához.",
+  "party": "Buli",
+  "party_helper": "Kattints egy pártjelvényre, hogy az összes tagját kijelöld",
   "phone": {
     "INVALID_COUNTRY": "hiányzó vagy érvénytelen országkód",
-    "INVALID_LENGTH": "Érvénytelen hosszúság",
+    "INVALID_LENGTH": "Érvénytelen hossz",
     "MISSING": "kötelező mező",
     "NOT_A_NUMBER": "Érvénytelen telefonszám",
-    "TOO_LONG": "túl hosszú szám",
-    "TOO_SHORT": "túl rövid szám"
+    "TOO_LONG": "a szám túl hosszú",
+    "TOO_SHORT": "a szám túl rövid"
   },
   "postcode": {
-    "notFound": "úgy tűnik, ez az irányítószám nem létezik az Ön országában.",
-    "wrongLength": "a {{length}} várható hossza az Ön országában"
+    "notFound": "Úgy tűnik, hogy ez az irányítószám az Ön országában nem létezik",
+    "wrongLength": "{{length}} várható hossza az Ön országában"
   },
   "progress": {
     "donate": "{{total}} adományoztak.",
@@ -216,16 +221,16 @@
   "region": "Régió",
   "register": "Add hozzá a nevemet",
   "reminder": {
-    "intro": "Tudjuk, hogy a kormányuk sok információt kér. Egyetlen e-mailt küldünk Önnek, hogy emlékeztessük, hogy később töltse ki az űrlapot."
+    "intro": "Tudjuk, hogy a kormányod rengeteg adatot kér. Küldünk neked egy e-mailt, hogy emlékeztessünk: később töltsd ki az űrlapot."
   },
   "required": "Kérjük, töltse ki ezt a mezőt",
   "required field": "Kötelező mező",
   "salutations": {
-    "f": "Ms.",
-    "m": "Mr.",
-    "other": "Egyéb"
+    "f": "Tisztelt Úr! {{name}}",
+    "m": "Tisztelt Hölgyem! {{name}}",
+    "other": "Kedves {{name}}"
   },
-  "select_all": "Válasszon ki mindent",
+  "select_all": "Összes kijelölése",
   "select_options": "Legfeljebb {{opt}}-at választhatsz",
   "share": {
     "intro": "Köszönjük, hogy aláírtad! 👍 Utolsó lépésként arra kérünk, hogy oszd meg a petíciót másokkal is, hogy mindenkihez eljuthasson! 🙏.",
@@ -237,10 +242,10 @@
       "secure": "biztonságos"
     }
   },
-  "submit": "Küldje be a",
+  "submit": "Küldés",
   "supporter": {
-    "greeting": "Üdvözöljük {{firstname}}!",
-    "not_you": "Nem te?",
+    "greeting": "Üdvözlünk, {{firstname}}!",
+    "not_you": "nem te?",
     "welcome": "Üdvözöljük újra {{firstname}}!"
   },
   "supporterHint": "{{name}}, {{area}}",
@@ -248,24 +253,24 @@
   "target": {
     "country": {
       "empty": "Válasszon egy másik országot, a {{country}} országban nincs kihez fordulni.",
-      "undefined": "Válasszon egy országot"
+      "undefined": "Válasszon ki egy országot"
     },
-    "missing": "Válasszon ki legalább egyet a következők közül {{total}}",
+    "missing": "Válasszon ki legalább 1-et a következők közül: {{total}}",
     "postcode": {
       "empty": "nincs senki, akivel kapcsolatba lehetne lépni {{area}}",
-      "undefined": "Adja meg az irányítószámát"
+      "undefined": "Írja be az irányítószámát"
     },
-    "random_one": "Kiválasztottuk az egyik legfontosabb célpontunkat {{total}}",
-    "random_other": "Kiválasztott {{count}} a {{total}} legfontosabb célpontjaink közül.",
+    "random_one": "Kiválasztottuk az egyik legfontosabb célpontunkat a „ {{total}} ” kezdeményezés keretében",
+    "random_other": "Kiválasztott „ {{count}} ” a „ {{total}} ” legfontosabb célpontjai közül",
     "selected": "{{total}} kiválasztott"
   },
   "twitter": {
     "actionText": "Aláírtam. Neked is kellene",
     "again": "Tweet egy másik személynek",
-    "choice": "Mit szeretnél legközelebb csinálni?",
+    "choice": "Mit szeretnél most csinálni?",
     "instruction": "Kérjük, töltse ki a tweet elküldését az új ablakban (a twitter.com-on)",
-    "organisation": "Az Ön szervezetének twitter fiókja",
-    "screenName": "Twitter fiók"
+    "organisation": "A szervezet Twitter-fiókja",
+    "screenName": "Twitter-fiók"
   },
   "unknown postcode": "ismeretlen irányítószám",
   "url": "A szervezet honlapja",

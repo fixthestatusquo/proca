@@ -21,7 +21,7 @@
   "Phone": "Téléphone",
   "Postal Code": "Code postal",
   "Salutation": "Salutation",
-  "Shareable link": "Lien partageable",
+  "Shareable link": "Lien à partager",
   "Sorry, we couldn't save": "Désolé, nous n'avons pas pu sauvegarder",
   "Street": "Rue et numéro",
   "Subject": "Objet",
@@ -29,7 +29,7 @@
   "Your message": "Votre message",
   "action": {
     "consultation": "Envoyer",
-    "default": "Agir",
+    "default": "Agissez !",
     "donate": "Faire un don",
     "eci": "Signez l'ICE",
     "email": "Envoyer un courriel",
@@ -46,18 +46,23 @@
     "twitter": "Tweetter"
   },
   "ai": {
+    "another": "Générer un autre",
     "button": "Aidez-moi à l'écrire",
-    "tip": "Vous pouvez insérer ici des puces pour rédiger votre texte, puis cliquer sur le bouton «{{button}} » ou rédiger vous-même un message.",
-    "loading": "IA au travail",
     "check": "Ce message a été rédigé par une IA. Nous vous encourageons à le lire et à le personnaliser pour en maximiser l'impact",
-    "another": "Générer un autre"
+    "emoji": "Les emojis ne peuvent pas être envoyés. Supprimez-les pour continuer.",
+    "error": "L'IA n'a pas pu rédiger le message. Veuillez réessayer ou le rédiger vous-même.",
+    "loading": "IA au travail",
+    "talkingPoint": "Voici quelques points à aborder",
+    "tip": "Vous pouvez insérer ici des puces pour rédiger votre texte, puis cliquer sur le bouton «{{button}} » ou rédiger vous-même un message.",
+    "too_long": "Votre texte est trop long ({{count}}/{{max}}), veuillez le raccourcir",
+    "wait": "Veuillez patienter jusqu'à ce que l'IA ait fini d'écrire"
   },
   "camera": {
     "start": "démarrer la caméra",
     "take": "Prenez une photo",
     "take-another": "Prends-en une autre"
   },
-  "closed": "##Merci à {{total}} supporters !\n\nNous avons clôturé cette action, mais notre travail ne s'arrête pas là, alors s'il vous plaît **laissez votre email pour rester informé des prochaines étapes**",
+  "closed": "##Merci aux signataires de la pétition « {{total}} » !\n\nNous avons clôturé cette action, mais notre travail ne s'arrête pas là. N'hésitez donc pas à **laisser votre adresse e-mail pour rester informé des prochaines étapes**",
   "confirm": "Vous êtes sûr·e ?",
   "consent": {
     "actionConfirmed": "Action confirmée",
@@ -87,7 +92,7 @@
     "processing-nocookie": "Vos informations personnelles resteront privées et seront conservées en toute sécurité. En soumettant des informations, vous acceptez l'utilisation des données conformément à notre <1>politique de confidentialité</1>",
     "required": "Votre consentement est nécessaire pour participer"
   },
-  "customize_text": "Nous vous encourageons à le lire et à le personnaliser afin d'en maximiser l'impact.",
+  "customize_text": "Nous vous invitons à le lire et à l'adapter afin d'en optimiser l'impact.",
   "date": {
     "error": "date invalide. format : JJ.MM.AAAA"
   },
@@ -129,9 +134,9 @@
         "weekly": "En faire un don mensuel ?"
       },
       "each": {
-        "monthly": "chaque semaine",
+        "monthly": "chaque mois",
         "oneoff": "Une fois",
-        "weekly": "chaque mois"
+        "weekly": "chaque semaine"
       },
       "feedback": {
         "monthly": "Je fais un don {{amount}} {{frequency}}",
@@ -158,7 +163,7 @@
   },
   "email": {
     "invalid_domain": "{{domain}} ne peut pas recevoir de courriels",
-    "salutation": "Cher monsieur/madame",
+    "salutation": "Madame, Monsieur, {{target.last_name}}",
     "salutation_female": "Chère Madame {{target.last_name}}",
     "salutation_info": "(Le nom sera automatiquement remplacé)",
     "salutation_male": "Cher Monsieur {{target.last_name}}",
@@ -186,7 +191,7 @@
   },
   "no": "non",
   "party": "Parti",
-  "party_helper": "Cliquez sur la puce d'un parti pour sélectionner tous ses membres",
+  "party_helper": "Cliquez sur un jeton de groupe pour sélectionner tous ses membres",
   "phone": {
     "INVALID_COUNTRY": "code pays manquant ou invalide",
     "INVALID_LENGTH": "Longueur non valide",

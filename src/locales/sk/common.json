@@ -1,7 +1,7 @@
 {
   "Address": "Adresa",
   "Amount": "Čiastka",
-  "Another": "Ďalšia stránka",
+  "Another": "Ďalší",
   "Birthdate": "Dátum narodenia",
   "City": "Mesto",
   "Comment": "Komentár",
@@ -20,8 +20,8 @@
   "Other": "Iné",
   "Phone": "Telefón",
   "Postal Code": "PSČ",
-  "Salutation": "Pozdrav",
-  "Shareable link": "Zdieľateľné prepojenie",
+  "Salutation": "Oslovenie",
+  "Shareable link": "Odkaz na zdieľanie",
   "Sorry, we couldn't save": "Ľutujeme, nepodarilo sa nám uložiť",
   "Street": "Číslo",
   "Subject": "Predmet",
@@ -34,34 +34,39 @@
     "eci": "eci",
     "email": "Odoslať e-mail",
     "join": "Pripojte sa k",
-    "pledge": "Prisľúbte teraz!",
+    "pledge": "Prisľúbte príspevok už teraz!",
     "register": "Registrácia",
     "remindeSent": "Odoslané pripomenutie",
-    "reminder": "Pripomeňte mi to neskôr",
+    "reminder": "Pripomeň mi to neskôr",
     "reminderEmail": "Pripomeňte mi to e-mailom",
     "share": "Zdieľať",
     "sign": "Podpísať",
     "stayInformed": "Dostávať informácie",
-    "takeAction": "Podniknite kroky!",
+    "takeAction": "Prijmite opatrenia",
     "twitter": "Tweet"
   },
   "ai": {
+    "another": "Dajte mi ďalšie",
     "button": "Pomôžte mi to napísať",
-    "tip": "Tu môžete pri vytváraní textu vložiť odrážky a kliknúť na tlačidlo „{{button}} “ alebo napísať správu sami",
-    "loading": "Umelá inteligencia pri práci",
     "check": "Túto správu napísala umelá inteligencia, odporúčame vám, aby ste si ju prečítali a prispôsobili, aby mala čo najväčší účinok",
-    "another": "Dajte mi ďalšie"
+    "emoji": "Emoji nie je možné odoslať. Odstráňte ich, aby ste mohli pokračovať.",
+    "error": "Umelá inteligencia nedokázala napísať správu. Skúste to prosím znova alebo ju napíšte sami.",
+    "loading": "Umelá inteligencia pri práci",
+    "talkingPoint": "Niekoľko bodov na diskusiu pre vás",
+    "tip": "Tu môžete pri vytváraní textu vložiť odrážky a kliknúť na tlačidlo „{{button}} “ alebo napísať správu sami",
+    "too_long": "Váš text je príliš dlhý ({{count}}/{{max}}), prosím, skráťte ho",
+    "wait": "Prosím, počkajte, kým umelá inteligencia dokončí písanie"
   },
   "camera": {
-    "start": "spustenie fotoaparátu",
+    "start": "spustiť kameru",
     "take": "Urobte si obrázok",
-    "take-another": "Vezmite si ďalšiu"
+    "take-another": "Vezmi si ešte jednu"
   },
   "closed": "##Ďakujeme podporovateľom {{total}}!\n\nTúto akciu sme uzavreli, ale naša práca sa tu nekončí, preto vás prosíme, aby ste **zanechali svoj e-mail, aby ste boli informovaní o ďalších krokoch**",
-  "confirm": "Ste si istý?",
+  "confirm": "Si si istý?",
   "consent": {
     "actionConfirmed": "Akcia potvrdená",
-    "actionRejected": "Akcia bola úspešne zrušená",
+    "actionRejected": "Operácia bola úspešne zrušená",
     "button": {
       "opt-in": "a prijímať informácie",
       "opt-out": "a neinformujte ma"
@@ -73,26 +78,26 @@
         "opt-out": "Nie, prosím, žiadne aktualizácie"
       }
     },
-    "confirm": "<0> Si si istý? </0> <1> Výberom možnosti „Nie“ nebudete môcť zistiť, či je táto kampaň úspešná alebo či je potrebné podniknúť ďalšie kroky, aby sme ju vyhrali. Ak vyberiete možnosť „Áno“, budeme vás informovať o tejto a ďalších urgentných kampaniach. </1> <2> Odber môžete kedykoľvek zrušiť. </2>",
-    "confirmAction": "Odoslali sme vám odkaz na potvrdenie e-mailom na túto adresu:\n {{email}}\nProsím, vyzdvihnite si tento e-mail hneď teraz a kliknite na odkaz, ktorý obsahuje (skontrolujte si priečinok so spamom!).\n Až potom bude vaša akcia započítaná!\nVaše potvrdenie je rozhodujúce pre politickú váhu akcie. Zaručuje to, že za každým podaním je skutočná osoba. Budeme čakať na vaše potvrdenie...",
+    "confirm": "<0>Ste si istí?</0><1>Ak zvolíte možnosť „Nie“, nebudete môcť zistiť, či je táto kampaň úspešná, ani či je potrebné podniknúť ďalšie kroky, aby sme ju spoločne dotiahli do úspešného konca. Ak zvolíte „Áno“, budeme vás informovať o tejto a ďalších naliehavých kampaniach.</1><2>Odber môžete kedykoľvek zrušiť.</2>",
+    "confirmAction": "Prosím, ihneď si prečítajte e-mail a kliknite na odkaz, ktorý obsahuje (skontrolujte si priečinok so spamom!).\nAž potom bude vaša akcia platná!\nVaše potvrdenie je kľúčové pre politický dosah tejto akcie. Tým sa zaručí, že za každým odoslaním stojí skutočná osoba. Budeme čakať na vaše potvrdenie...",
     "confirmOptIn": "Nezabudnite si skontrolovať svoju poštovú schránku (vrátane priečinka so spamom!) a potvrdiť odber e-mailu",
-    "emailSent": "Poslali sme vám e-mail na adresu {email}!",
+    "emailSent": "Poslali sme vám e-mail na adresu {{email}}!",
     "implicit": "Odoslaním tohto formulára získate e-maily od {{name}}",
     "intro": "Súhlasím, že ma budete kontaktovať o vývoji {{campaign}}",
-    "opt-in": "Áno, chcem byť informovaný prostredníctvom e-mailu",
-    "opt-in-both": "Áno, chcem, aby ma {{partner}} a {{lead}} informovali e-mailom",
+    "opt-in": "Áno, chcem, aby ma stránka {{partner}} informovala prostredníctvom e-mailu",
+    "opt-in-both": "Áno, chcem, aby ma stránky {{partner}} a {{lead}} informovali prostredníctvom e-mailu",
     "opt-out": "Nie, nechcem, aby mi boli v budúcnosti zasielané e-maily alebo aby som bol informovaný",
-    "optInConfirmed": "Predplatné potvrdené",
+    "optInConfirmed": "Predplatné bolo potvrdené",
     "processing": "Vaše osobné údaje bezpečne chránime a uchovávame v súkromí. Odoslaním informácií súhlasíte s používaním údajov a súborov cookie v súlade s našimi zásadami ochrany <1>osobných údajov</1>",
     "processing-nocookie": "Vaše osobné údaje budú uchované v súkromí a bezpečne. Odoslaním informácií vyjadrujete súhlas s použitím údajov a súborov cookie v súlade s našimi <1> pravidlami ochrany osobných údajov </1>",
     "required": "Na účasť je potrebný váš súhlas"
   },
-  "customize_text": "Odporúčame vám, aby ste si ho prečítali a prispôsobili tak, aby ste maximalizovali jeho účinok",
+  "customize_text": "Odporúčame vám, aby ste si ho prečítali a prispôsobili tak, aby mal čo najväčší účinok",
   "date": {
-    "error": "neplatný dátum. formát: MM.RRRR"
+    "error": "neplatný dátum. formát: DD.MM.RRRR"
   },
   "dateFormat": "DD/MM/RRRR",
-  "dialogTitle": "Informujte ma o kampani",
+  "dialogTitle": "Informujte ma o priebehu kampane",
   "donation": {
     "amount": {
       "change": "Výška zmeny",
@@ -119,7 +124,7 @@
     },
     "form": {
       "error": {
-        "minimum": "Minimálna výška príspevku je {{ampount}}"
+        "minimum": "Minimálna výška daru je {{amount}}"
       }
     },
     "frequency": {
@@ -131,11 +136,11 @@
       "each": {
         "monthly": "každý mesiac",
         "oneoff": "Keď",
-        "weekly": "každý rok"
+        "weekly": "každý týždeň"
       },
       "feedback": {
         "monthly": "Darujem {{amount}} {{frequency}}",
-        "oneoff": "Darujem {{amount}}"
+        "oneoff": "Prispievam {{amount}}"
       },
       "monthly": "mesačne",
       "oneoff": "jednorazové",
@@ -143,22 +148,22 @@
       "yearly": "ročne"
     },
     "iban": "iban",
-    "intro": "Prispieť na {{campaign}}",
+    "intro": "Prispieť na {{org}}",
     "payment": "Platba",
     "payment_methods": {
       "card": "Karta",
       "default": "Darujte",
-      "intro": "Ako chcete darovať?",
+      "intro": "Ako chcete prispieť?",
       "paypal": "PayPal",
       "sepa": "SEPA",
       "title": "Spôsob platby"
     },
-    "thanks": "Ďakujeme vám za váš dar!",
+    "thanks": "Ďakujeme za váš príspevok!",
     "to": "Príspevok na {{organisation}}"
   },
   "email": {
     "invalid_domain": "{{domain}} nemôže prijímať e-maily",
-    "salutation": "Vážený pán/pani",
+    "salutation": "Vážený pán/vážená pani {{target.last_name}}",
     "salutation_female": "Vážená pani  {{target.last_name}}",
     "salutation_info": "(meno sa uvedie pred odoslaním)",
     "salutation_male": "Vážený pán {{target.last_name}}",
@@ -176,28 +181,28 @@
   "image": {
     "addSticker": "pridať nálepky",
     "addStickerTitle": "Kliknutím/poklepaním pridáte nálepku na fotografiu",
-    "benefit": "Ak pridáte obrázok, ktorý chcete odoslať a ktorý môžete zdieľať v ďalšom kroku, vaša akcia bude pôsobivejšia.",
+    "benefit": "Pridaním obrázku, ktorý chcete odoslať – a ktorý môžete v ďalšom kroku zdieľať – by vaša akcia mala väčší dosah",
     "options": "Chceli by ste",
-    "publish": "Vyzerá to dobre, publikujte!",
+    "publish": "Vyzerá to dobre, zverejni to!",
     "select": "vyberte si obrázok",
-    "takeTitle": "Odfoťte sa telefónom",
+    "takeTitle": "Vyfoťte sa mobilom",
     "upload": "Nahrať obrázok",
     "wanttoadd": "Chcete pridať obrázok?"
   },
   "no": "nie",
-  "party": "Strana",
-  "party_helper": "Kliknutím na žetón strany vyberiete všetkých jej členov.",
+  "party": "Párty",
+  "party_helper": "Kliknutím na žetón strany vyberiete všetkých jej členov",
   "phone": {
     "INVALID_COUNTRY": "chýbajúci alebo neplatný kód krajiny",
     "INVALID_LENGTH": "Neplatná dĺžka",
     "MISSING": "povinné pole",
     "NOT_A_NUMBER": "Neplatné telefónne číslo",
-    "TOO_LONG": "príliš dlhé číslo",
-    "TOO_SHORT": "príliš krátke číslo"
+    "TOO_LONG": "číslo je príliš dlhé",
+    "TOO_SHORT": "číslo je príliš krátke"
   },
   "postcode": {
-    "notFound": "toto PSČ vo vašej krajine zrejme neexistuje",
-    "wrongLength": "očakávaná dĺžka {{length}} pre vašu krajinu"
+    "notFound": "Zdá sa, že toto PSČ vo vašej krajine neexistuje",
+    "wrongLength": "predpokladaná dĺžka trasy „ {{length}} “ vo vašej krajine"
   },
   "progress": {
     "donate": "{{total}} darovali.",
@@ -212,7 +217,7 @@
     "default": "Poďme na {{goal}}",
     "sign": "Poďme do {{goal}}"
   },
-  "read more": "čítaj viac",
+  "read more": "prečítajte si viac",
   "region": "Región",
   "register": "Pridajte moje meno",
   "reminder": {
@@ -221,9 +226,9 @@
   "required": "Vyplňte toto pole",
   "required field": "Povinné pole",
   "salutations": {
-    "f": "Pani.",
-    "m": "Pán.",
-    "other": "Iné"
+    "f": "Vážený pán {{name}}",
+    "m": "Vážená pani, {{name}}",
+    "other": "Vážený {{name}}"
   },
   "select_all": "Zvoliť všetkých",
   "select_options": "Môžete vybrať maximálne {{opt}}",
@@ -239,8 +244,8 @@
   },
   "submit": "Odoslať",
   "supporter": {
-    "greeting": "Vitajte na {{firstname}}!",
-    "not_you": "nie vy?",
+    "greeting": "Vitaj, {{firstname}}!",
+    "not_you": "Nie ty?",
     "welcome": "Vitajte späť {{firstname}}!"
   },
   "supporterHint": "{{name}}, {{area}}",
@@ -250,24 +255,24 @@
       "empty": "Vyberte inú krajinu, v {{country}} nie je nikoho, koho by ste mohli kontaktovať",
       "undefined": "Vyberte krajinu"
     },
-    "missing": "Vyberte aspoň jednu z týchto možností {{total}}",
+    "missing": "Vyberte aspoň 1 z nasledujúcich možností: {{total}}",
     "postcode": {
       "empty": "nie je na koho sa obrátiť {{area}}",
       "undefined": "Zadajte svoje PSČ"
     },
-    "random_one": "Vybraný jeden z našich {{total}} najdôležitejších cieľov",
+    "random_one": "Vybrali sme jeden z našich najdôležitejších cieľov {{total}}",
     "random_other": "Vybrané {{count}} z našich {{total}} najdôležitejších cieľov",
     "selected": "{{total}} vybrané"
   },
   "twitter": {
     "actionText": "Podpísal som sa. mali by ste tiež",
     "again": "Tweet inej osobe",
-    "choice": "Čo by ste chceli robiť ďalej?",
+    "choice": "Čo by si chcel robiť ďalej?",
     "instruction": "Dokončite odoslanie tweetu v novom okne (na twitter.com)",
-    "organisation": "Účet vašej organizácie na Twitteri",
+    "organisation": "Twitterový účet vašej organizácie",
     "screenName": "Účet na Twitteri"
   },
-  "unknown postcode": "neznáme PSČ",
+  "unknown postcode": "neznámy PSČ",
   "url": "Webová stránka organizácie",
   "yes": "áno",
   "you need to be 18 years old": "musíte mať 18 rokov"

@@ -18,14 +18,14 @@
   "Next": "Na gaba",
   "Organisation": "Kungiya",
   "Other": "Sauran",
-  "Phone": "Waya",
+  "Phone": "Wayoyi",
   "Postal Code": "Lambar gidan waya",
-  "Salutation": "Sallama",
-  "Shareable link": "Mahadin da za a iya raba",
+  "Salutation": "Gaisuwa",
+  "Shareable link": "Mahadar da za a iya raba",
   "Sorry, we couldn't save": "Yi haƙuri, ba za mu iya ajiyewa ba",
-  "Street": "Titin",
+  "Street": "Titi",
   "Subject": "Magana",
-  "Thank you": "na gode",
+  "Thank you": "Na gode",
   "Your message": "Sakon ku",
   "action": {
     "consultation": "Aika",
@@ -37,31 +37,36 @@
     "pledge": "Yi alkawari yanzu!",
     "register": "Yi rijista",
     "remindeSent": "An aika da tunatarwa",
-    "reminder": "Tunatar da ni daga baya",
+    "reminder": "Ka tuna mini daga baya",
     "reminderEmail": "Tunatar da ni ta imel",
     "share": "Raba",
     "sign": "Alama",
-    "stayInformed": "Kasance da labari",
-    "takeAction": "Dauki Mataki!",
+    "stayInformed": "Kasance cikin masaniya",
+    "takeAction": "Dauki mataki",
     "twitter": "Tweet"
   },
   "ai": {
+    "another": "Kirkiri wani",
     "button": "Taimaka mini in rubuta shi",
-    "tip": "Za ka iya saka alamomin bulo don ƙirƙirar rubutu anan sannan ka danna maɓallin \"{{button}}\" ko kuma ka rubuta saƙo da kanka",
-    "loading": "AI a aiki",
     "check": "Wani AI ne ya rubuta wannan saƙon, muna ƙarfafa ku ku karanta shi kuma ku daidaita shi don haɓaka tasirinsa.",
-    "another": "Kirkiri wani"
+    "emoji": "Ba za a iya tura emojis ba. Cire su don ci gaba.",
+    "error": "AI ba ta iya rubuta saƙon ba, don Allah ku sake gwadawa ko ku rubuta shi da kanku",
+    "loading": "AI a aiki",
+    "talkingPoint": "Wasu batutuwan tattaunawa a gare ka",
+    "tip": "Za ka iya saka alamomin bulo don ƙirƙirar rubutu anan sannan ka danna maɓallin \"{{button}}\" ko kuma ka rubuta saƙo da kanka",
+    "too_long": "Rubutunka ya yi tsawo sosai ({{count}}/{{max}}), don Allah ka taƙaita shi",
+    "wait": "Don Allah ku jira har AI ta kammala rubutu."
   },
   "camera": {
-    "start": "fara kamara",
+    "start": "Fara kyamara",
     "take": "Ɗauki hoto",
-    "take-another": "Dauki wani"
+    "take-another": "Ka ɗauki wani"
   },
   "closed": "## Godiya ga magoya bayan {{total}}!\n\nMun rufe wannan aikin, amma aikinmu bai ƙare a nan ba, don haka don Allah ** bar imel ɗin ku don sanar da ku game da matakai na gaba ***",
-  "confirm": "Ka tabbata?",
+  "confirm": "Shin ka tabbata?",
   "consent": {
     "actionConfirmed": "An tabbatar da aikin",
-    "actionRejected": "An yi nasarar soke matakin",
+    "actionRejected": "An soke aikin cikin nasara",
     "button": {
       "opt-in": "da karɓar bayanai",
       "opt-out": "kuma kar a bani labari"
@@ -73,15 +78,15 @@
         "opt-out": "A'a, kada a sabunta, don Allah."
       }
     },
-    "confirm": "<0> Kun tabbata? </0> <1> Ta zaɓar 'A'a', ba za ku iya gano ko wannan kamfen ɗin ya yi nasara ba, ko kuma akwai ƙarin matakan da muke buƙatar ɗauka tare don cin nasara. Idan kuka zaɓi 'Ee' za mu ci gaba da sabunta ku game da wannan da sauran kamfen ɗin mu na gaggawa. </1> <2> Kuna iya yin rajista a kowane lokaci. </2>",
-    "confirmAction": "Mun aika hanyar hanyar tabbatarwa ta imel zuwa adireshin mai zuwa:\n {{email}}\nDa fatan za a dawo da imel ɗin a yanzu kuma danna mahaɗin da ya ƙunshi (duba babban fayil ɗin spam!).\n Sai kawai aikinku zai ƙidaya!\nTabbatar da ku yana da mahimmanci ga nauyin siyasa na aikin. Wannan yana ba da tabbacin cewa akwai mutum na gaske a bayan kowane ƙaddamarwa. Za mu jira tabbacin ku...",
+    "confirm": "<0>Shin kun tabbata?</0><1>Ta zaɓar 'A'a', ba za ku iya gano ko wannan kamfen ɗin ya yi nasara ba, ko kuma akwai ƙarin matakai da muke buƙatar ɗauka tare don cin nasara. Idan ka zaɓi 'Ee', za mu ci gaba da sanar da kai game da wannan da sauran kamfen ɗinmu masu gaggawa.</1><2>Za ka iya dakatar da rajistarka a kowane lokaci.</2>",
+    "confirmAction": "Don Allah ka dawo da imel ɗin yanzu nan ka danna kan mahaɗin da ke ciki (duba babban akwatin saƙonka na spam!).\nSai daga baya ne kawai aikinka zai ƙidaya!\nTabbacinka yana da matuƙar muhimmanci ga tasirin siyasa na wannan aikin. Wannan yana tabbatar da cewa akwai mutum na gaske a bayan kowace shigarwa. Za mu jira tabbacinka...",
     "confirmOptIn": "Kar ku manta da duba akwatin wasiku (ciki har da babban fayil ɗin spam!) Kuma tabbatar da biyan kuɗin imel ɗin ku",
-    "emailSent": "Mun aika muku da imel zuwa {email}!",
+    "emailSent": "Mun aiko maka da imel zuwa {{email}}!",
     "implicit": "Shigar da wannan fom don karɓar imel daga {{name}}",
-    "intro": "Nemo ƙarin bayani game da kamfen ɗin mu, ayyuka da {{campaign}} ci gaba",
-    "opt-in": "Ee, ina son {{partner}} ya sanar da ni ta imel",
-    "opt-in-both": "Ee, ina son {{partner}} da {{lead}} su ci gaba da sanar da ni ta imel",
-    "opt-out": "A'a, kar ku aiko min da imel ko ci gaba da sabunta ni nan gaba",
+    "intro": "Gano ƙarin bayani game da kamfen ɗinmu, ayyukanmu da ci gabanmu na {{campaign}}",
+    "opt-in": "Eh, ina so {{partner}} ta ci gaba da sanar da ni ta imel.",
+    "opt-in-both": "Eh, ina so {{partner}} da {{lead}} su ci gaba da sanar da ni ta imel.",
+    "opt-out": "A'a, kada ka aiko mini da imel ko ka ci gaba da sabunta ni a nan gaba.",
     "optInConfirmed": "An tabbatar da biyan kuɗi",
     "processing": "Za a kiyaye keɓaɓɓen bayaninka kuma a riƙe shi cikin aminci. Ta hanyar ƙaddamar da bayanai kuna yarda da amfani da bayanai da kukis daidai da <1> manufar keɓancewar mu </1>",
     "processing-nocookie": "Za a kiyaye keɓaɓɓen bayaninka kuma a riƙe shi cikin aminci. Ta hanyar ƙaddamar da bayani kuna yarda da amfani da bayanai daidai da <1> manufar sirrinmu </1>",
@@ -89,7 +94,7 @@
   },
   "customize_text": "Muna ƙarfafa ku ku karanta shi kuma ku daidaita shi don haɓaka tasirinsa.",
   "date": {
-    "error": "kwanan wata. format: DD.MM.YYYY"
+    "error": "Rana ba daidai ba. Tsari: KK.MM.SSSS"
   },
   "dateFormat": "DD/MM/YYYY",
   "dialogTitle": "Ci gaba da sanar da ni game da kamfen",
@@ -107,19 +112,19 @@
     },
     "error": {
       "card": {
-        "missing": "Lambar katin kiredit ya ɓace"
+        "missing": "Lambar katin bashi ta ɓace"
       },
       "form": {
         "invalid": {
           "iban": "iban"
         }
       },
-      "general": "na gaba ɗaya",
+      "general": "gabaɗaya",
       "initialisation": "farawa"
     },
     "form": {
       "error": {
-        "minimum": "Mafi ƙarancin gudummawa shine {{ampount}}"
+        "minimum": "Mafi ƙarancin gudummawa ita ce {{amount}}"
       }
     },
     "frequency": {
@@ -131,7 +136,7 @@
       "each": {
         "monthly": "kowane wata",
         "oneoff": "Sau ɗaya",
-        "weekly": "kowace shekara"
+        "weekly": "kowane mako"
       },
       "feedback": {
         "monthly": "Ina ba da gudummawa {{amount}} {{frequency}}",
@@ -140,28 +145,28 @@
       "monthly": "kowane wata",
       "oneoff": "kashe daya",
       "weekly": "mako-mako",
-      "yearly": "kowace shekara"
+      "yearly": "na shekara-shekara"
     },
     "iban": "iban",
-    "intro": "Ba da gudummawa ga {{campaign}}",
+    "intro": "Ba da gudummawa ga {{org}}",
     "payment": "Biyan kudi",
     "payment_methods": {
       "card": "Katin",
       "default": "Yi gudummawa",
-      "intro": "Ta yaya kuke son bayarwa?",
+      "intro": "Ta yaya kake son bayar da gudummawa?",
       "paypal": "PayPal",
-      "sepa": "SEPA",
+      "sepa": "Tsarin Tsare-tsaren Tsafta na Cikin Ruwa",
       "title": "Hanyar Biyan Kuɗi"
     },
-    "thanks": "Na gode da gudummawar ku!",
+    "thanks": "Na gode da gudummawarku!",
     "to": "Kyauta ga {{organisation}}"
   },
   "email": {
-    "invalid_domain": "{{domain}} ba zai iya karɓar imel ba",
-    "salutation": "Yallabai/ madam",
-    "salutation_female": "Masoyi {{target.name}}",
+    "invalid_domain": "{{domain}} Ba za a iya karɓar imel ba",
+    "salutation": "Mai Girma Maza/Mata {{target.last_name}}",
+    "salutation_female": "Hajiya mai daraja {{target.last_name}}",
     "salutation_info": "(za'a sanya sunan kafin aikawa)",
-    "salutation_male": "Masoyi {{target.name}}",
+    "salutation_male": "Mai Girma Mista {{target.last_name}}",
     "salutation_placeholder": "Masoyi [mai karɓa],"
   },
   "error": {
@@ -174,15 +179,15 @@
     "trans": "Ba biyu ba"
   },
   "image": {
-    "addSticker": "ƙara lambobi",
+    "addSticker": "Ƙara stikars",
     "addStickerTitle": "Danna/Taɓa don ƙara sitika zuwa hoto",
-    "benefit": "Ƙara hoto don aikawa - kuma za ku iya rabawa a mataki na gaba - zai sa aikinku ya fi tasiri",
+    "benefit": "Ƙara hoto da za a tura – kuma wanda za ka iya raba a mataki na gaba – zai sa aikinka ya fi tasiri.",
     "options": "Kuna so",
-    "publish": "Yayi kyau, buga!",
+    "publish": "Ya yi kyau, wallafa!",
     "select": "zabi hoton ku",
-    "takeTitle": "Ɗauki hoto da wayarka",
+    "takeTitle": "Dauki hoto da wayarka",
     "upload": "Loda hoto",
-    "wanttoadd": "Kuna son ƙara hoto?"
+    "wanttoadd": "Kana son ƙara hoto?"
   },
   "no": "a'a",
   "party": "Biki",
@@ -191,9 +196,9 @@
     "INVALID_COUNTRY": "Lamba ta ƙasa da ba ta nan ko ba ta da inganci",
     "INVALID_LENGTH": "Tsawon ba daidai ba",
     "MISSING": "Filin da ake buƙata",
-    "NOT_A_NUMBER": "Lamba ta waya ba ta da inganci",
+    "NOT_A_NUMBER": "Lambar waya ba ta da inganci",
     "TOO_LONG": "Lamba ta yi tsawo",
-    "TOO_SHORT": "Lamba ta yi gajarta"
+    "TOO_SHORT": "Lamba ta yi gajere"
   },
   "postcode": {
     "notFound": "Wannan lambar gidan waya ba ta bayyana a ƙasarku ba.",
@@ -212,18 +217,18 @@
     "default": "Mu je zuwa {{goal}}",
     "sign": "Bari mu je {{goal}}"
   },
-  "read more": "kara karantawa",
+  "read more": "Karanta ƙari",
   "region": "Yanki",
   "register": "Ƙara sunana",
   "reminder": {
-    "intro": "Mun sani, gwamnatin ku tana neman bayanai da yawa. Za mu aiko muku da imel ɗaya don tunatar da ku cika fom daga baya"
+    "intro": "Mun sani, gwamnatin ku tana neman bayanai da yawa. Za mu aiko muku da imel guda ɗaya don tunatar da ku ku cika fom ɗin daga baya."
   },
   "required": "Da fatan za a cika wannan filin",
   "required field": "Filin da ake buƙata",
   "salutations": {
-    "f": "Ms.",
-    "m": "Mr.",
-    "other": "Sauran"
+    "f": "Mai Girma Mista {{name}}",
+    "m": "Hajiya mai daraja {{name}}",
+    "other": "Mai Girma {{name}}"
   },
   "select_all": "Zaɓi duka",
   "select_options": "Za ka iya zaɓar har zuwa {{opt}}",
@@ -239,7 +244,7 @@
   },
   "submit": "Aika",
   "supporter": {
-    "greeting": "Maraba {{firstname}}!",
+    "greeting": "Maraba zu {{firstname}}!",
     "not_you": "ba ka ba?",
     "welcome": "Barka da dawowa {{firstname}}!"
   },
@@ -255,19 +260,19 @@
       "empty": "babu wanda za a tuntuɓar a {{area}}",
       "undefined": "Shigar da lambar gidan wayarka"
     },
-    "random_one": "An zaɓi ɗaya daga cikin mahimman maƙasudin mu {{total}}.",
-    "random_other": "Zaɓi {{count}} na {{total}} mafi mahimmancin maƙasudin mu",
+    "random_one": "An zaɓi ɗaya daga cikin muhimman manufofinmu na {{total}}",
+    "random_other": "Zaɓaɓɓun {{count}} na muhimman manufofinmu na {{total}}",
     "selected": "{{total}} aka zaba"
   },
   "twitter": {
     "actionText": "Na sanya hannu. ya kamata ku ma",
     "again": "Tweet zuwa wani mutum",
-    "choice": "Me kuke so ku yi a gaba?",
+    "choice": "Me kake son yi na gaba?",
     "instruction": "Da fatan za a kammala aika tweet a cikin sabuwar taga (a kan twitter.com)",
-    "organisation": "Asusun twitter kungiyar ku",
+    "organisation": "Asusun Twitter na ƙungiyarku",
     "screenName": "Asusun Twitter"
   },
-  "unknown postcode": "lambar gidan waya wanda ba a san shi ba",
+  "unknown postcode": "ba a san lambar gidan waya ba",
   "url": "Gidan Yanar Gizo na Kungiya",
   "yes": "iya",
   "you need to be 18 years old": "kuna buƙatar zama shekaru 18"

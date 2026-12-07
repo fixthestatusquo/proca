@@ -46,18 +46,23 @@
     "twitter": "Kirjuta suhtlusvõrgus X"
   },
   "ai": {
+    "another": "Anna mulle veel üks",
     "button": "Aita mul seda kirjutada",
-    "tip": "Siia saate teksti koostamiseks lisada loetelupunkte ja klõpsata nuppu „{{button}} “ või kirjutada sõnumi ise",
-    "loading": "AI tööl",
     "check": "Selle sõnumi on kirjutanud tehisintellektuaal, soovitame teil seda lugeda ja kohandada, et selle mõju oleks võimalikult suur",
-    "another": "Anna mulle veel üks"
+    "emoji": "Emojeid ei saa saata. Eemalda need, et jätkata.",
+    "error": "Tehisintellekt ei suutnud sõnumit kirjutada. Palun proovi uuesti või kirjuta see ise.",
+    "loading": "AI tööl",
+    "talkingPoint": "Mõned aruteluteemad sinu jaoks",
+    "tip": "Siia saate teksti koostamiseks lisada loetelupunkte ja klõpsata nuppu „{{button}} “ või kirjutada sõnumi ise",
+    "too_long": "Teie tekst on liiga pikk ({{count}}/{{max}}), palun lühendage seda",
+    "wait": "Palun oodake, kuni tehisintellekt on kirjutamise lõpetanud"
   },
   "camera": {
     "start": "käivita kaamera",
     "take": "Pildistage",
     "take-another": "Tee veel üks pilt"
   },
-  "closed": "##Kiitus {{total}}'le toetajatele!\n\nMe oleme selle aktsiooni lõpetanud, kuid meie töö siinkohal ei peatu, seega palun **et olla kursis järgmiste sammudega, jäta meile oma e-posti aadress**",
+  "closed": "##Suur tänu „ {{total}} ” toetajatele!\n\nOleme selle kampaania lõpetanud, kuid meie töö ei lõpe siin, seega palun **jätke oma e-posti aadress, et saada teavet järgmiste sammude kohta**",
   "confirm": "Oled sa kindel?",
   "consent": {
     "actionConfirmed": "Tegevus kinnitatud",
@@ -186,7 +191,7 @@
   },
   "no": "ei",
   "party": "Partei",
-  "party_helper": "Kõikide liikmete valimiseks klõpsa partei märgil.",
+  "party_helper": "Klõpsa partei märgile, et valida kõik selle liikmed",
   "phone": {
     "INVALID_COUNTRY": "puuduv või vigane riigikood",
     "INVALID_LENGTH": "Vigane pikkus",
@@ -247,7 +252,7 @@
     "welcome": "Tere tulemast tagasi {{firstname}}!"
   },
   "supporterHint": "{{name}}, {{area}}",
-  "survey": "Uuring",
+  "survey": "Küsitlus",
   "target": {
     "country": {
       "empty": "Valige teine riik, seal ei ole kedagi, kellega ühendust võtta {{country}}",

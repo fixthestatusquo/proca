@@ -19,7 +19,7 @@
   "Organisation": "Tổ chức",
   "Other": "Khác",
   "Phone": "Điện thoại",
-  "Postal Code": "Mã bưu điện",
+  "Postal Code": "Mã bưu chính",
   "Salutation": "Lời chào",
   "Shareable link": "Liên kết có thể chia sẻ",
   "Sorry, we couldn't save": "Xin lỗi, chúng tôi không thể lưu",
@@ -37,25 +37,30 @@
     "pledge": "Hãy cam kết ngay bây giờ!",
     "register": "Đăng ký",
     "remindeSent": "đã gửi lời nhắc",
-    "reminder": "Nhắc tôi sau",
+    "reminder": "Nhắc tôi sau nhé",
     "reminderEmail": "Nhắc tôi qua email",
     "share": "Đăng lại",
     "sign": "Ký ngay bây giờ!",
-    "stayInformed": "Thông báo lưu trú",
-    "takeAction": "takeAction",
+    "stayInformed": "Luôn cập nhật thông tin",
+    "takeAction": "Hãy hành động",
     "twitter": "tiếng riu ríu"
   },
   "ai": {
+    "another": "Tạo thêm một cái khác",
     "button": "Giúp tôi viết nó.",
-    "tip": "Bạn có thể chèn các dấu đầu dòng để soạn thảo văn bản tại đây và nhấp vào nút “{{button}} ” hoặc tự viết thông điệp của mình",
-    "loading": "Trí tuệ nhân tạo trong công việc",
     "check": "Thông điệp này được viết bởi trí tuệ nhân tạo (AI). Chúng tôi khuyến khích bạn đọc và tùy chỉnh nó để tối đa hóa tác động của nó.",
-    "another": "Tạo thêm một cái khác"
+    "emoji": "Không thể gửi các biểu tượng cảm xúc. Vui lòng xóa chúng để tiếp tục.",
+    "error": "Trí tuệ nhân tạo không thể soạn tin nhắn này, vui lòng thử lại hoặc tự soạn tin nhắn.",
+    "loading": "Trí tuệ nhân tạo trong công việc",
+    "talkingPoint": "Một số nội dung chính để bạn tham khảo",
+    "tip": "Bạn có thể chèn các dấu đầu dòng để soạn thảo văn bản tại đây và nhấp vào nút “{{button}} ” hoặc tự viết thông điệp của mình",
+    "too_long": "Văn bản của bạn quá dài ({{count}}/{{max}}), vui lòng rút gọn lại",
+    "wait": "Vui lòng đợi cho đến khi AI viết xong"
   },
   "camera": {
-    "start": "khởi động máy ảnh",
+    "start": "bật máy ảnh",
     "take": "Chụp ảnh",
-    "take-another": "Lấy cái khác"
+    "take-another": "Lấy thêm một cái nữa đi"
   },
   "closed": "##Cảm ơn những người ủng hộ {{total}}!\n\nChúng tôi đã đóng hành động này, nhưng công việc của chúng tôi không kết thúc ở đây, vì vậy vui lòng **để lại email của bạn để được thông báo về các bước tiếp theo**",
   "confirm": "Bạn có chắc không?",
@@ -73,26 +78,26 @@
         "opt-out": "Không, xin đừng cập nhật"
       }
     },
-    "confirm": "<0> Bạn có chắc chắn không? </0> <1> Bằng cách chọn 'Không', bạn sẽ không thể tìm hiểu xem chiến dịch này có thành công hay không hay chúng ta cần phải thực hiện thêm hành động nào để giành chiến thắng. Nếu bạn chọn 'Có', chúng tôi sẽ cập nhật cho bạn về điều này và các chiến dịch khẩn cấp khác của chúng tôi. </1> <2> Bạn có thể hủy đăng ký bất kỳ lúc nào. </2>",
+    "confirm": "<0>Bạn có chắc không?</0><1>Nếu chọn 'Không', bạn sẽ không thể biết được liệu chiến dịch này có thành công hay không, hoặc liệu chúng ta có cần cùng nhau thực hiện thêm những hành động nào khác để giành chiến thắng hay không. Nếu bạn chọn 'Có', chúng tôi sẽ cập nhật cho bạn về chiến dịch này cũng như các chiến dịch khẩn cấp khác của chúng tôi.</1><2>Bạn có thể hủy đăng ký bất cứ lúc nào.</2>",
     "confirmAction": "Vui lòng truy xuất email ngay bây giờ và nhấp vào liên kết trong đó (kiểm tra thư mục thư rác của bạn!).\n Chỉ khi đó hành động của bạn mới có giá trị!\nXác nhận của bạn là rất quan trọng đối với sức nặng chính trị của hành động. Điều này đảm bảo rằng có một người thực sự đứng sau mỗi lần gửi. Chúng tôi sẽ chờ xác nhận của bạn ...",
     "confirmOptIn": "Đừng quên kiểm tra hộp thư của bạn (bao gồm cả thư mục spam của bạn!) Và xác nhận đăng ký email của bạn",
     "emailSent": "Chúng tôi đã gửi cho bạn một email tới {{email}}!",
     "implicit": "Gửi biểu mẫu này để nhận email từ {{name}}",
-    "intro": "Tìm hiểu thêm về các chiến dịch, hành động và tiến trình {{campaign}} của chúng tôi",
-    "opt-in": "Có, tôi muốn {{partner}} thông báo cho tôi qua email",
-    "opt-in-both": "Có, tôi muốn {{partner}} và {{lead}} thông báo cho tôi qua email",
-    "opt-out": "Không, đừng gửi cho tôi email hoặc cập nhật cho tôi trong tương lai",
-    "optInConfirmed": "Đăng ký đã được xác nhận",
+    "intro": "Tìm hiểu thêm về các chiến dịch, hoạt động và tiến trình thực hiện “ {{campaign}} ” của chúng tôi",
+    "opt-in": "Vâng, tôi muốn trang web {{partner}} gửi thông tin cập nhật cho tôi qua email",
+    "opt-in-both": "Vâng, tôi muốn nhận thông tin cập nhật qua email từ {{partner}} và {{lead}}",
+    "opt-out": "Không, xin đừng gửi email cho tôi hay thông báo cho tôi về những thông tin mới trong tương lai",
+    "optInConfirmed": "Đã xác nhận đăng ký",
     "processing": "Thông tin cá nhân của bạn sẽ được giữ kín và bảo mật. Bằng cách gửi thông tin, bạn đồng ý với việc sử dụng dữ liệu và cookie theo <1> chính sách bảo mật </1> của chúng tôi",
     "processing-nocookie": "Thông tin cá nhân của bạn sẽ được giữ kín và bảo mật. Bằng cách gửi thông tin, bạn đồng ý với việc sử dụng dữ liệu theo <1> chính sách bảo mật </1> của chúng tôi",
     "required": "Cần có sự đồng ý của bạn để tham gia"
   },
-  "customize_text": "Chúng tôi khuyến khích quý vị đọc và tùy chỉnh tài liệu này để tối đa hóa hiệu quả của nó.",
+  "customize_text": "Chúng tôi khuyến khích quý vị đọc và điều chỉnh nội dung này để phát huy tối đa hiệu quả của nó",
   "date": {
-    "error": "ngày không hợp lệ. định dạng: DD.MM.YYYY"
+    "error": "Ngày không hợp lệ. Định dạng: DD.MM.YYYY"
   },
   "dateFormat": "DD / MM / YYYY",
-  "dialogTitle": "Thông báo cho tôi về chiến dịch",
+  "dialogTitle": "Hãy cập nhật cho tôi về chiến dịch này",
   "donation": {
     "amount": {
       "change": "Thay đổi nhiều",
@@ -107,7 +112,7 @@
     },
     "error": {
       "card": {
-        "missing": "Số thẻ tín dụng bị thiếu"
+        "missing": "Thiếu số thẻ tín dụng"
       },
       "form": {
         "invalid": {
@@ -119,7 +124,7 @@
     },
     "form": {
       "error": {
-        "minimum": "Khoản đóng góp tối thiểu là {{amount}}"
+        "minimum": "Số tiền quyên góp tối thiểu là {{amount}}"
       }
     },
     "frequency": {
@@ -129,9 +134,9 @@
         "weekly": "Thực hiện hàng tháng?"
       },
       "each": {
-        "monthly": "mỗi tuần",
+        "monthly": "hàng tháng",
         "oneoff": "Một lần",
-        "weekly": "mỗi tháng"
+        "weekly": "mỗi tuần"
       },
       "feedback": {
         "monthly": "Tôi đang quyên góp {{amount}} {{frequency}}",
@@ -143,7 +148,7 @@
       "yearly": "hàng năm"
     },
     "iban": "IBAN",
-    "intro": "Quyên góp cho {0}",
+    "intro": "Hãy đóng góp cho {{org}}",
     "payment": "Thanh toán",
     "payment_methods": {
       "card": "Thẻ",
@@ -153,19 +158,19 @@
       "sepa": "SEPA",
       "title": "Phương thức thanh toán"
     },
-    "thanks": "Cảm ơn tặng phẩm của bạn!",
+    "thanks": "Cảm ơn quý vị đã đóng góp!",
     "to": "Quyên góp cho {{organisation}}"
   },
   "email": {
     "invalid_domain": "{{domain}} không thể nhận email",
-    "salutation": "Thưa ông / bà",
-    "salutation_female": "Kính gửi {{target.name}}",
+    "salutation": "Kính gửi quý ông/quý bà {{target.last_name}}",
+    "salutation_female": "Kính gửi Bà {{target.last_name}}",
     "salutation_info": "(tên sẽ được đặt trước khi gửi)",
-    "salutation_male": "Kính gửi {{target.name}}",
+    "salutation_male": "Kính gửi ông {{target.last_name}}",
     "salutation_placeholder": "Kính gửi [người nhận]"
   },
   "error": {
-    "date": "Định dạng nên là DD.MM.YYYY"
+    "date": "Định dạng phải là DD.MM.YYYY"
   },
   "gender": {
     "female": "Nữ",
@@ -176,28 +181,28 @@
   "image": {
     "addSticker": "thêm nhãn dán",
     "addStickerTitle": "Nhấp/Nhấn để thêm nhãn dán vào ảnh",
-    "benefit": "Thêm hình ảnh để gửi -và bạn có thể chia sẻ ở bước tiếp theo- sẽ làm cho hành động của bạn có tác động hơn",
+    "benefit": "Việc thêm một hình ảnh để gửi — và bạn có thể chia sẻ hình ảnh đó ở bước tiếp theo — sẽ giúp hành động của bạn trở nên ấn tượng hơn",
     "options": "Bạn có muốn",
-    "publish": "Có vẻ tốt, xuất bản!",
+    "publish": "Trông ổn rồi, đăng đi!",
     "select": "chọn hình ảnh của bạn",
-    "takeTitle": "Chụp ảnh bằng điện thoại của bạn",
+    "takeTitle": "Chụp một bức ảnh bằng điện thoại của bạn",
     "upload": "Tải ảnh lên",
-    "wanttoadd": "Bạn có muốn thêm một hình ảnh?"
+    "wanttoadd": "Bạn có muốn thêm hình ảnh không?"
   },
   "no": "KHÔNG",
   "party": "Đảng",
-  "party_helper": "Nhấp vào một chip nhóm để chọn tất cả thành viên của nó.",
+  "party_helper": "Nhấp vào một nhóm để chọn tất cả các thành viên trong nhóm đó",
   "phone": {
-    "INVALID_COUNTRY": "Mã quốc gia bị thiếu hoặc không hợp lệ",
+    "INVALID_COUNTRY": "mã quốc gia bị thiếu hoặc không hợp lệ",
     "INVALID_LENGTH": "Độ dài không hợp lệ",
-    "MISSING": "Trường bắt buộc",
+    "MISSING": "trường bắt buộc",
     "NOT_A_NUMBER": "Số điện thoại không hợp lệ",
-    "TOO_LONG": "Số quá dài",
-    "TOO_SHORT": "Số quá ngắn"
+    "TOO_LONG": "số quá dài",
+    "TOO_SHORT": "số quá ngắn"
   },
   "postcode": {
-    "notFound": "Mã bưu chính này dường như không tồn tại ở quốc gia của bạn.",
-    "wrongLength": "Chiều dài dự kiến của \" {{length}} \" cho quốc gia của bạn"
+    "notFound": "Mã bưu chính này dường như không tồn tại ở quốc gia của bạn",
+    "wrongLength": "Thời gian dự kiến của chuyến bay {{length}} đến quốc gia của bạn"
   },
   "progress": {
     "donate": "{{total}} đã quyên góp.",
@@ -210,19 +215,19 @@
   },
   "progressGoal": {
     "default": "Hãy chuyển đến {{goal}}",
-    "sign": "Hãy đi đến {{goal}}"
+    "sign": "Hãy cùng đến {{goal}}"
   },
   "read more": "đọc thêm",
   "region": "Khu vực",
   "register": "Thêm tên của tôi",
   "reminder": {
-    "intro": "Chúng tôi biết, chính phủ của bạn đang hỏi rất nhiều thông tin. Chúng tôi sẽ gửi cho bạn một email để nhắc bạn điền vào biểu mẫu sau"
+    "intro": "Chúng tôi biết rằng chính phủ của bạn đang yêu cầu rất nhiều thông tin. Chúng tôi sẽ gửi cho bạn một email duy nhất để nhắc bạn điền vào biểu mẫu sau"
   },
   "required": "yêu cầu",
-  "required field": "phần bắt buộc",
+  "required field": "trường bắt buộc",
   "salutations": {
-    "f": "Kính gửi {{name}}",
-    "m": "Kính gửi {{name}}",
+    "f": "Kính gửi ông, {{name}}",
+    "m": "Kính gửi Bà, {{name}}",
     "other": "Kính gửi {{name}}"
   },
   "select_all": "Chọn tất cả",
@@ -230,7 +235,7 @@
   "share": {
     "intro": "Tuyệt vời, bạn đã ký kết 👍. Để nhân rộng tầm ảnh hưởng của bạn, hãy chia sẻ rộng rãi để đảm bảo mọi người đều nhìn thấy kiến nghị này 🙏.",
     "message": "Bạn nên ký tên này!",
-    "title": "Sắp xong! Thực hiện bước tiếp theo."
+    "title": "Sắp xong rồi! Hãy thực hiện bước tiếp theo."
   },
   "step": {
     "eci": {
@@ -239,8 +244,8 @@
   },
   "submit": "Gửi",
   "supporter": {
-    "greeting": "Chào mừng đến với {{firstname}}!",
-    "not_you": "không phải bạn?",
+    "greeting": "Chào mừng {{firstname}}!",
+    "not_you": "Không phải bạn à?",
     "welcome": "Chào mừng bạn trở lại, {{firstname}}!"
   },
   "supporterHint": "{{name}}, {{area}}",
@@ -248,26 +253,26 @@
   "target": {
     "country": {
       "empty": "Chọn một quốc gia khác, không có ai để liên hệ trong {{country}}",
-      "undefined": "Chọn quốc gia"
+      "undefined": "Chọn một quốc gia"
     },
-    "missing": "Chọn ít nhất một trong số {{total}}",
+    "missing": "Chọn ít nhất 1 trong số {{total}}",
     "postcode": {
       "empty": "không có ai để liên hệ trong {{area}}",
       "undefined": "Nhập mã bưu chính của bạn"
     },
-    "random_one": "Đã chọn một trong những mục tiêu quan trọng nhất {{total}} của chúng tôi",
-    "random_other": "Đã chọn {{count}} trong số {{total}} mục tiêu quan trọng nhất của chúng tôi",
+    "random_one": "Đã chọn một trong những mục tiêu quan trọng nhất của chúng tôi trong khuôn khổ Chương trình “ {{total}} ”",
+    "random_other": "{{count}} được lựa chọn trong số các mục tiêu quan trọng nhất của chúng tôi tại {{total}}",
     "selected": "{{total}} đã chọn"
   },
   "twitter": {
     "actionText": "actionText",
     "again": "Tweet cho người khác",
-    "choice": "Bạn thich lam gi tiêp theo?",
+    "choice": "Bạn muốn làm gì tiếp theo?",
     "instruction": "Vui lòng hoàn tất việc gửi tweet trong cửa sổ mới (trên twitter.com)",
-    "organisation": "Tài khoản twitter tổ chức của bạn",
+    "organisation": "Tài khoản Twitter của tổ chức quý vị",
     "screenName": "Tài khoản Twitter"
   },
-  "unknown postcode": "mã bưu điện không xác định",
+  "unknown postcode": "mã bưu chính không xác định",
   "url": "Trang web của tổ chức",
   "yes": "Đúng",
   "you need to be 18 years old": "bạn cần đủ 18 tuổi"

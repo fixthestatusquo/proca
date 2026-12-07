@@ -46,11 +46,16 @@
     "twitter": "Tweet"
   },
   "ai": {
+    "another": "Generiraj drugi odgovor",
     "button": "Želim pomoć u pisanju odgovora",
-    "tip": "Možete ovdje umetnuti markirane točke za izradu teksta i kliknuti gumb \"{{button}}\" ili sami napisati poruku.",
-    "loading": "UI generira odgovor",
     "check": "Ovu poruku je napisala umjetna inteligencija. Preporučujemo da je pročitaš i prilagodiš za povečavanje njezinog učinka",
-    "another": "Generiraj drugi odgovor"
+    "emoji": "Emojije se ne mogu poslati. Uklonite ih da biste nastavili.",
+    "error": "AI nije mogao napisati poruku, molimo pokušajte ponovno ili je napišite sami",
+    "loading": "UI generira odgovor",
+    "talkingPoint": "Nekoliko tema za razgovor za vas",
+    "tip": "Možete ovdje umetnuti markirane točke za izradu teksta i kliknuti gumb \"{{button}}\" ili sami napisati poruku.",
+    "too_long": "Vaš tekst je predug ({{count}}/{{max}}), molimo skratite ga.",
+    "wait": "Molimo pričekajte dok AI ne završi pisanje."
   },
   "camera": {
     "start": "pokreni kameru",

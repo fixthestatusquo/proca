@@ -1,7 +1,7 @@
 {
   "Address": "Naslov",
   "Amount": "Znesek",
-  "Another": "Še en",
+  "Another": "Še ena",
   "Birthdate": "Rojstni datum",
   "City": "Mesto",
   "Comment": "Komentar",
@@ -21,7 +21,7 @@
   "Phone": "Telefon",
   "Postal Code": "Poštna številka",
   "Salutation": "Pozdrav",
-  "Shareable link": "Povezava za skupno rabo",
+  "Shareable link": "Povezava za deljenje",
   "Sorry, we couldn't save": "Žal nismo mogli shraniti",
   "Street": "Ulica",
   "Subject": "Zadeva",
@@ -34,34 +34,39 @@
     "eci": "Podpišite ECI",
     "email": "Pošlji e-pošto",
     "join": "Pridružite se",
-    "pledge": "Obljubite zdaj!",
+    "pledge": "Prispevajte zdaj!",
     "register": "Register",
     "remindeSent": "Poslan opomnik",
-    "reminder": "Spomni me pozneje",
+    "reminder": "Spomni me kasneje",
     "reminderEmail": "Opomni me po e-pošti",
     "share": "Delite",
     "sign": "Znak",
     "stayInformed": "Želim spremljati novosti",
-    "takeAction": "Ukrepajte!",
+    "takeAction": "Ukrepajte",
     "twitter": "Tweet"
   },
   "ai": {
+    "another": "Dajte mi še eno",
     "button": "Pomagajte mi ga napisati",
-    "tip": "Tukaj lahko vstavite seznamske točke za sestavo besedila in kliknete gumb »{{button}} « ali pa sporočilo napišete sami",
-    "loading": "Umetna inteligenca pri delu",
     "check": "To sporočilo je napisala umetna inteligenca, priporočamo vam, da ga preberete in prilagodite, da bo njegov učinek čim večji.",
-    "another": "Dajte mi še eno"
+    "emoji": "Emojijev ni mogoče poslati. Odstranite jih, da nadaljujete.",
+    "error": "Umetna inteligenca ni mogla napisati sporočila. Prosimo, poskusite še enkrat ali ga napišite sami.",
+    "loading": "Umetna inteligenca pri delu",
+    "talkingPoint": "Nekaj točk za razpravo",
+    "tip": "Tukaj lahko vstavite seznamske točke za sestavo besedila in kliknete gumb »{{button}} « ali pa sporočilo napišete sami",
+    "too_long": "Vaše besedilo je predolgo ({{count}}/{{max}}), prosim, ga skrajšajte",
+    "wait": "Prosimo, počakajte, dokler umetna inteligenca ne konča s pisanjem"
   },
   "camera": {
-    "start": "zagon fotoaparata",
+    "start": "vklopi kamero",
     "take": "Fotografirajte",
-    "take-another": "Vzemite še enega."
+    "take-another": "Vzemi še enega"
   },
   "closed": "## Zahvaljujemo se podpornikom {{total}}!\n\nTo akcijo smo zaključili, vendar se naše delo tu ne konča, zato vas prosimo, da **opustite svoj e-poštni naslov, da boste obveščeni o naslednjih korakih**.",
-  "confirm": "Ste prepričani?",
+  "confirm": "Si prepričan?",
   "consent": {
     "actionConfirmed": "Potrjen ukrep",
-    "actionRejected": "Akcija je bila uspešno preklicana",
+    "actionRejected": "Dejanje je bilo uspešno preklicano",
     "button": {
       "opt-in": "in prejemanje informacij",
       "opt-out": "in me ne obveščajte"
@@ -74,25 +79,25 @@
       }
     },
     "confirm": "<0> Ali ste prepričani? </0> <1> Če izberete »Ne«, ne boste seznanjeni z uspešnostjo te kampanje. Če izberete »Da«, vas bomo sproti obveščali o tej in o drugih kampanjah. </1> <2> Od prejemanja obvestil se lahko kadar koli odjavite. </2>",
-    "confirmAction": "Povezavo za potrditev smo poslali po e-pošti na naslednji naslov:\n {{email}}.\nZdaj preberite e-poštno sporočilo in kliknite na povezavo, ki jo vsebuje (preverite mapo za neželeno pošto!).\n Le tako bo vaše dejanje štelo!\nVaša potrditev je ključnega pomena za politično težo akcije. S tem je zagotovljeno, da za vsako predložitvijo stoji resnična oseba. Čakali bomo na vašo potrditev...",
+    "confirmAction": "Prosimo, takoj preverite svoj e-poštni predal in kliknite na povezavo v sporočilu (preverite tudi mapo za neželeno pošto!).\nŠele takrat bo vaša akcija veljala!\nVaša potrditev je ključnega pomena za politično težo akcije. S tem zagotovimo, da za vsako oddano prijavo stoji resnična oseba. Čakamo na vašo potrditev...",
     "confirmOptIn": "Ne pozabite preveriti svojega poštnega predala (vključno z mapo za nezaželeno pošto!) in potrditi prijavo na e-pošto.",
-    "emailSent": "Poslali smo vam e-pošto na naslov {email}!",
+    "emailSent": "Poslali smo vam e-poštno sporočilo na naslov {{email}}!",
     "implicit": "Pošljite ta obrazec za prejemanje e-poštnih sporočil od {{name}}",
     "intro": "Preberite več o naših kampanjah, ukrepih in napredku {{campaign}}",
-    "opt-in": "Da, obveščajte me po e-pošti",
-    "opt-in-both": "Da, želim, da me {{partner}} in {{lead}} obveščata po e-pošti",
+    "opt-in": "Da, želim, da me spletna stran {{partner}} obvešča prek e-pošte",
+    "opt-in-both": "Da, želim, da me spletni strani {{partner}} in {{lead}} obveščata prek e-pošte.",
     "opt-out": "Ne pošiljajte mi e-poštnih sporočil",
-    "optInConfirmed": "Potrjena naročnina",
+    "optInConfirmed": "Naročnina potrjena",
     "processing": "Vaši osebni podatki obravnavani z največjo mero zaupnosti. S podpisom peticije se strinjate z uporabo podatkov v skladu z našim <1> pravilnikom o zasebnosti </1>.",
     "processing-nocookie": "Vaši osebni podatki so v Umanoteri obravnavani z največjo mero zaupnosti. S podpisom peticije se strinjate z uporabo podatkov v skladu z našim <1> pravilnikom o zasebnosti </1>.",
     "required": "Za sodelovanje je potrebno vaše soglasje."
   },
-  "customize_text": "Priporočamo vam, da ga preberete in prilagodite, da bo njegov učinek čim večji.",
+  "customize_text": "Priporočamo vam, da si ga preberete in prilagodite, da bi dosegli čim večji učinek",
   "date": {
-    "error": "neveljaven datum. format: MM.RRRR"
+    "error": "neveljaven datum. Oblika: DD.MM.LLLL"
   },
   "dateFormat": "DD/MM/YYYY",
-  "dialogTitle": "Obveščajte me o kampanji",
+  "dialogTitle": "Obveščajte me o poteku kampanje",
   "donation": {
     "amount": {
       "change": "Znesek spremembe",
@@ -119,7 +124,7 @@
     },
     "form": {
       "error": {
-        "minimum": "Najmanjša donacija je {{ampount}}"
+        "minimum": "Najmanjši znesek donacije je {{amount}}"
       }
     },
     "frequency": {
@@ -131,7 +136,7 @@
       "each": {
         "monthly": "vsak mesec",
         "oneoff": "Enkrat",
-        "weekly": "vsako leto"
+        "weekly": "vsak teden"
       },
       "feedback": {
         "monthly": "Darujem {{amount}} {{frequency}}",
@@ -143,29 +148,29 @@
       "yearly": "letno"
     },
     "iban": "iban",
-    "intro": "Donacija za {{campaign}}",
+    "intro": "Prispevajte za {{org}}",
     "payment": "Plačilo",
     "payment_methods": {
       "card": "Kartica",
       "default": "Podarite",
-      "intro": "Kako želite darovati?",
+      "intro": "Kako želite prispevati?",
       "paypal": "PayPal",
       "sepa": "SEPA",
       "title": "Način plačila"
     },
-    "thanks": "Zahvaljujemo se vam za donacijo!",
+    "thanks": "Hvala za vašo donacijo!",
     "to": "Donacija za {{organisation}}"
   },
   "email": {
-    "invalid_domain": "{{domain}} ne more prejemati e-poštnih sporočil",
-    "salutation": "Spoštovani gospod/madam",
+    "invalid_domain": "{{domain}} ne more prejemati e-pošte",
+    "salutation": "Spoštovani gospod/gospa {{target.last_name}}",
     "salutation_female": "Spoštovana gospa {{target.last_name}}",
     "salutation_info": "(ime bo vpisano pred pošiljanjem)",
     "salutation_male": "Spoštovani gospod {{target.last_name}}",
     "salutation_placeholder": "Spoštovani [prejemnik],"
   },
   "error": {
-    "date": "format mora biti DD.MM.LLLLL"
+    "date": "format mora biti DD.MM.LLLL"
   },
   "gender": {
     "female": "Ženska",
@@ -174,30 +179,30 @@
     "trans": "Ne-binaren"
   },
   "image": {
-    "addSticker": "dodajanje nalepk",
+    "addSticker": "dodaj nalepke",
     "addStickerTitle": "Kliknite/tipnite za dodajanje nalepke na fotografijo",
     "benefit": "Če bi dodali sliko, ki jo pošljete - in jo lahko delite v naslednjem koraku -, bi bilo vaše dejanje še bolj učinkovito.",
     "options": "Ali želite",
     "publish": "Izgleda dobro, objavi!",
     "select": "izberite svojo sliko",
-    "takeTitle": "Fotografirajte s telefonom",
+    "takeTitle": "Naredi fotografijo s svojim telefonom",
     "upload": "Naložite sliko",
     "wanttoadd": "Želite dodati sliko?"
   },
   "no": "ne",
-  "party": "Stranka",
-  "party_helper": "Kliknite žeton stranke, da izberete vse njene člane.",
+  "party": "Zabava",
+  "party_helper": "Kliknite na žeton stranke, da izberete vse njene člane",
   "phone": {
     "INVALID_COUNTRY": "manjkajoča ali neveljavna koda države",
-    "INVALID_LENGTH": "Nepravilna dolžina",
+    "INVALID_LENGTH": "Neveljavna dolžina",
     "MISSING": "obvezno polje",
     "NOT_A_NUMBER": "Neveljavna telefonska številka",
-    "TOO_LONG": "predolga številka",
-    "TOO_SHORT": "prekratka številka"
+    "TOO_LONG": "številka je predolga",
+    "TOO_SHORT": "številka je prekratka"
   },
   "postcode": {
-    "notFound": "zdi se, da ta poštna številka v vaši državi ne obstaja",
-    "wrongLength": "pričakovano trajanje {{length}} za vašo državo."
+    "notFound": "Zdi se, da ta poštna številka v vaši državi ne obstaja.",
+    "wrongLength": "predvidena dolžina {{length}} za vašo državo"
   },
   "progress": {
     "donate": "{{total}} darovali.",
@@ -221,11 +226,11 @@
   "required": "Izpolnite to polje",
   "required field": "Obvezno polje",
   "salutations": {
-    "f": "gospa.",
-    "m": "Gospod.",
-    "other": "Drugo"
+    "f": "Spoštovani gospod, {{name}}",
+    "m": "Spoštovana gospa, {{name}}",
+    "other": "Dragi {{name}}"
   },
-  "select_all": "Izberite vse",
+  "select_all": "Izberi vse",
   "select_options": "Izberete lahko do {{opt}}",
   "share": {
     "intro": "Hvala za vaš podpis👍. Podprite kampanjo in razširite glas o njej z deljenjem te peticije.",
@@ -239,8 +244,8 @@
   },
   "submit": "Pošlji",
   "supporter": {
-    "greeting": "Dobrodošli {{firstname}}!",
-    "not_you": "vas ne?",
+    "greeting": "Dobrodošel {{firstname}}!",
+    "not_you": "Ne ti?",
     "welcome": "Dobrodošli nazaj {{firstname}}!"
   },
   "supporterHint": "{{name}}, {{area}}",
@@ -250,22 +255,22 @@
       "empty": "Izberite drugo državo, v {{country}} ni nikogar, ki bi ga lahko kontaktiral.",
       "undefined": "Izberite državo"
     },
-    "missing": "Izberite vsaj enega od {{total}}",
+    "missing": "Izberite vsaj 1 izmed {{total}}",
     "postcode": {
       "empty": "ni nikogar, na kogar bi se lahko obrnili. {{area}}",
-      "undefined": "Vnesite poštno številko"
+      "undefined": "Vnesite svojo poštno številko"
     },
-    "random_one": "Izbrana ena od naših {{total}} najpomembnejših ciljev",
-    "random_other": "Izbrani {{count}} naših {{total}} najpomembnejših ciljev",
+    "random_one": "Izbrali smo enega od naših najpomembnejših ciljev {{total}}",
+    "random_other": "Izbrani {{count}} med našimi {{total}} najpomembnejšimi cilji",
     "selected": "{{total}} izbrani"
   },
   "twitter": {
     "actionText": "Podpisal sem. tudi vi bi morali",
     "again": "Tweet drugi osebi",
-    "choice": "Kaj bi radi storili naprej?",
+    "choice": "Kaj bi radi počeli zdaj?",
     "instruction": "Dokončajte pošiljanje tvita v novem oknu (na twitter.com)",
-    "organisation": "Račun twitter vaše organizacije",
-    "screenName": "Račun Twitter"
+    "organisation": "Twitter račun vaše organizacije",
+    "screenName": "Twitter račun"
   },
   "unknown postcode": "neznana poštna številka",
   "url": "Spletna stran organizacije",

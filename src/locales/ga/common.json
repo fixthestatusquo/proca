@@ -46,11 +46,16 @@
     "twitter": "Tweet"
   },
   "ai": {
+    "another": "Gin ceann eile",
     "button": "Cabhraigh liom é a scríobh",
-    "tip": "Is féidir leat pointí piléar a chur isteach anseo chun téacs a chruthú agus cliceáil ar an gcnaipe \"{{button}}\", nó teachtaireacht a scríobh tú féin",
-    "loading": "AI ag an obair",
     "check": "Scríobh AI an teachtaireacht seo, molaimid duit í a léamh agus a shaincheapadh chun a tionchar a uasmhéadú",
-    "another": "Gin ceann eile"
+    "emoji": "Ní féidir emojis a chur isteach. Bain iad chun leanúint ar aghaidh.",
+    "error": "Níorbh fhéidir leis an IS an teachtaireacht a scríobh, bain triail as arís nó scríobh tú féin í.",
+    "loading": "AI ag an obair",
+    "talkingPoint": "Roinnt pointí cainte duit",
+    "tip": "Is féidir leat pointí piléar a chur isteach anseo chun téacs a chruthú agus cliceáil ar an gcnaipe \"{{button}}\", nó teachtaireacht a scríobh tú féin",
+    "too_long": "Tá do théacs rófhada ({{count}}/{{max}}), gearraigh é le do thoil.",
+    "wait": "Fan go mbeidh an t-intleacht shaorga críochnaithe ag scríobh."
   },
   "camera": {
     "start": "tús a chur leis an gceamara",

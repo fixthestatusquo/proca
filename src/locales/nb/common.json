@@ -14,7 +14,7 @@
   "First name": "Fornavn",
   "Language": "Språk",
   "Last name": "Etternavn",
-  "Locality": "Lokalitet",
+  "Locality": "Sted",
   "Next": "Neste",
   "Organisation": "Organisasjon",
   "Other": "Annet",
@@ -34,34 +34,39 @@
     "eci": "Signer ECI",
     "email": "Send e-post",
     "join": "Bli med",
-    "pledge": "Gi ditt bidrag nå!",
+    "pledge": "Støtt oss nå!",
     "register": "Registrer deg",
     "remindeSent": "Påminnelse sendt",
     "reminder": "Minn meg på det senere",
     "reminderEmail": "Påminn meg via e-post",
     "share": "Del",
     "sign": "Signer nå!",
-    "stayInformed": "Hold deg informert",
-    "takeAction": "takeAction",
+    "stayInformed": "Hold deg oppdatert",
+    "takeAction": "Gjør noe",
     "twitter": "Tweet"
   },
   "ai": {
+    "another": "Gi meg en til",
     "button": "Hjelp meg å skrive det",
-    "tip": "Her kan du legge inn punktlister når du skriver tekst, og deretter klikke på knappen «{{button}} » eller skrive en melding selv",
-    "loading": "AI på jobb",
     "check": "Denne meldingen er skrevet av en AI, og vi oppfordrer deg til å lese og tilpasse den for å maksimere effekten",
-    "another": "Gi meg en til"
+    "emoji": "Emojier kan ikke sendes inn. Fjern dem for å fortsette.",
+    "error": "AI-en klarte ikke å skrive meldingen. Prøv på nytt, eller skriv den selv.",
+    "loading": "AI på jobb",
+    "talkingPoint": "Noen punkter du kan ta opp",
+    "tip": "Her kan du legge inn punktlister når du skriver tekst, og deretter klikke på knappen «{{button}} » eller skrive en melding selv",
+    "too_long": "Teksten din er for lang ({{count}}/{{max}}). Vennligst forkort den.",
+    "wait": "Vennligst vent til AI-en er ferdig med å skrive"
   },
   "camera": {
     "start": "start kameraet",
     "take": "Ta bilde",
-    "take-another": "Ta en annen"
+    "take-another": "Ta en til"
   },
-  "closed": "##Takk til {{total}} støttespillere!\n\nVi har avsluttet denne aksjonen, men arbeidet vårt slutter ikke her, så vennligst **legg igjen e-posten din for å holde deg informert om de neste trinnene**.",
+  "closed": "##Takk til alle som har støttet « {{total}} »!\n\nVi har avsluttet denne kampanjen, men arbeidet vårt slutter ikke her. **Legg igjen e-postadressen din for å holde deg oppdatert om de neste trinnene**",
   "confirm": "Er du sikker?",
   "consent": {
     "actionConfirmed": "Tiltak bekreftet",
-    "actionRejected": "Aksjonen ble kansellert.",
+    "actionRejected": "Handlingen ble avbrutt uten problemer",
     "button": {
       "opt-in": "og motta informasjon",
       "opt-out": "og ikke holde meg informert"
@@ -73,26 +78,26 @@
         "opt-out": "Nei, ingen oppdateringer, takk"
       }
     },
-    "confirm": "<0>Er du sikker?</0><1>Velger du \"Nei\", vil du ikke kunne finne ut om denne kampanjen er vellykket, eller om det er mer vi må gjøre sammen for å vinne den. Hvis du velger \"Ja\", vil vi holde deg oppdatert om denne og andre viktige kampanjer.</1><2>Du kan når som helst avslutte abonnementet.</2> </0><3>Du kan når som helst avslutte abonnementet.",
-    "confirmAction": "Hent e-posten nå og klikk på lenken den inneholder (sjekk søppelpostmappen din!).\n Først da vil aksjonen din telle!\nDin bekreftelse er avgjørende for aksjonens politiske tyngde. Dette garanterer at det står en ekte person bak hver innsending. Vi venter på din bekreftelse...",
+    "confirm": "<0>Er du sikker?</0><1>Hvis du velger «Nei», vil du ikke kunne finne ut om denne kampanjen lykkes, eller om det er flere tiltak vi må iverksette sammen for å vinne den. Hvis du velger «Ja», vil vi holde deg oppdatert om denne og våre andre presserende kampanjer.</1><2>Du kan melde deg av når som helst.</2>",
+    "confirmAction": "Vennligst sjekk e-posten din med en gang og klikk på lenken i den (sjekk også søppelpostmappen!).\nFørst da vil din handling telle!\nDin bekreftelse er avgjørende for aksjonens politiske tyngde. Dette sikrer at det står en ekte person bak hvert innlegg. Vi venter på din bekreftelse...",
     "confirmOptIn": "Ikke glem å sjekke postkassen din (inkludert søppelpostmappen!) og bekreft e-postabonnementet ditt.",
     "emailSent": "Vi har sendt deg en e-post til {{email}}!",
     "implicit": "Send inn dette skjemaet for å motta e-post fra {{name}}",
-    "intro": "Finn ut mer om våre kampanjer, tiltak og {{campaign}} fremgang.",
-    "opt-in": "Ja, jeg vil at {{partner}} skal holde meg informert via e-post.",
-    "opt-in-both": "Ja, jeg vil at {{partner}} og {{lead}} skal holde meg informert via e-post.",
-    "opt-out": "Nei, ikke send meg e-post eller hold meg oppdatert i fremtiden.",
-    "optInConfirmed": "Abonnement bekreftet",
+    "intro": "Les mer om våre kampanjer, tiltak og fremdriften i « {{campaign}} »",
+    "opt-in": "Ja, jeg ønsker at {{partner}} skal holde meg oppdatert via e-post",
+    "opt-in-both": "Ja, jeg ønsker at {{partner}} og {{lead}} skal holde meg oppdatert via e-post",
+    "opt-out": "Nei, ikke send meg e-post eller hold meg oppdatert i fremtiden",
+    "optInConfirmed": "Abonnementet er bekreftet",
     "processing": "Personopplysningene dine vil bli holdt private og oppbevart på en sikker måte. Ved å sende inn informasjon godtar du bruken av data og informasjonskapsler i samsvar med vår <1>personvernerklæring</1>.",
-    "processing-nocookie": "Personopplysningene dine vil bli holdt private og oppbevart på en sikker måte. Ved å sende inn informasjon godtar du bruken av opplysningene i samsvar med vår <1>personvernerklæring</1>.",
+    "processing-nocookie": "Dine personopplysninger vil bli behandlet konfidensielt og oppbevart på en sikker måte. Ved å sende inn opplysningene samtykker du til at dataene brukes i samsvar med vår <1>personvernerklæring</1>",
     "required": "Ditt samtykke er nødvendig for å delta"
   },
-  "customize_text": "Vi oppfordrer deg til å lese og tilpasse den for å maksimere effekten",
+  "customize_text": "Vi oppfordrer deg til å lese gjennom den og tilpasse den for å oppnå best mulig effekt",
   "date": {
-    "error": "ugyldig dato. format: DD.MM.YYYY"
+    "error": "Ugyldig dato. Format: DD.MM.ÅÅÅÅ"
   },
   "dateFormat": "DD/MM/ÅÅÅÅ",
-  "dialogTitle": "Hold meg informert om kampanjen",
+  "dialogTitle": "Hold meg oppdatert om kampanjen",
   "donation": {
     "amount": {
       "change": "Endre beløp",
@@ -101,13 +106,13 @@
     "average": "Den gjennomsnittlige donasjonen er {{amount}}",
     "button": {
       "cta": {
-        "monthly": "Doner {{amount}} hver måned",
+        "monthly": "Doner til « {{amount}} » hver måned",
         "oneoff": "Donere {{amount}}"
       }
     },
     "error": {
       "card": {
-        "missing": "Kredittkortnummer mangler"
+        "missing": "Kredittkortnummeret mangler"
       },
       "form": {
         "invalid": {
@@ -119,7 +124,7 @@
     },
     "form": {
       "error": {
-        "minimum": "Minste donasjon er {{amount}}"
+        "minimum": "Minimumsbeløpet for donasjon er {{amount}}"
       }
     },
     "frequency": {
@@ -129,13 +134,13 @@
         "weekly": "Gjør det månedlig?"
       },
       "each": {
-        "monthly": "hver uke",
+        "monthly": "hver måned",
         "oneoff": "Når",
-        "weekly": "hver måned"
+        "weekly": "hver uke"
       },
       "feedback": {
         "monthly": "Jeg donerer {{amount}} {{frequency}}",
-        "oneoff": "Jeg donerer {{amount}}"
+        "oneoff": "Jeg gir en donasjon {{amount}}"
       },
       "monthly": "månedlig",
       "oneoff": "en gang",
@@ -153,19 +158,19 @@
       "sepa": "SEPA",
       "title": "Betalingsmåte"
     },
-    "thanks": "Takk for donasjonen din!",
+    "thanks": "Takk for donasjonen!",
     "to": "Donasjon til {{organisation}}"
   },
   "email": {
     "invalid_domain": "{{domain}} kan ikke motta e-post",
-    "salutation": "Kjære {{target.first_name}}",
-    "salutation_female": "Kjære {{target.first_name}}",
+    "salutation": "Kjære herre/fru {{target.last_name}}",
+    "salutation_female": "Kjære fru {{target.last_name}}",
     "salutation_info": "(Mottakerens navn vil bli lagt til før sending)",
-    "salutation_male": "Kjære {{target.first_name}}",
+    "salutation_male": "Kjære herr {{target.last_name}}",
     "salutation_placeholder": "Kjære [mottaker]"
   },
   "error": {
-    "date": "Formatet skal være DD.MM.ÅÅÅÅÅ."
+    "date": "Formatet skal være DD.MM.ÅÅÅÅ"
   },
   "gender": {
     "female": "Kvinne",
@@ -174,30 +179,30 @@
     "trans": "Ikke-binær"
   },
   "image": {
-    "addSticker": "legge til klistremerker",
+    "addSticker": "legg til klistremerker",
     "addStickerTitle": "Klikk/Trykk for å legge til et klistremerke på bildet",
-    "benefit": "Hvis du legger til et bilde som du kan sende - og som du kan dele i neste trinn - vil handlingen din få større gjennomslagskraft.",
+    "benefit": "Hvis du legger til et bilde som skal sendes – og som du kan dele i neste trinn – vil det gi handlingen din større gjennomslagskraft",
     "options": "Vil du gjøre en av disse handlingene?",
     "publish": "Ser bra ut, publiser!",
     "select": "Velg ett av bildene våre",
-    "takeTitle": "Ta et bilde med telefonen din",
+    "takeTitle": "Ta et bilde med mobilen din",
     "upload": "Last opp et bilde",
     "wanttoadd": "Vil du legge til et bilde?"
   },
   "no": "Nei",
   "party": "Fest",
-  "party_helper": "Klikk på en partibrikke for å velge alle medlemmene.",
+  "party_helper": "Klikk på en partigruppe for å velge alle medlemmene i den",
   "phone": {
     "INVALID_COUNTRY": "manglende eller ugyldig landskode",
     "INVALID_LENGTH": "Ugyldig lengde",
     "MISSING": "obligatorisk felt",
     "NOT_A_NUMBER": "Ugyldig telefonnummer",
-    "TOO_LONG": "nummer for langt",
-    "TOO_SHORT": "nummer for kort"
+    "TOO_LONG": "nummeret er for langt",
+    "TOO_SHORT": "nummeret er for kort"
   },
   "postcode": {
-    "notFound": "Dette postnummeret ser ikke ut til å eksistere i ditt land.",
-    "wrongLength": "forventet lengde på {{length}} for ditt land"
+    "notFound": "Dette postnummeret ser ikke ut til å finnes i ditt land",
+    "wrongLength": "{{length}} ens forventede varighet i ditt land"
   },
   "progress": {
     "donate": "{{total}} har donert.",
@@ -212,20 +217,20 @@
     "default": "La oss komme opp på {{goal}}",
     "sign": "La oss komme opp på {{goal}}"
   },
-  "read more": "Les mer",
+  "read more": "les mer",
   "region": "Region",
   "register": "Legg til navnet mitt",
   "reminder": {
-    "intro": "Vi vet at myndighetene dine ber om mye informasjon. Vi sender deg en e-post for å minne deg på å fylle ut skjemaet senere."
+    "intro": "Vi vet at myndighetene ber om mye informasjon. Vi sender deg en e-post for å minne deg på å fylle ut skjemaet senere"
   },
   "required": "påkrevd",
-  "required field": "påkrevd felt",
+  "required field": "obligatorisk felt",
   "salutations": {
-    "f": "Kjære {{target.name}}",
-    "m": "Kjære {{target.name}}",
-    "other": "Kjære {{target.name}}"
+    "f": "Kjære herr {{name}}",
+    "m": "Kjære fru {{name}}",
+    "other": "Kjære {{name}}"
   },
-  "select_all": "Velg alle",
+  "select_all": "Velg alt",
   "select_options": "Du kan velge opptil {{opt}}",
   "share": {
     "intro": "Tusen takk, du har sendt inn ditt høringsinnspill! 👍 For å mangedoble effekten, del med venner og kjente og få enda flere til å si ifra til regjeringen 🙏",
@@ -239,12 +244,12 @@
   },
   "submit": "Send inn",
   "supporter": {
-    "greeting": "Velkommen {{firstname}}!",
-    "not_you": "ikke deg?",
+    "greeting": "Velkommen, {{firstname}}!",
+    "not_you": "Ikke du?",
     "welcome": "Velkommen tilbake, {{firstname}}!"
   },
   "supporterHint": "{{name}}, {{area}}",
-  "survey": "Spørreundersøkelse",
+  "survey": "Undersøkelse",
   "target": {
     "country": {
       "empty": "Velg et annet land, det er ingen å kontakte i {{country}}",
@@ -255,20 +260,20 @@
       "empty": "det ikke er noen å kontakte i {{area}}",
       "undefined": "Skriv inn postnummeret ditt"
     },
-    "random_one": "Valgte et av våre {{total}} viktigste mål",
-    "random_other": "Utvalgte {{count}} av våre {{total}} viktigste mål",
+    "random_one": "Vi har valgt ut et av de viktigste målene våre: {{total}}",
+    "random_other": "Utvalgte « {{count}} » blant våre « {{total}} » viktigste mål",
     "selected": "{{total}} valgt"
   },
   "twitter": {
     "actionText": "actionText",
     "again": "Tweet til en annen person",
-    "choice": "Hva vil du gjøre videre?",
+    "choice": "Hva vil du gjøre nå?",
     "instruction": "Fullfør sendingen av tweeten i det nye vinduet (på twitter.com).",
-    "organisation": "Twitter-kontoen til organisasjonen din",
+    "organisation": "Organisasjonens Twitter-konto",
     "screenName": "Twitter-konto"
   },
   "unknown postcode": "ukjent postnummer",
   "url": "Organisasjonens nettsted",
   "yes": "ja",
-  "you need to be 18 years old": "du må være 18 år gammel"
+  "you need to be 18 years old": "Du må være 18 år gammel"
 }

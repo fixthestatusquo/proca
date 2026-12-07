@@ -1,7 +1,7 @@
 {
   "Address": "Indirizz",
   "Amount": "Ammont",
-  "Another": "Ieħor",
+  "Another": "ieħor",
   "Birthdate": "Data tat-twelid",
   "City": "Belt",
   "Comment": "Kumment",
@@ -20,7 +20,7 @@
   "Other": "Oħrajn",
   "Phone": "Telefon",
   "Postal Code": "Kodiċi postali",
-  "Salutation": "Tislima",
+  "Salutation": "Tislijiet",
   "Shareable link": "Link maqsum",
   "Sorry, we couldn't save": "Jiddispjacini, ma stajniex niffrankaw",
   "Street": "Triq",
@@ -29,10 +29,10 @@
   "Your message": "Il-messaġġ tiegħek",
   "action": {
     "consultation": "Ibgħat",
-    "default": "Ħu azzjoni",
+    "default": "Agħmel azzjoni",
     "donate": "Agħti donazzjoni",
     "eci": "eci",
-    "email": "Ibgħat Email",
+    "email": "Ibgħat email",
     "join": "Jingħaqad",
     "pledge": "Agħmel wegħda issa!",
     "register": "Irreġistra",
@@ -42,23 +42,28 @@
     "share": "Aqsam",
     "sign": "Iffirma",
     "stayInformed": "Ibqa’ infurmat",
-    "takeAction": "Ħu Azzjoni!",
+    "takeAction": "Agħmel azzjoni",
     "twitter": "Tweet"
   },
   "ai": {
+    "another": "Ġenera ieħor",
     "button": "Għinni niktebha",
-    "tip": "Tista' iżżid punti tal-bullet għall-ħolqien tat-test hawnhekk u tikklikkja l-buttuna \"{{button}}\" jew tikteb messaġġ int stess.",
-    "loading": "Intelliġenza Artifiċjali fil-post tax-xogħol",
     "check": "Intelliġenza Artifiċjali kitbet dan il-messaġġ, nħeġġuk taqrah u tippersonalizzah biex timmassimizza l-impatt tiegħu.",
-    "another": "Ġenera ieħor"
+    "emoji": "L-emojis ma jistgħux jintbagħtu. Neħħihom biex tkompli.",
+    "error": "L-AI ma setgħetx tikteb il-messaġġ, jekk jogħġbok ipprova mill-ġdid jew iktebha int innifsek.",
+    "loading": "Intelliġenza Artifiċjali fil-post tax-xogħol",
+    "talkingPoint": "Xi punti ta' diskussjoni għalik",
+    "tip": "Tista' iżżid punti tal-bullet għall-ħolqien tat-test hawnhekk u tikklikkja l-buttuna \"{{button}}\" jew tikteb messaġġ int stess.",
+    "too_long": "It-test tiegħek huwa twil wisq ({{count}}/{{max}}), jekk jogħġbok qassru",
+    "wait": "Jekk jogħġbok stenna sakemm l-AI tkun temmet tikteb."
   },
   "camera": {
-    "start": "ibda l-kamera",
+    "start": "Ibda l-kamera",
     "take": "Ħu stampa",
     "take-another": "Ħu ieħor"
   },
   "closed": "##Grazzi lill-partitarji ta' {{total}}!\n\nGħalaqna din l-azzjoni, iżda x-xogħol tagħna ma jintemmx hawn, għalhekk jekk jogħġbok **ħalli l-email tiegħek biex tibqa’ infurmata dwar il-passi li jmiss**",
-  "confirm": "Żgur?",
+  "confirm": "Inti ċert?",
   "consent": {
     "actionConfirmed": "Azzjoni kkonfermata",
     "actionRejected": "L-azzjoni ġiet ikkanċellata b'suċċess",
@@ -73,23 +78,23 @@
         "opt-out": "Le, le aġġornamenti jekk jogħġbok"
       }
     },
-    "confirm": "<0> Int ċert? </0> <1> Billi tagħżel 'Le', ma tkunx tista 'ssir taf jekk din il-kampanja tirnexxix, jew jekk hemmx aktar azzjoni li rridu nieħdu flimkien biex nirbħuha. Jekk tagħżel 'Iva' inżommuk aġġornat dwar dan u l-kampanji urġenti l-oħra tagħna. </1> <2> Tista 'tħassar l-abbonament fi kwalunkwe ħin. </2> <3> Iva </3>",
-    "confirmAction": "Bgħatna link ta' konferma bl-email fl-indirizz li ġej:\n {{email}}\nJekk jogħġbok irkupra l-email dritt issa u kklikkja fuq il-link li fiha (iċċekkja l-folder tal-ispam tiegħek!).\n Hekk biss se tgħodd l-azzjoni tiegħek!\nIl-konferma tiegħek hija kruċjali għall-piż politiku tal-azzjoni. Dan jiggarantixxi li hemm persuna reali wara kull sottomissjoni. Nistennew il-konferma tiegħek...",
+    "confirm": "<0>Inti ċert?</0><1>Billi tagħżel 'Le', ma tkunx tista' tkun taf jekk din il-kampanja hija suċċess, jew jekk hemm aktar azzjoni li rridu nieħdu flimkien biex nirbħuha. Jekk tagħżel 'Iva', aħna nibqgħu naġġornawk dwar dan u dwar il-kampanji urġenti l-oħra tagħna.</1><2>Tista' tneħħi l-abbonament tiegħek fi kwalunkwe ħin.</2>",
+    "confirmAction": "Jekk jogħġbok, iftaħ l-imejl issa u ikklikkja fuq il-link li fih (iċċekkja l-folder tal-ispam tiegħek!).\nHekk biss l-azzjoni tiegħek tgħodd!\nIl-konferma tiegħek hija kruċjali għall-piż politiku tal-azzjoni. Dan jiggarantixxi li hemm persuna reali wara kull sottomissjoni. Se nistennew il-konferma tiegħek...",
     "confirmOptIn": "Tinsiex tiċċekkja l-kaxxa postali tiegħek (inkluż il-folder tal-ispam tiegħek!) U tikkonferma l-abbonament tal-email tiegħek",
-    "emailSent": "Bgħattilkom email lil {email}!",
+    "emailSent": "Bgħatnalek email lil {{email}}!",
     "implicit": "Ibgħat din il-formola biex tirċievi emails minn {{name}}",
-    "intro": "Sib aktar dwar il-kampanji, l-azzjonijiet u l-progress tagħna {{campaign}}",
-    "opt-in": "Iva, irrid {{partner}} li jżommni infurmat permezz tal-email",
-    "opt-in-both": "Iva, irrid {{partner}} u {{lead}} iżommuni infurmat permezz tal-email",
-    "opt-out": "Le, tibgħatx email jew żommni aġġornat fil-futur",
-    "optInConfirmed": "Abbonament ikkonfermat",
+    "intro": "Skopri aktar dwar il-kampanji, l-azzjonijiet u l-progress tal- {{campaign}}",
+    "opt-in": "Iva, nixtieq li {{partner}} iżommni infurmat permezz ta' email.",
+    "opt-in-both": "Iva, nixtieq li {{partner}} u {{lead}} iżommuni infurmat permezz ta' email.",
+    "opt-out": "Le, ma tibgħatlix emails jew iżżommnix aġġornat fil-futur.",
+    "optInConfirmed": "L-abbonament ikkonfermat",
     "processing": "L-informazzjoni personali tiegħek tinżamm privata u tinżamm sikura. Billi tissottometti informazzjoni int taqbel mal-użu ta ’dejta u cookies skont il-<1> politika ta’ privatezza tagħna </1>",
     "processing-nocookie": "L-informazzjoni personali tiegħek tinżamm privata u tinżamm sikura. Billi tissottometti informazzjoni qed taqbel mal-użu tad-dejta skont il-<1> politika ta ’privatezza </1> tagħna",
     "required": "Il-kunsens tiegħek huwa meħtieġ biex tipparteċipa"
   },
   "customize_text": "Ninkoraġġuk biex taqrah u tippersonalizzah biex timmassimizza l-impatt tiegħu.",
   "date": {
-    "error": "data invalida. format: JJ.XX.SSSS"
+    "error": "data mhux valida. format: ĠJ.XF.SSSS"
   },
   "dateFormat": "JJ/SS/XXXX",
   "dialogTitle": "Żommni infurmat dwar il-kampanja",
@@ -107,7 +112,7 @@
     },
     "error": {
       "card": {
-        "missing": "In-numru tal-karta tal-kreditu huwa nieqes"
+        "missing": "In-numru tal-karta ta' kreditu qed jonqos"
       },
       "form": {
         "invalid": {
@@ -119,7 +124,7 @@
     },
     "form": {
       "error": {
-        "minimum": "Id-donazzjoni minima hija {{ampount}}"
+        "minimum": "Id-donazzjoni minima hija {{amount}}"
       }
     },
     "frequency": {
@@ -131,11 +136,11 @@
       "each": {
         "monthly": "kull xahar",
         "oneoff": "Darba",
-        "weekly": "kull sena"
+        "weekly": "kull ġimgħa"
       },
       "feedback": {
         "monthly": "Qed nagħti donazzjoni {{amount}} {{frequency}}",
-        "oneoff": "Qed nagħti donazzjoni {{amount}}"
+        "oneoff": "Qed niddona {{amount}}"
       },
       "monthly": "kull xahar",
       "oneoff": "darba waħda",
@@ -143,7 +148,7 @@
       "yearly": "kull sena"
     },
     "iban": "iban",
-    "intro": "Agħti donazzjoni lil {{campaign}}",
+    "intro": "Agħti donazzjoni lil {{org}}",
     "payment": "Ħlas",
     "payment_methods": {
       "card": "Card",
@@ -153,19 +158,19 @@
       "sepa": "SEPA",
       "title": "Metodu ta 'pagament"
     },
-    "thanks": "Grazzi tad-donazzjoni tiegħek!",
+    "thanks": "Grazzi għall-donazzjoni tiegħek!",
     "to": "Donazzjoni lil {{organisation}}"
   },
   "email": {
-    "invalid_domain": "{{domain}} ma tistax tirċievi emails",
-    "salutation": "Għażiż Sinjur/Sinjura",
-    "salutation_female": "Għeżież {{target.name}}",
+    "invalid_domain": "{{domain}} Ma jistax jirċievi l-imejls",
+    "salutation": "Għażiż Sur/Sinjura {{target.last_name}}",
+    "salutation_female": "Għażiża Sinjura {{target.last_name}}",
     "salutation_info": "(l-isem jitpoġġa qabel ma jintbagħat)",
-    "salutation_male": "Għeżież {{target.name}}",
+    "salutation_male": "Għażiż Sur {{target.last_name}}",
     "salutation_placeholder": "Għażiż [riċevitur],"
   },
   "error": {
-    "date": "Il-format għandu jkun DD.MM.YYYY"
+    "date": "Il-format għandu jkun DD.MM.AAAA"
   },
   "gender": {
     "female": "Nisa",
@@ -174,26 +179,26 @@
     "trans": "Mhux binarju"
   },
   "image": {
-    "addSticker": "żid stikers",
+    "addSticker": "Żid stikeri",
     "addStickerTitle": "Ikklikkja/ Tektek biex iżżid stiker mar-ritratt",
-    "benefit": "Iż-żieda ta 'immaġni biex tibgħat - u li tista' taqsam fil-pass li jmiss - tagħmel l-azzjoni tiegħek aktar impatt",
+    "benefit": "Żżid immaġni biex tibgħat – u li tista' taqsam fil-pass li jmiss – tagħmel l-azzjoni tiegħek aktar impattanti.",
     "options": "Tixtieq li",
     "publish": "Jidher tajjeb, ippubblika!",
     "select": "agħżel l-istampa tiegħek",
-    "takeTitle": "Ħu stampa bit-telefon tiegħek",
+    "takeTitle": "Ħu ritratt bil-mowbajl tiegħek",
     "upload": "Ittella' stampa",
-    "wanttoadd": "Trid iżżid immaġini?"
+    "wanttoadd": "Trid iżżid immaġni?"
   },
   "no": "le",
   "party": "Festa",
-  "party_helper": "Ikklikkja fuq chip tal-partit biex tagħżel lill-membri kollha tiegħu.",
+  "party_helper": "Ikklikkja fuq chip tal-partit biex tagħżel lill-membri kollha tagħha",
   "phone": {
     "INVALID_COUNTRY": "Kodiċi tal-pajjiż nieqes jew invalidu",
     "INVALID_LENGTH": "Twila mhux valida",
     "MISSING": "qasam meħtieġ",
-    "NOT_A_NUMBER": "Numru tat-telefon invalidu",
-    "TOO_LONG": "In-numru huwa twil wisq",
-    "TOO_SHORT": "in-numru qasir wisq"
+    "NOT_A_NUMBER": "Numru tat-telefon mhux validu",
+    "TOO_LONG": "Numru twil wisq",
+    "TOO_SHORT": "In-numru huwa qasir wisq"
   },
   "postcode": {
     "notFound": "Dan il-kodiċi postali jidher li ma jeżistix fil-pajjiż tiegħek.",
@@ -216,14 +221,14 @@
   "region": "Reġjun",
   "register": "Żid ismi",
   "reminder": {
-    "intro": "Nafu, il-gvern tiegħek qed jitlob ħafna informazzjoni. Nibagħtulek email waħda biex infakkruk biex timla l-formola aktar tard"
+    "intro": "Nafu, il-gvern tiegħek qed jitlob ħafna informazzjoni. Se nibgħatulek email wieħed biex niftakruk timla l-formola aktar tard."
   },
   "required": "Jekk jogħġbok imla dan il-qasam",
   "required field": "Qasam meħtieġ",
   "salutations": {
-    "f": "Sinjorina.",
-    "m": "Mr.",
-    "other": "Oħrajn"
+    "f": "Għażiż Sur {{name}}",
+    "m": "Għażiża Sinjura {{name}}",
+    "other": "Għażiż {{name}}"
   },
   "select_all": "Agħżel kollox",
   "select_options": "Tista' tagħżel sa {{opt}}",
@@ -250,19 +255,19 @@
       "empty": "Agħżel pajjiż ieħor, m'hemm ħadd x'tikkuntattja f'{{country}}",
       "undefined": "Agħżel pajjiż"
     },
-    "missing": "Agħżel mill-inqas wieħed minn {{total}}",
+    "missing": "Agħżel mill-inqas 1 minn {{total}}",
     "postcode": {
       "empty": "m'hemm ħadd x'tikkuntattja f'{{area}}",
       "undefined": "Daħħal il-kodiċi postali tiegħek"
     },
-    "random_one": "Għażlet waħda mill-aktar miri importanti tagħna {{total}}.",
-    "random_other": "{{count}} magħżula mill-{{total}} l-aktar miri importanti tagħna",
+    "random_one": "Huwa wieħed mill-aktar miri importanti tagħna fil- {{total}}",
+    "random_other": "{{count}} magħżula tal-aktar miri importanti tagħna fil- {{total}}",
     "selected": "{{total}} magħżula"
   },
   "twitter": {
     "actionText": "I ffirmat. għandek ukoll",
     "again": "Tweet lil persuna oħra",
-    "choice": "X'tixtieq tagħmel wara?",
+    "choice": "X' tixtieq tagħmel wara?",
     "instruction": "Jekk jogħġbok imla ibgħat it-tweet fit-tieqa l-ġdida (fuq twitter.com)",
     "organisation": "Il-kont ta' twitter tal-organizzazzjoni tiegħek",
     "screenName": "Kont ta' Twitter"
@@ -270,5 +275,5 @@
   "unknown postcode": "kodiċi postali mhux magħruf",
   "url": "Websajt tal-Organizzazzjoni",
   "yes": "iva",
-  "you need to be 18 years old": "trid tkun 18-il sena"
+  "you need to be 18 years old": "Trid tkun ta' 18-il sena."
 }

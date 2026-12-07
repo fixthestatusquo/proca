@@ -29,12 +29,12 @@
   "Your message": "Su mensaje",
   "action": {
     "consultation": "Enviar",
-    "default": "Actúa",
+    "default": "Ponte manos a la obra",
     "donate": "Donar",
     "eci": "eci",
     "email": "Enviar un correo electrónico",
     "join": "Únase a",
-    "pledge": "Comprométase ahora",
+    "pledge": "¡Haz tu donación ahora!",
     "register": "Registrar",
     "remindeSent": "Recordatorio enviado",
     "reminder": "Recuérdamelo más tarde",
@@ -46,18 +46,23 @@
     "twitter": "Tweet"
   },
   "ai": {
+    "another": "Dame otra",
     "button": "Ayúdame a escribirlo",
-    "tip": "Aquí puedes insertar viñetas para crear texto y hacer clic en el botón «{{button}} » o escribir un mensaje tú mismo.",
-    "loading": "La IA en el trabajo",
     "check": "Una IA escribió este mensaje, te animamos a leerlo y personalizarlo para maximizar su impacto",
-    "another": "Dame otra"
+    "emoji": "No se pueden enviar emojis. Elimínalos para continuar.",
+    "error": "La IA no ha podido redactar el mensaje; por favor, inténtalo de nuevo o escríbelo tú mismo.",
+    "loading": "La IA en el trabajo",
+    "talkingPoint": "Algunos temas de conversación para ti",
+    "tip": "Aquí puedes insertar viñetas para crear texto y hacer clic en el botón «{{button}} » o escribir un mensaje tú mismo.",
+    "too_long": "Tu texto es demasiado largo ({{count}}/{{max}}), por favor, acórtalo.",
+    "wait": "Por favor, espera a que la IA haya terminado de escribir"
   },
   "camera": {
     "start": "encender la cámara",
     "take": "Haz una foto",
     "take-another": "Toma otro"
   },
-  "closed": "##¡Gracias a los colaboradores de {{total}}!\n\nHemos cerrado esta acción, pero nuestro trabajo no termina aquí, así que por favor **deja tu correo electrónico para mantenerte informado sobre los próximos pasos**",
+  "closed": "##¡Gracias a los seguidores de « {{total}} »!\n\nHemos dado por concluida esta campaña, pero nuestro trabajo no termina aquí, así que, por favor, **deja tu correo electrónico para mantenerte informado sobre los próximos pasos**",
   "confirm": "¿Seguro?",
   "consent": {
     "actionConfirmed": "Acción confirmada",
@@ -87,7 +92,7 @@
     "processing-nocookie": "Su información personal se mantendrá privada y segura. Al enviar información, usted acepta el uso de los datos de acuerdo con nuestra <1>política de privacidad</1>",
     "required": "Su consentimiento es necesario para participar"
   },
-  "customize_text": "Te animamos a leerlo y personalizarlo para maximizar su impacto",
+  "customize_text": "Te animamos a que lo leas y lo adaptes a tu medida para que tenga el mayor impacto posible.",
   "date": {
     "error": "fecha no válida. formato: DD.MM.AAAA"
   },
@@ -129,9 +134,9 @@
         "weekly": "¿Hacer una donación semanal?"
       },
       "each": {
-        "monthly": "cada semana",
+        "monthly": "cada mes",
         "oneoff": "Una vez",
-        "weekly": "cada mes"
+        "weekly": "cada semana"
       },
       "feedback": {
         "monthly": "Estoy donando {{amount}} {{frequency}}",
@@ -158,7 +163,7 @@
   },
   "email": {
     "invalid_domain": "{{domain}} no puede recibir correos electrónicos",
-    "salutation": "Estimado/a señor/a",
+    "salutation": "Estimado señor/señora: {{target.last_name}}",
     "salutation_female": "Estimada Sra. {{target.last_name}}",
     "salutation_info": "(El nombre se pondrá antes del envío)",
     "salutation_male": "Estimado Sr. {{target.last_name}}",
@@ -186,7 +191,7 @@
   },
   "no": "no",
   "party": "Partido",
-  "party_helper": "Haga clic en una ficha de partido para seleccionar a todos sus miembros.",
+  "party_helper": "Haz clic en una ficha de grupo para seleccionar a todos sus miembros",
   "phone": {
     "INVALID_COUNTRY": "código de país no válido o inexistente",
     "INVALID_LENGTH": "Longitud inválida",
@@ -221,8 +226,8 @@
   "required": "obligatorio",
   "required field": "campo obligatorio",
   "salutations": {
-    "f": "Estimad@ {{name}}",
-    "m": "Querid@ {{name}}",
+    "f": "Estimado señor: {{name}}",
+    "m": "Estimada Sra.: {{name}}",
     "other": "Estimad@ {{name}}"
   },
   "select_all": "Seleccionar todo",

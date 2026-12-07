@@ -1,7 +1,7 @@
 {
   "Address": "Adresă",
   "Amount": "Sumă",
-  "Another": "Un alt",
+  "Another": "Altul",
   "Birthdate": "Data nasterii",
   "City": "Oras",
   "Comment": "Comentariu",
@@ -20,8 +20,8 @@
   "Other": "Altele",
   "Phone": "Telefon",
   "Postal Code": "Cod poștal",
-  "Salutation": "Salutare",
-  "Shareable link": "Link partajabil",
+  "Salutation": "Formulă de salut",
+  "Shareable link": "Link care poate fi distribuit",
   "Sorry, we couldn't save": "Ne pare rău, nu am putut salva",
   "Street": "Strada",
   "Subject": "Subiect",
@@ -29,33 +29,38 @@
   "Your message": "Mesajul dumneavoastră",
   "action": {
     "consultation": "Trimiteți",
-    "default": "Luați măsuri",
+    "default": "Treceți la acțiune",
     "donate": "Donează",
     "eci": "eci",
-    "email": "Trimiteți un e-mail",
+    "email": "Trimite un e-mail",
     "join": "Alăturați-vă",
-    "pledge": "Promiteți acum!",
+    "pledge": "Angajează-te acum!",
     "register": "Înregistrare",
     "remindeSent": "Trimitere de memento",
-    "reminder": "Adu-mi aminte mai târziu.",
+    "reminder": "Amintește-mi mai târziu",
     "reminderEmail": "Amintește-mi prin e-mail",
-    "share": "Share",
+    "share": "Distribuie",
     "sign": "Semnează",
     "stayInformed": "Fiți la curent",
-    "takeAction": "Acționați!",
+    "takeAction": "Treceți la acțiune",
     "twitter": "Tweet"
   },
   "ai": {
+    "another": "Generează alt mesaj",
     "button": "Ajută-mă să o scriu",
-    "tip": "Aici puteți insera puncte pentru crearea textului și puteți face clic pe butonul „{{button}} ” sau puteți scrie un mesaj chiar dumneavoastră",
-    "loading": "IA la lucru",
     "check": "Un AI a scris acest mesaj, vă încurajăm să îl citiți și să îl personalizați pentru a-i maximiza impactul",
-    "another": "Generează alt mesaj"
+    "emoji": "Emoji-urile nu pot fi trimise. Șterge-le pentru a continua.",
+    "error": "IA nu a putut scrie mesajul; te rugăm să încerci din nou sau să-l scrii tu însuți",
+    "loading": "IA la lucru",
+    "talkingPoint": "Câteva puncte de discuție pentru tine",
+    "tip": "Aici puteți insera puncte pentru crearea textului și puteți face clic pe butonul „{{button}} ” sau puteți scrie un mesaj chiar dumneavoastră",
+    "too_long": "Textul tău este prea lung ({{count}}/{{max}}), te rugăm să-l scurtezi",
+    "wait": "Vă rugăm să așteptați până când IA termină de scris"
   },
   "camera": {
-    "start": "porniți camera",
+    "start": "pornește camera",
     "take": "Faceți o fotografie",
-    "take-another": "Mai ia una."
+    "take-another": "Mai ia una"
   },
   "closed": "##Multumim pentru {{total}} susținători!\n\nAm încheiat această acțiune, dar munca noastră nu se termină aici, așa că vă rugăm să **să vă lăsați adresa de e-mail pentru a fi informați despre următorii pași**.",
   "confirm": "Ești sigur?",
@@ -73,23 +78,23 @@
         "opt-out": "Nu, vă rog, fără actualizări"
       }
     },
-    "confirm": "<0> Sunteți sigur? </0> <1> Selectând „Nu”, nu veți putea afla dacă această campanie are succes sau dacă trebuie să luăm mai multe măsuri împreună pentru a o câștiga. Dacă selectați „Da”, vă vom ține la curent cu acest lucru și cu celelalte campanii urgente. </1> <2> Vă puteți dezabona în orice moment. </2>",
-    "confirmAction": "Am trimis un link de confirmare prin e-mail la următoarea adresă:\n {{email}}.\nVă rugăm să preluați e-mailul chiar acum și să faceți clic pe link-ul pe care îl conține (verificați dosarul de spam!).\n Doar atunci acțiunea dumneavoastră va conta!\nConfirmarea dvs. este crucială pentru greutatea politică a acțiunii. Acest lucru garantează că în spatele fiecărei propuneri se află o persoană reală. Așteptăm confirmarea dumneavoastră...",
+    "confirm": "<0>Ești sigur?</0><1>Dacă selectezi „Nu”, nu vei putea afla dacă această campanie are succes sau dacă mai sunt măsuri pe care trebuie să le luăm împreună pentru a o duce la bun sfârșit. Dacă selectezi „Da”, te vom ține la curent cu această campanie și cu celelalte campanii urgente ale noastre.</1><2>Te poți dezabona oricând.</2>",
+    "confirmAction": "Te rugăm să accesezi e-mailul chiar acum și să dai clic pe linkul pe care îl conține (verifică-ți folderul de spam!).\nAbia atunci acțiunea ta va fi luată în considerare!\nConfirmarea ta este esențială pentru greutatea politică a acțiunii. Aceasta garantează că în spatele fiecărei înscrieri se află o persoană reală. Așteptăm confirmarea ta...",
     "confirmOptIn": "Nu uitați să vă verificați căsuța poștală (inclusiv folderul de spam!) și să confirmați abonarea la e-mail.",
-    "emailSent": "Ți-am trimis un e-mail la {email}!",
+    "emailSent": "Ți-am trimis un e-mail la adresa {{email}}!",
     "implicit": "Trimiteți acest formular pentru a primi e-mailuri de la {{name}}",
-    "intro": "Sunt de acord ca {{name}} să mă contacteze pentru campanii importante",
-    "opt-in": "Da, ține-mă informat prin e-mail",
-    "opt-in-both": "Da, vreau ca {{partner}} și {{lead}} să mă țină informat prin e-mail",
+    "intro": "Află mai multe despre campaniile, acțiunile și progresele noastre în domeniul „ {{campaign}} ”",
+    "opt-in": "Da, doresc ca {{partner}} să mă țină la curent prin e-mail",
+    "opt-in-both": "Da, doresc ca {{partner}} și {{lead}} să mă țină la curent prin e-mail",
     "opt-out": "Nu, nu-mi trimite e-mailuri și nu mă ține la curent",
-    "optInConfirmed": "Abonament confirmat",
+    "optInConfirmed": "Abonamentul a fost confirmat",
     "processing": "Informațiile dvs. personale vor fi păstrate private și păstrate în siguranță. Prin trimiterea informațiilor, sunteți de acord cu utilizarea datelor și a cookie-urilor în conformitate cu <1> politica noastră de confidențialitate </1>",
     "processing-nocookie": "Informațiile dvs. personale vor fi păstrate private și păstrate în siguranță. Prin trimiterea informațiilor, sunteți de acord cu utilizarea datelor și a cookie-urilor în conformitate cu <1> politica noastră de confidențialitate </1>",
     "required": "Consimțământul dumneavoastră este necesar pentru a participa"
   },
   "customize_text": "Vă încurajăm să citiți mesajul și îl personalizați pentru a-i maximiza impactul",
   "date": {
-    "error": "dată invalidă. format: DD.MM.AAAA"
+    "error": "dată nevalidă. format: ZZ.LL.AAAA"
   },
   "dateFormat": "DD/MM/YYYY",
   "dialogTitle": "Păstrați-mă la curent cu campania",
@@ -119,7 +124,7 @@
     },
     "form": {
       "error": {
-        "minimum": "Donația minimă este de {{ampount}}"
+        "minimum": "Donația minimă este de {{amount}}"
       }
     },
     "frequency": {
@@ -131,7 +136,7 @@
       "each": {
         "monthly": "în fiecare lună",
         "oneoff": "Odată ce",
-        "weekly": "în fiecare an"
+        "weekly": "în fiecare săptămână"
       },
       "feedback": {
         "monthly": "Donez {{amount}} {{frequency}}",
@@ -143,12 +148,12 @@
       "yearly": "anual"
     },
     "iban": "iban",
-    "intro": "Donează la {{campaign}}",
-    "payment": "Plata",
+    "intro": "Fă o donație către {{org}}",
+    "payment": "Plată",
     "payment_methods": {
       "card": "Card",
       "default": "Donează",
-      "intro": "Cum doriți să donați?",
+      "intro": "Cum doriți să faceți o donație?",
       "paypal": "PayPal",
       "sepa": "SEPA",
       "title": "Metoda de plată"
@@ -157,15 +162,15 @@
     "to": "Donație către {{organisation}}"
   },
   "email": {
-    "invalid_domain": "{{domain}} nu poate primi e-mailuri",
-    "salutation": "Stimate domnule/doamnă",
-    "salutation_female": "Stimată doamnă {{target.name}}",
+    "invalid_domain": "{{domain}} nu pot primi e-mailuri",
+    "salutation": "Stimate domn/stimată doamnă {{target.last_name}}",
+    "salutation_female": "Stimată doamnă {{target.last_name}}",
     "salutation_info": "(numele va fi pus înainte de trimitere)",
-    "salutation_male": "Stimate domn {{target.name}}",
+    "salutation_male": "Stimate domn {{target.last_name}}",
     "salutation_placeholder": "Stimate [destinatar],"
   },
   "error": {
-    "date": "formatul trebuie să fie DD.MM.AAAA"
+    "date": "formatul trebuie să fie ZZ.LL.AAAA"
   },
   "gender": {
     "female": "Femeie",
@@ -174,30 +179,30 @@
     "trans": "Non-binar"
   },
   "image": {
-    "addSticker": "adăugați autocolante",
+    "addSticker": "adaugă autocolante",
     "addStickerTitle": "Faceți clic/Tap pentru a adăuga autocolant la fotografie",
-    "benefit": "Adăugarea unei imagini pe care să o trimiți - și pe care să o poți împărtăși la pasul următor - ar face ca acțiunea ta să aibă un impact mai mare.",
+    "benefit": "Adăugarea unei imagini pe care să o trimiți – și pe care o poți partaja în etapa următoare – ar face ca acțiunea ta să aibă un impact mai mare",
     "options": "Ați dori să",
     "publish": "Arată bine, publică!",
     "select": "alegeți-vă imaginea",
-    "takeTitle": "Faceți o fotografie cu telefonul dvs.",
+    "takeTitle": "Fă o poză cu telefonul tău",
     "upload": "Încărcați o imagine",
-    "wanttoadd": "Doriți să adăugați o imagine?"
+    "wanttoadd": "Vrei să adaugi o imagine?"
   },
   "no": "nu",
   "party": "Partid",
-  "party_helper": "Faceți clic pe un cip de partid pentru a selecta toți membrii acestuia.",
+  "party_helper": "Faceți clic pe un chip de grup pentru a selecta toți membrii acestuia",
   "phone": {
-    "INVALID_COUNTRY": "cod de țară lipsă sau invalid",
-    "INVALID_LENGTH": "Lungime invalidă",
+    "INVALID_COUNTRY": "codul de țară lipsește sau este incorect",
+    "INVALID_LENGTH": "Lungime nevalidă",
     "MISSING": "câmp obligatoriu",
-    "NOT_A_NUMBER": "Număr de telefon invalid",
-    "TOO_LONG": "număr prea lung",
-    "TOO_SHORT": "număr prea scurt"
+    "NOT_A_NUMBER": "Număr de telefon nevalid",
+    "TOO_LONG": "numărul este prea lung",
+    "TOO_SHORT": "numărul este prea scurt"
   },
   "postcode": {
-    "notFound": "acest cod poștal nu pare să existe în țara dvs.",
-    "wrongLength": "durata preconizată a {{length}} pentru țara dumneavoastră"
+    "notFound": "Se pare că acest cod poștal nu există în țara dumneavoastră",
+    "wrongLength": "durata estimată a serviciului „ {{length}} ” pentru țara dumneavoastră"
   },
   "progress": {
     "donate": "{{total}} au donat.",
@@ -213,24 +218,24 @@
     "sign": "Hai să strângem {{goal}}"
   },
   "read more": "citește mai mult",
-  "region": "Regiunea",
+  "region": "Regiune",
   "register": "Adaugă numele meu",
   "reminder": {
-    "intro": "Știm că guvernul dvs. solicită multe informații. Vă vom trimite un singur e-mail pentru a vă reaminti să completați formularul mai târziu."
+    "intro": "Știm că autoritățile vă solicită multe informații. Vă vom trimite un singur e-mail pentru a vă reaminti să completați formularul mai târziu"
   },
   "required": "Vă rugăm să completați acest câmp",
   "required field": "Câmp obligatoriu",
   "salutations": {
-    "f": "Dna.",
-    "m": "Dl.",
-    "other": "Altele"
+    "f": "Stimate domn, {{name}}",
+    "m": "Stimată doamnă, {{name}}",
+    "other": "Stimate {{name}}"
   },
-  "select_all": "Selectați toate",
+  "select_all": "Selectează tot",
   "select_options": "Poți selecta până la {{opt}}",
   "share": {
     "intro": "Super, ai semnat 👍. Pentru a vă multiplica impactul, împărtășiți în mare parte pentru a vă asigura că toată lumea vede această petiție🙏.",
     "message": "Ar trebui să semnezi asta!",
-    "title": "Aproape gata! Faceți următorul pas."
+    "title": "Aproape gata! Treci la pasul următor."
   },
   "step": {
     "eci": {
@@ -239,33 +244,33 @@
   },
   "submit": "Trimite",
   "supporter": {
-    "greeting": "Bine ați venit {{firstname}}!",
-    "not_you": "Nu tu?",
+    "greeting": "Bine ai venit, {{firstname}}!",
+    "not_you": "Nu ești tu?",
     "welcome": "Bine ați revenit {{firstname}}!"
   },
   "supporterHint": "{{name}}, {{area}}",
-  "survey": "Anchetă",
+  "survey": "Sondaj",
   "target": {
     "country": {
       "empty": "Selectați o altă țară, nu există nimeni de contactat în {{country}}.",
       "undefined": "Selectați o țară"
     },
-    "missing": "Selectați cel puțin unul dintre {{total}}",
+    "missing": "Selectați cel puțin 1 dintre {{total}}",
     "postcode": {
       "empty": "nu există nimeni de contactat în {{area}}",
       "undefined": "Introduceți codul poștal"
     },
-    "random_one": "A selectat una dintre cele mai importante ținte ale noastre {{total}}",
-    "random_other": "Selecție {{count}} a celor mai importante obiective {{total}}",
+    "random_one": "Am selectat una dintre cele mai importante ținte ale noastre de pe site-ul {{total}}",
+    "random_other": "{{count}} e selectate dintre cele mai importante obiective ale noastre de pe {{total}}",
     "selected": "{{total}} selectat"
   },
   "twitter": {
     "actionText": "Am semnat. ar trebui si tu",
     "again": "Tweet către o altă persoană",
-    "choice": "Ce ați dori să faceți în continuare?",
+    "choice": "Ce ai vrea să faci în continuare?",
     "instruction": "Vă rugăm să completați trimiterea tweet-ului în fereastra nouă (pe twitter.com)",
-    "organisation": "Contul de Twitter al organizației dvs.",
-    "screenName": "Cont Twitter"
+    "organisation": "Contul de Twitter al organizației dumneavoastră",
+    "screenName": "Cont de Twitter"
   },
   "unknown postcode": "cod poștal necunoscut",
   "url": "Site-ul organizației",

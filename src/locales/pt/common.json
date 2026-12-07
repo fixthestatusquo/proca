@@ -1,5 +1,5 @@
 {
-  "Address": "Endereço",
+  "Address": "Morada",
   "Amount": "Quantia",
   "Another": "Outro",
   "Birthdate": "Data de nascimento",
@@ -12,7 +12,7 @@
   "Download explanation": "O seu documento está agora pronto, estamos a enviar-lhe também por e-mail.",
   "Email": "Correio eletrónico",
   "First name": "Nome",
-  "Language": "Linguagem",
+  "Language": "Língua",
   "Last name": "Apelido",
   "Locality": "Localidade",
   "Next": "Próximo",
@@ -20,8 +20,8 @@
   "Other": "Outro",
   "Phone": "Telefone",
   "Postal Code": "Código postal",
-  "Salutation": "Saudação",
-  "Shareable link": "Ligação partilhável",
+  "Salutation": "Saudações",
+  "Shareable link": "Link para partilha",
   "Sorry, we couldn't save": "Desculpe, não conseguimos salvar",
   "Street": "Rua",
   "Subject": "Assunto",
@@ -29,36 +29,41 @@
   "Your message": "A sua mensagem",
   "action": {
     "consultation": "Enviar",
-    "default": "Tomar medidas",
+    "default": "Entre em ação",
     "donate": "Doar",
     "eci": "eci",
     "email": "Envie um e-mail",
     "join": "Junte-se a",
-    "pledge": "Comprometer-se agora!",
+    "pledge": "Faça já o seu donativo!",
     "register": "Registe-se",
     "remindeSent": "Lembrete enviado",
-    "reminder": "Lembre-me mais tarde",
+    "reminder": "Lembra-me disso mais tarde",
     "reminderEmail": "Lembre-me por e-mail",
     "share": "Partilhe",
     "sign": "Assine",
     "stayInformed": "Mantenha-se informado",
-    "takeAction": "Tome medidas!",
+    "takeAction": "Entre em ação",
     "twitter": "Tweet"
   },
   "ai": {
+    "another": "Dê-me outro",
     "button": "Ajuda-me a escrevê-lo",
-    "tip": "Pode inserir marcadores para criar texto aqui e clicar no botão «{{button}} » ou escrever uma mensagem por si próprio",
-    "loading": "A IA no trabalho",
     "check": "Esta mensagem foi escrita por uma IA. Recomendamos que a leia e a personalize para maximizar o seu impacto",
-    "another": "Dê-me outro"
+    "emoji": "Não é possível enviar emojis. Remova-os para continuar.",
+    "error": "A IA não conseguiu escrever a mensagem. Por favor, tenta novamente ou escreve-a tu mesmo.",
+    "loading": "A IA no trabalho",
+    "talkingPoint": "Alguns pontos a abordar",
+    "tip": "Pode inserir marcadores para criar texto aqui e clicar no botão «{{button}} » ou escrever uma mensagem por si próprio",
+    "too_long": "O seu texto é demasiado longo ({{count}}/{{max}}), por favor, encurte-o",
+    "wait": "Por favor, aguarde até que a IA termine de escrever"
   },
   "camera": {
-    "start": "iniciar a câmera",
+    "start": "ligar a câmara",
     "take": "Tire uma foto",
-    "take-another": "pegue outro"
+    "take-another": "Toma outra"
   },
   "closed": "##Obrigado às {{total}} pessoas que assinaram!\n\nEncerrámos esta petição, mas o nosso trabalho não acaba aqui. **Deixa o teu email para te informarmos sobre os próximos passos**",
-  "confirm": "Tem certeza?",
+  "confirm": "Tens a certeza?",
   "consent": {
     "actionConfirmed": "Acção confirmada",
     "actionRejected": "A acção foi cancelada com sucesso",
@@ -74,9 +79,9 @@
       }
     },
     "confirm": "<0>Tem a certeza?</0><<1>Se selecionar 'Não', não conseguirá descobrir se esta campanha tem sucesso ou se há mais ação que precisamos de tomar em conjunto para a ganhar. Se selecionar 'Sim', mantê-lo-emos atualizado sobre esta e as nossas outras campanhas urgentes.</1><<2> Pode cancelar a sua inscrição a qualquer momento.</2>",
-    "confirmAction": "Enviamos um link de confirmação por e-mail para o seguinte endereço:\n {{email}}\nPor favor, recupere o e-mail agora mesmo e clique no link que ele contém (verifique sua pasta de spam!).\n Só então a sua acção contará!\nA sua confirmação é crucial para o peso político da acção. Isto garante que há uma pessoa real por trás de cada envio. Nós aguardaremos a sua confirmação...",
+    "confirmAction": "Por favor, aceda ao e-mail agora mesmo e clique na ligação que ele contém (verifique a sua pasta de spam!).\n Só assim a sua ação será contabilizada!\nA sua confirmação é fundamental para o peso político da ação. Isto garante que há uma pessoa real por trás de cada participação. Aguardamos a sua confirmação...",
     "confirmOptIn": "Não se esqueça de verificar sua caixa de correio (incluindo sua pasta de spam!) e confirmar sua assinatura de e-mail",
-    "emailSent": "Nós lhe enviamos um e-mail para {email}!",
+    "emailSent": "Enviámos-lhe um e-mail para {{email}}!",
     "implicit": "Submeta este formulário para receber e-mails de {{name}}",
     "intro": "Saiba mais sobre as nossas campanhas, acções e o progresso de {{campaign}}",
     "opt-in": "Sim, eu quero que {{partner}} me mantenha informado/a via e-mail",
@@ -87,9 +92,9 @@
     "processing-nocookie": "As suas informações pessoais serão mantidas em sigilo e em segurança. Ao submeter informação está a concordar com o uso de dados e cookies de acordo com a nossa <1> política de privacidade</1>",
     "required": "O seu consentimento é necessário para participar"
   },
-  "customize_text": "Convidamo-lo a ler e a personalizá-lo para maximizar o seu impacto",
+  "customize_text": "Recomendamos que leia e adapte este texto para maximizar o seu impacto",
   "date": {
-    "error": "data inválida. formato: DD.MM.AAAA"
+    "error": "Data inválida. Formato: DD.MM.AAAA"
   },
   "dateFormat": "DD/MM/YYYY",
   "dialogTitle": "Mantenha-me informado sobre a campanha",
@@ -119,7 +124,7 @@
     },
     "form": {
       "error": {
-        "minimum": "A doação mínima é de {{ampount}}."
+        "minimum": "O valor mínimo da doação é de {{amount}}"
       }
     },
     "frequency": {
@@ -129,9 +134,9 @@
         "weekly": "Fazer uma doação semanal?"
       },
       "each": {
-        "monthly": "cada mês",
+        "monthly": "todos os meses",
         "oneoff": "Uma vez",
-        "weekly": "cada ano"
+        "weekly": "todas as semanas"
       },
       "feedback": {
         "monthly": "Estou doando {{amount}} {{frequency}}",
@@ -143,12 +148,12 @@
       "yearly": "anual"
     },
     "iban": "iban",
-    "intro": "Doe para {{campaign}}",
+    "intro": "Faça um donativo para {{org}}",
     "payment": "Pagamento",
     "payment_methods": {
       "card": "Cartão",
       "default": "Doar",
-      "intro": "Como você quer doar?",
+      "intro": "Como é que queres fazer a tua doação?",
       "paypal": "PayPal",
       "sepa": "SEPA",
       "title": "Forma de pagamento"
@@ -157,11 +162,11 @@
     "to": "Doação para {{organisation}}"
   },
   "email": {
-    "invalid_domain": "{{domain}} não pode receber e-mails",
-    "salutation": "Caro senhor/senhora",
-    "salutation_female": "Cara {{target.name}}",
+    "invalid_domain": "{{domain}} não consegue receber e-mails",
+    "salutation": "Caro senhor/cara senhora {{target.last_name}}",
+    "salutation_female": "Cara Sra. {{target.last_name}}",
     "salutation_info": "(o nome será colocado antes do envio)",
-    "salutation_male": "Caro {{target.name}}",
+    "salutation_male": "Caro Sr. {{target.last_name}}",
     "salutation_placeholder": "Cara.o [destinatário],"
   },
   "error": {
@@ -174,30 +179,30 @@
     "trans": "Não binário"
   },
   "image": {
-    "addSticker": "adicionar adesivos",
+    "addSticker": "adicionar autocolantes",
     "addStickerTitle": "Clique/toque para adicionar adesivo à foto",
-    "benefit": "Adicionar uma imagem para enviar - e que você pode compartilhar na próxima etapa - tornaria sua ação mais impactante",
+    "benefit": "Adicionar uma imagem para enviar — e que possa partilhar no passo seguinte — tornaria a sua ação mais marcante",
     "options": "Você gostaria de",
-    "publish": "Parece bom, publique!",
+    "publish": "Parece-me bem, publica!",
     "select": "escolha sua foto",
-    "takeTitle": "Tire uma foto com seu telefone",
+    "takeTitle": "Tira uma fotografia com o teu telemóvel",
     "upload": "Carregar uma foto",
-    "wanttoadd": "Deseja adicionar uma imagem?"
+    "wanttoadd": "Queres adicionar uma imagem?"
   },
   "no": "não",
   "party": "Partido polítical",
-  "party_helper": "Clique numa ficha de grupo para selecionar todos os seus membros.",
+  "party_helper": "Clique numa ficha de grupo para selecionar todos os seus membros",
   "phone": {
     "INVALID_COUNTRY": "código de país em falta ou inválido",
     "INVALID_LENGTH": "Comprimento inválido",
     "MISSING": "campo obrigatório",
     "NOT_A_NUMBER": "Número de telefone inválido",
     "TOO_LONG": "número demasiado longo",
-    "TOO_SHORT": "número demasiado curto"
+    "TOO_SHORT": "o número é demasiado curto"
   },
   "postcode": {
-    "notFound": "este código postal parece não existir no seu país",
-    "wrongLength": "Duração prevista de {{length}} para o seu país"
+    "notFound": "Este código postal parece não existir no seu país",
+    "wrongLength": "duração prevista do « {{length}} » no seu país"
   },
   "progress": {
     "donate": "{{total}} doaram.",
@@ -212,18 +217,18 @@
     "default": "Vamos para {{goal}}",
     "sign": "Vamos até {{goal}}"
   },
-  "read more": "consulte Mais informação",
+  "read more": "ler mais",
   "region": "Região",
   "register": "Acrescentar meu nome",
   "reminder": {
-    "intro": "Sabemos que seu governo está pedindo muitas informações. Enviaremos um único e-mail para lembrá-lo de preencher o formulário posteriormente"
+    "intro": "Nós sabemos, o vosso governo está a pedir muita informação. Vamos enviar-vos um único e-mail para vos lembrar de preencher o formulário mais tarde"
   },
   "required": "Por favor preencha este campo",
-  "required field": "Campo obrigatório",
+  "required field": "campo obrigatório",
   "salutations": {
-    "f": "Sra.",
-    "m": "Sr.",
-    "other": "Outros"
+    "f": "Caro Sr. {{name}}",
+    "m": "Cara Sra. {{name}}",
+    "other": "Caro(a) {{name}}"
   },
   "select_all": "Selecionar tudo",
   "select_options": "É possível selecionar até {{opt}}",
@@ -239,7 +244,7 @@
   },
   "submit": "Enviar",
   "supporter": {
-    "greeting": "Bem-vindo {{firstname}}!",
+    "greeting": "Bem-vindo, {{firstname}}!",
     "not_you": "não você?",
     "welcome": "Bem-vindo de volta {{firstname}}!"
   },
@@ -248,15 +253,15 @@
   "target": {
     "country": {
       "empty": "Selecione outro país, não há ninguém para contactar em {{country}}",
-      "undefined": "Selecionar um país"
+      "undefined": "Selecione um país"
     },
-    "missing": "Selecione pelo menos um de {{total}}",
+    "missing": "Selecione pelo menos 1 entre {{total}}",
     "postcode": {
       "empty": "não há ninguém para contatar em {{area}}",
       "undefined": "Introduza o seu código postal"
     },
-    "random_one": "Seleccionou um dos nossos {{total}} alvos mais importantes",
-    "random_other": "Selecionado {{count}} dos nossos {{total}} alvos mais importantes",
+    "random_one": "Selecionámos um dos nossos alvos mais importantes {{total}}",
+    "random_other": "{{count}} es selecionados dos nossos alvos mais importantes {{total}}",
     "selected": "{{total}} selecionado"
   },
   "twitter": {

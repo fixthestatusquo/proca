@@ -8,7 +8,7 @@
   "Copied!": "Copiato!",
   "Copy to clipboard": "Copia negli appunti",
   "Country": "Paese",
-  "Download": "Scaricare",
+  "Download": "Scarica",
   "Download explanation": "Il tuo documento è ora pronto, te lo mandiamo anche via e-mail",
   "Email": "E-mail",
   "First name": "Nome",
@@ -29,39 +29,44 @@
   "Your message": "Il tuo messaggio",
   "action": {
     "consultation": "Inviare",
-    "default": "Agire",
+    "default": "Agisci",
     "donate": "Donare",
     "eci": "eci",
     "email": "Invia un'e-mail",
     "join": "Unisciti a",
-    "pledge": "Impegnatevi ora!",
+    "pledge": "Fai subito una donazione!",
     "register": "Registra",
     "remindeSent": "Invio di un promemoria",
-    "reminder": "Ricordami più tardi",
+    "reminder": "Ricordamelo più tardi",
     "reminderEmail": "Ricordami via e-mail",
     "share": "Condividi",
     "sign": "Firma",
     "stayInformed": "Resta informato",
-    "takeAction": "Agisci!",
+    "takeAction": "Agisci",
     "twitter": "Tweet"
   },
   "ai": {
+    "another": "Dammi un altro",
     "button": "Aiutami a scriverlo",
-    "tip": "Qui puoi inserire elenchi puntati per creare il testo e cliccare sul pulsante \"{{button}}\" oppure scrivere tu stesso un messaggio",
-    "loading": "L'intelligenza artificiale al lavoro",
     "check": "Un'intelligenza artificiale ha scritto questo messaggio, vi invitiamo a leggerlo e a personalizzarlo per massimizzarne l'impatto.",
-    "another": "Dammi un altro"
+    "emoji": "Non è possibile inviare emoji. Rimuovile per continuare.",
+    "error": "L'IA non è riuscita a scrivere il messaggio; prova di nuovo oppure scrivilo tu stesso",
+    "loading": "L'intelligenza artificiale al lavoro",
+    "talkingPoint": "Ecco alcuni spunti di discussione per te",
+    "tip": "Qui puoi inserire elenchi puntati per creare il testo e cliccare sul pulsante \"{{button}}\" oppure scrivere tu stesso un messaggio",
+    "too_long": "Il tuo testo è troppo lungo ({{count}}/{{max}}), ti preghiamo di accorciarlo",
+    "wait": "Attendi che l'IA abbia finito di scrivere"
   },
   "camera": {
-    "start": "avviare la telecamera",
+    "start": "avvia la videocamera",
     "take": "Scattare una foto",
     "take-another": "Prendine un altro"
   },
-  "closed": "##Grazie ai sostenitori di {{total}}!\n\nAbbiamo chiuso questa azione, ma il nostro lavoro non finisce qui, quindi vi preghiamo di **lasciare la vostra email per rimanere informati sui prossimi passi**.",
-  "confirm": "Sei sicuro?",
+  "closed": "##Grazie ai sostenitori di “ {{total}} ”!\n\nAbbiamo concluso questa iniziativa, ma il nostro lavoro non finisce qui, quindi vi invitiamo a **lasciare il vostro indirizzo e-mail per rimanere informati sui prossimi passi**",
+  "confirm": "Ne sei sicuro?",
   "consent": {
     "actionConfirmed": "Azione confermata",
-    "actionRejected": "L'azione è stata annullata con successo",
+    "actionRejected": "L'operazione è stata annullata con successo",
     "button": {
       "opt-in": "e ricevere informazioni",
       "opt-out": "e non mi tenete informato"
@@ -87,9 +92,9 @@
     "processing-nocookie": "Le tue informazioni personali saranno mantenute private e conservate in modo sicuro. Inviando informazioni si accetta l'uso dei dati in conformità con la nostra <1>politica sulla privacy</1>.",
     "required": "Per partecipare è necessario il vostro consenso"
   },
-  "customize_text": "Vi invitiamo a leggerlo e a personalizzarlo per massimizzarne l'impatto.",
+  "customize_text": "Ti invitiamo a leggerlo e ad adattarlo alle tue esigenze per massimizzarne l'efficacia",
   "date": {
-    "error": "data non valida. formato: GG.MM.AAAA"
+    "error": "Data non valida. Formato: GG.MM.AAAA"
   },
   "dateFormat": "GG/MM/AAAA",
   "dialogTitle": "Tienimi informato sulla campagna",
@@ -114,12 +119,12 @@
           "iban": "iban"
         }
       },
-      "general": "generale",
+      "general": "in generale",
       "initialisation": "inizializzazione"
     },
     "form": {
       "error": {
-        "minimum": "La donazione minima è {{ampount}}"
+        "minimum": "La donazione minima è di {{amount}}"
       }
     },
     "frequency": {
@@ -131,11 +136,11 @@
       "each": {
         "monthly": "ogni mese",
         "oneoff": "Una volta",
-        "weekly": "ogni anno"
+        "weekly": "ogni settimana"
       },
       "feedback": {
-        "monthly": "Sto donando {{amount}} {{currency}}",
-        "oneoff": "Sto donando {{amount}}"
+        "monthly": "Sto facendo una donazione {{amount}} {{frequency}}",
+        "oneoff": "Sto facendo una donazione {{amount}}"
       },
       "monthly": "mensile",
       "oneoff": "una tantum",
@@ -143,7 +148,7 @@
       "yearly": "annuale"
     },
     "iban": "iban",
-    "intro": "Donare a {{campaign}}",
+    "intro": "Fai una donazione a {{org}}",
     "payment": "Pagamento",
     "payment_methods": {
       "card": "Scheda",
@@ -153,15 +158,15 @@
       "sepa": "SEPA",
       "title": "Metodo di pagamento"
     },
-    "thanks": "Grazie per la vostra donazione!",
+    "thanks": "Grazie per la tua donazione!",
     "to": "Donazione a {{organisation}}"
   },
   "email": {
-    "invalid_domain": "{{domain}} non può ricevere e-mail",
-    "salutation": "Gentile signore/signora",
-    "salutation_female": "Gentile Sig.ra {{target.name}}",
+    "invalid_domain": "{{domain}} non riesco a ricevere e-mail",
+    "salutation": "Gentile signore/signora {{target.last_name}}",
+    "salutation_female": "Gentile signora {{target.last_name}}",
     "salutation_info": "(il nome verrà inserito prima dell'invio)",
-    "salutation_male": "Gentile Signor {{target.name}}",
+    "salutation_male": "Egregio Signor {{target.last_name}}",
     "salutation_placeholder": "Caro [destinatario],"
   },
   "error": {
@@ -174,19 +179,19 @@
     "trans": "Non binario"
   },
   "image": {
-    "addSticker": "aggiungere adesivi",
+    "addSticker": "aggiungi adesivi",
     "addStickerTitle": "Fare clic/toccare per aggiungere un adesivo alla foto",
-    "benefit": "L'aggiunta di un'immagine da inviare - e da condividere nella fase successiva - renderebbe la vostra azione di maggiore impatto.",
+    "benefit": "Aggiungere un'immagine da inviare – che potrai condividere nel passaggio successivo – renderebbe la tua azione più efficace",
     "options": "Vorresti",
-    "publish": "Sembra buono, pubblicare!",
+    "publish": "Sembra a posto, pubblicalo!",
     "select": "scegliete la vostra immagine",
-    "takeTitle": "Scattare una foto con il telefono",
+    "takeTitle": "Scatta una foto con il tuo telefono",
     "upload": "Caricare un'immagine",
-    "wanttoadd": "Volete aggiungere un'immagine?"
+    "wanttoadd": "Vuoi aggiungere un'immagine?"
   },
   "no": "no",
-  "party": "Partito",
-  "party_helper": "Fare clic su una fiche di partito per selezionare tutti i suoi membri.",
+  "party": "Festa",
+  "party_helper": "Clicca su un gruppo per selezionare tutti i suoi membri",
   "phone": {
     "INVALID_COUNTRY": "codice paese mancante o non valido",
     "INVALID_LENGTH": "Lunghezza non valida",
@@ -196,8 +201,8 @@
     "TOO_SHORT": "numero troppo corto"
   },
   "postcode": {
-    "notFound": "questo codice postale non sembra esistere nel vostro paese",
-    "wrongLength": "Durata prevista di {{length}} per il vostro paese"
+    "notFound": "Questo codice postale sembra non esistere nel tuo Paese",
+    "wrongLength": "durata prevista dell’ {{length}} e nel tuo Paese"
   },
   "progress": {
     "donate": "{{total}} hanno donato.",
@@ -212,20 +217,20 @@
     "default": "Andiamo a {{goal}}",
     "sign": "Andiamo a {{goal}}"
   },
-  "read more": "Per saperne di più",
+  "read more": "continua a leggere",
   "region": "Regione",
   "register": "Aggiungi il mio nome",
   "reminder": {
-    "intro": "Sappiamo che il vostro governo vi chiede molte informazioni. Vi invieremo un'unica e-mail per ricordarvi di compilare il modulo più tardi."
+    "intro": "Lo sappiamo, il tuo governo richiede molte informazioni. Ti invieremo un’unica e-mail per ricordarti di compilare il modulo in un secondo momento"
   },
   "required": "Compilare questo campo",
   "required field": "Campo obbligatorio",
   "salutations": {
-    "f": "Ms.",
-    "m": "Il Sig.",
-    "other": "Altro"
+    "f": "Egregio Signor {{name}}",
+    "m": "Gentile Signora, {{name}}",
+    "other": "Gentile {{name}}"
   },
-  "select_all": "Seleziona tutti",
+  "select_all": "Seleziona tutto",
   "select_options": "Puoi selezionare fino a {{opt}}",
   "share": {
     "intro": "Grande, hai firmato 👍. Per moltiplicare il tuo impatto, condividi in lungo e in largo per assicurarti che tutti vedano questa petizione 🙏.",
@@ -239,7 +244,7 @@
   },
   "submit": "Invia",
   "supporter": {
-    "greeting": "Benvenuto {{firstname}}!",
+    "greeting": "Benvenuti su {{firstname}}!",
     "not_you": "non tu?",
     "welcome": "Bentornato {{firstname}}!"
   },
@@ -248,21 +253,21 @@
   "target": {
     "country": {
       "empty": "Seleziona un altro paese, non c'è nessuno da contattare in {{country}}",
-      "undefined": "Selezionare un paese"
+      "undefined": "Seleziona un paese"
     },
-    "missing": "Selezionare almeno una delle seguenti opzioni {{total}}",
+    "missing": "Seleziona almeno 1 tra {{total}}",
     "postcode": {
       "empty": "non c'è nessuno da contattare in {{area}}",
-      "undefined": "Inserire il codice postale"
+      "undefined": "Inserisci il tuo codice postale"
     },
-    "random_one": "Selezionato uno dei nostri obiettivi più importanti {{total}}",
-    "random_other": "Selezionato {{count}} dei nostri {{total}} obiettivi più importanti",
+    "random_one": "Abbiamo selezionato uno dei nostri obiettivi più importanti tra quelli indicati su {{total}}",
+    "random_other": "{{count}} i selezionati tra i nostri obiettivi più importanti {{total}}",
     "selected": "{{total}} selezionato"
   },
   "twitter": {
     "actionText": "Ho firmato. dovresti farlo anche tu",
     "again": "Twittare a un'altra persona",
-    "choice": "Cosa vorresti fare dopo?",
+    "choice": "Cosa vorresti fare adesso?",
     "instruction": "Completare l'invio del tweet nella nuova finestra (su twitter.com)",
     "organisation": "L'account Twitter della vostra organizzazione",
     "screenName": "Account Twitter"

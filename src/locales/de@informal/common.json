@@ -1,7 +1,7 @@
 {
   "Address": "Adresse",
   "Amount": "Betrag",
-  "Another": "Eine weitere",
+  "Another": "Noch eine",
   "Birthdate": "Geburtsdatum",
   "City": "Stadt",
   "Comment": "Kommentar",
@@ -21,7 +21,7 @@
   "Phone": "Telefon",
   "Postal Code": "Postleitzahl",
   "Salutation": "Anrede",
-  "Shareable link": "Teilbarer Link",
+  "Shareable link": "Link zum Teilen",
   "Sorry, we couldn't save": "Sorry, wir konnten nicht speichern",
   "Street": "Strasse",
   "Subject": "Betreff",
@@ -29,7 +29,7 @@
   "Your message": "Deine Nachricht",
   "action": {
     "consultation": "Sende",
-    "default": "Maßnahmen ergreifen",
+    "default": "Handle",
     "donate": "Spenden",
     "eci": "Initiative unterschreiben",
     "email": "Eine E-Mail senden",
@@ -37,28 +37,33 @@
     "pledge": "Jetzt zusagen!",
     "register": "Registrieren",
     "remindeSent": "Erinnerung gesendet",
-    "reminder": "Erinnere mich später",
+    "reminder": "Erinnere mich später daran",
     "reminderEmail": "Erinnere mich per E-Mail",
     "share": "Jetzt teilen",
     "sign": "Jetzt unterschreiben!",
     "stayInformed": "Auf dem Laufenden bleiben",
-    "takeAction": "Werde aktiv",
+    "takeAction": "Handle",
     "twitter": "Tweet"
   },
   "ai": {
+    "another": "Gib mir noch einen",
     "button": "Hilf mir, es zu schreiben",
-    "tip": "Du kannst hier Aufzählungspunkte für deinen Text einfügen und auf die Schaltfläche „{{button}} “ klicken oder selbst eine Nachricht verfassen",
-    "loading": "KI bei der Arbeit",
     "check": "Eine KI hat diese Nachricht verfasst. Wir empfehlen dir, sie zu lesen und anzupassen, um ihre Wirkung zu maximieren",
-    "another": "Gib mir noch einen"
+    "emoji": "Emojis dürfen nicht eingegeben werden. Entferne sie, um fortzufahren.",
+    "error": "Die KI konnte die Nachricht nicht verfassen. Bitte versuch es noch einmal oder schreib sie selbst.",
+    "loading": "KI bei der Arbeit",
+    "talkingPoint": "Ein paar Gesprächsanregungen für dich",
+    "tip": "Du kannst hier Aufzählungspunkte für deinen Text einfügen und auf die Schaltfläche „{{button}} “ klicken oder selbst eine Nachricht verfassen",
+    "too_long": "Dein Text ist zu lang ({{count}}/{{max}}), bitte kürze ihn",
+    "wait": "Bitte warte, bis die KI mit dem Schreiben fertig ist"
   },
   "camera": {
-    "start": "die Kamera starten",
+    "start": "die Kamera einschalten",
     "take": "Foto machen",
-    "take-another": "Nimm noch einen"
+    "take-another": "Nimm noch eins"
   },
-  "closed": "##Danke an die Unterstützer von {{total}}!\n\nWir haben diese Aktion abgeschlossen, aber unsere Arbeit ist hier noch nicht zu Ende. Bitte **hinterlasse deine E-Mail, um über die nächsten Schritte informiert zu werden**",
-  "confirm": "Bist du sicher?",
+  "closed": "##Vielen Dank an alle Unterstützer von „ {{total}} “!\n\nWir haben diese Aktion beendet, aber unsere Arbeit ist damit noch nicht vorbei. Bitte **hinterlasst eure E-Mail-Adresse, um über die nächsten Schritte auf dem Laufenden zu bleiben**",
+  "confirm": "Bist du dir sicher?",
   "consent": {
     "actionConfirmed": "Aktion bestätigt",
     "actionRejected": "Die Aktion wurde erfolgreich abgebrochen",
@@ -87,7 +92,7 @@
     "processing-nocookie": "Deine persönlichen Daten werden vertraulich behandelt und sicher aufbewahrt. Mit der Übermittlung von Informationen erklärst Du Dich mit der Verwendung von Daten gemäß unserer <1>Datenschutzrichtlinie</1> einverstanden.",
     "required": "Zustimmung erforderlich zur Teilnahme"
   },
-  "customize_text": "Wir ermutigen dich, ihn zu lesen und anzupassen, um seine Wirkung zu maximieren",
+  "customize_text": "Wir empfehlen dir, den Text zu lesen und anzupassen, um seine Wirkung zu maximieren",
   "date": {
     "error": "Ungültiges Datum. Format: TT.MM.JJJJ"
   },
@@ -96,7 +101,7 @@
   "donation": {
     "amount": {
       "change": "Betrag ändern",
-      "intro": "Wähle einen Betrag"
+      "intro": "Wähle einen Betrag aus"
     },
     "average": "Die durchschnittliche Spende beträgt {{amount}}",
     "button": {
@@ -114,12 +119,12 @@
           "iban": "iban"
         }
       },
-      "general": "allgemein",
+      "general": "Allgemeines",
       "initialisation": "Initialisierung"
     },
     "form": {
       "error": {
-        "minimum": "Die Mindestspende beträgt {{amount}}"
+        "minimum": "Der Mindestspendenbetrag beträgt {{amount}}"
       }
     },
     "frequency": {
@@ -143,8 +148,8 @@
       "yearly": "jährlich"
     },
     "iban": "IBAN",
-    "intro": "Spende an {{campaign}}",
-    "payment": "Zahlung",
+    "intro": "Spende an {{org}}",
+    "payment": "Bezahlung",
     "payment_methods": {
       "card": "Karte",
       "default": "Spende",
@@ -158,14 +163,14 @@
   },
   "email": {
     "invalid_domain": "{{domain}} kann keine E-Mails empfangen",
-    "salutation": "Sehr geehrte Herren/Frauen",
-    "salutation_female": "Lieber {{target.name}}",
+    "salutation": "Sehr geehrte Damen und Herren {{target.last_name}}",
+    "salutation_female": "Liebe Frau {{target.last_name}}",
     "salutation_info": "(Der Name des Empfängers wird vor dem Senden eingefügt)",
-    "salutation_male": "Lieber {{target.name}}",
+    "salutation_male": "Lieber Herr {{target.last_name}}",
     "salutation_placeholder": "Sehr geehrte:r Europa-Abgeordnete:r"
   },
   "error": {
-    "date": "Format sollte DD.MM.YYYY sein"
+    "date": "Das Format sollte TT.MM.JJJJ lauten"
   },
   "gender": {
     "female": "Weiblich",
@@ -174,30 +179,30 @@
     "trans": "Nicht-binär"
   },
   "image": {
-    "addSticker": "Aufkleber hinzufügen",
+    "addSticker": "Sticker hinzufügen",
     "addStickerTitle": "Klicken/Tippen, um Sticker zum Foto hinzuzufügen",
-    "benefit": "Das Hinzufügen eines Bildes zum Versenden - und das du im nächsten Schritt teilen kannst - würde deine Aktion noch wirkungsvoller machen",
+    "benefit": "Wenn du ein Bild hinzufügst, das du versenden kannst – und das du im nächsten Schritt teilen kannst –, würde das deine Aktion noch wirkungsvoller machen",
     "options": "Würdest du gerne",
     "publish": "Sieht gut aus, veröffentlichen!",
     "select": "Wähle dein Bild",
-    "takeTitle": "Mach ein Foto mit deinem Telefon",
+    "takeTitle": "Mach ein Foto mit deinem Handy",
     "upload": "Ein Bild hochladen",
-    "wanttoadd": "Willst du ein Bild hinzufügen?"
+    "wanttoadd": "Möchtest du ein Bild hinzufügen?"
   },
   "no": "keine",
   "party": "Party",
-  "party_helper": "Klicke auf einen Parteichip, um alle Mitglieder auszuwählen.",
+  "party_helper": "Klick auf einen Party-Chip, um alle seine Mitglieder auszuwählen",
   "phone": {
-    "INVALID_COUNTRY": "fehlender oder ungültiger Ländercode",
+    "INVALID_COUNTRY": "fehlende oder ungültige Länderkennung",
     "INVALID_LENGTH": "Ungültige Länge",
     "MISSING": "Pflichtfeld",
     "NOT_A_NUMBER": "Ungültige Telefonnummer",
-    "TOO_LONG": "Nummer zu lang",
-    "TOO_SHORT": "Nummer zu kurz"
+    "TOO_LONG": "Die Nummer ist zu lang",
+    "TOO_SHORT": "Die Nummer ist zu kurz"
   },
   "postcode": {
-    "notFound": "diese Postleitzahl scheint es in deinem Land nicht zu geben",
-    "wrongLength": "voraussichtliche Länge von {{length}} für dein Land"
+    "notFound": "Diese Postleitzahl scheint in deinem Land nicht zu existieren.",
+    "wrongLength": "voraussichtliche Dauer von „ {{length}} “ in deinem Land"
   },
   "progress": {
     "donate": "{{total}} gespendet haben.",
@@ -212,20 +217,20 @@
     "default": "Gehen wir zu {{goal}}",
     "sign": "Nächstes Ziel: {{goal}}"
   },
-  "read more": "mehr lesen",
+  "read more": "Weiterlesen",
   "region": "Region",
   "register": "Meinen Namen hinzufügen",
   "reminder": {
-    "intro": "Wir wissen, dass deine Regierung eine Menge Informationen verlangt. Wir schicken dir eine einzige E-Mail, um dich daran zu erinnern, das Formular später auszufüllen"
+    "intro": "Wir wissen, dass deine Regierung viele Angaben verlangt. Wir schicken dir eine E-Mail, um dich daran zu erinnern, das Formular später auszufüllen"
   },
   "required": "erforderlich",
   "required field": "erforderliches Feld",
   "salutations": {
-    "f": "Liebe {{name}}",
-    "m": "Lieber {{name}}",
+    "f": "Lieber Herr, {{name}}",
+    "m": "Liebe Frau, {{name}}",
     "other": "Hallo {{name}}"
   },
-  "select_all": "Alle auswählen",
+  "select_all": "Alles auswählen",
   "select_options": "Du kannst bis zu {{opt}} auswählen.",
   "share": {
     "intro": "Toll, Du hast unterschrieben 👍. Um Deine Wirkung zu vervielfachen, teile diese Petition überall, damit alle sie sehen 🙏.",
@@ -237,9 +242,9 @@
       "secure": "sicher"
     }
   },
-  "submit": "einreichen",
+  "submit": "Absenden",
   "supporter": {
-    "greeting": "Willkommen {{firstname}}!",
+    "greeting": "Willkommen, {{firstname}}!",
     "not_you": "Nicht Du?",
     "welcome": "Willkommen zurück {{firstname}}!"
   },
@@ -248,15 +253,15 @@
   "target": {
     "country": {
       "empty": "Wähle ein anderes Land, in {{country}} ist niemand zu erreichen",
-      "undefined": "Wähle ein Land"
+      "undefined": "Wähle ein Land aus"
     },
-    "missing": "Wähle mindestens einen der folgenden Punkte aus {{total}}",
+    "missing": "Wähle mindestens 1 aus {{total}}",
     "postcode": {
       "empty": "es niemanden gibt, an den man sich in {{area}}",
       "undefined": "Gib deine Postleitzahl ein"
     },
-    "random_one": "Eines unserer {{total}} wichtigsten Ziele ausgewählt",
-    "random_other": "Ausgewählte {{count}} unserer {{total}} wichtigsten Ziele",
+    "random_one": "Eines unserer wichtigsten Ziele unter {{total}} ausgewählt",
+    "random_other": "Ausgewählte „ {{count}} “ unserer „ {{total}} “ – die wichtigsten Ziele",
     "selected": "{{total}} ausgewählt"
   },
   "twitter": {
@@ -265,10 +270,10 @@
     "choice": "Was möchtest Du als Nächstes tun?",
     "instruction": "Bitte sende den Tweet in einem neuen Fenster ab (auf twitter.com)",
     "organisation": "Twitter-Konto Deiner Organisation",
-    "screenName": "Twitter-Konto"
+    "screenName": "Twitter-Account"
   },
   "unknown postcode": "unbekannte Postleitzahl",
   "url": "Website der Organisation",
   "yes": "ja",
-  "you need to be 18 years old": "Du musst 18 Jahre alt sein"
+  "you need to be 18 years old": "Du musst mindestens 18 Jahre alt sein"
 }
