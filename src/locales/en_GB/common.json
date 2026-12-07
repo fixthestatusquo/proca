@@ -19,7 +19,7 @@
   "Organisation": "Organisation",
   "Other": "Other",
   "Phone": "Phone",
-  "Postal Code": "Postal code",
+  "Postal Code": "Postcode",
   "Salutation": "Salutation",
   "Shareable link": "Shareable link",
   "Sorry, we couldn't save": "Sorry, we couldn't save",
@@ -42,15 +42,20 @@
     "share": "Share",
     "sign": "Sign Now!",
     "stayInformed": "Stay informed",
-    "takeAction": "takeAction",
+    "takeAction": "Take action",
     "twitter": "Tweet"
   },
   "ai": {
+    "another": "Give me another",
     "button": "Help me write it",
-    "tip": "You can insert bullet points for text creation here and click the button \"{{button}}\" or write a message yourself",
-    "loading": "AI at work",
     "check": "An AI wrote this message, we encourage you to read and customise it to maximise its impact",
-    "another": "Give me another"
+    "emoji": "Emojis can't be submitted. Remove them to continue.",
+    "error": "The AI couldn't write the message, please try again or write it yourself",
+    "loading": "AI at work",
+    "talkingPoint": "Some talking points for you",
+    "tip": "You can insert bullet points for text creation here and click the button \"{{button}}\" or write a message yourself",
+    "too_long": "Your text is too long ({{count}}/{{max}}), please shorten it",
+    "wait": "Please wait until the AI has finished writing"
   },
   "camera": {
     "start": "start the camera",
@@ -129,9 +134,9 @@
         "weekly": "Make it monthly?"
       },
       "each": {
-        "monthly": "each week",
+        "monthly": "each month",
         "oneoff": "Once",
-        "weekly": "each month"
+        "weekly": "each week"
       },
       "feedback": {
         "monthly": "I'm donating {{amount}} {{frequency}}",
@@ -186,7 +191,7 @@
   },
   "no": "no",
   "party": "Party",
-  "party_helper": "Click a party chip to select all its members.",
+  "party_helper": "Click a party chip to select all its members",
   "phone": {
     "INVALID_COUNTRY": "missing or invalid country code",
     "INVALID_LENGTH": "Invalid length",
@@ -221,8 +226,8 @@
   "required": "required",
   "required field": "required field",
   "salutations": {
-    "f": "Dear {{name}}",
-    "m": "Dear {{name}}",
+    "f": "Dear Mr. {{name}}",
+    "m": "Dear Ms. {{name}}",
     "other": "Dear {{name}}"
   },
   "select_all": "Select all",
