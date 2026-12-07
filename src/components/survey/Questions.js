@@ -9,7 +9,7 @@ import TextField from "@components/field/TextField";
 import MultiSelectCheckbox from "@components/field/MultiSelect";
 import SingleSelect from "@components/field/SingleSelect";
 import Ranking from "@components/field/Ranking";
-import AITextField from "@components/field/AITextField";
+import AITextField, { surveyLength } from "@components/field/AITextField";
 import SnowflakeTextField from "@components/field/SnowflakeTextField";
 import { useTranslation } from "react-i18next";
 import { hasEmoji } from "@lib/text";
@@ -218,18 +218,26 @@ const TextQuestion = ({ json, form }) => {
         inputProps={{
           maxLength: json.maxCharacters || 100,
         }}
-        validate={value =>
-          !checkEmoji || !hasEmoji(value)
-            ? true
-            : t(
-                "ai.emoji",
-                "Emojis can't be submitted. Remove them to continue."
-              )
-        }
+        validate={value => {
+          if (checkEmoji && hasEmoji(value))
+            return t(
+              "ai.emoji",
+              "Emojis can't be submitted. Remove them to continue."
+            );
+          // validate the length in bytes (a line break counts as 2), show the count to the user
+          if (!json.maxCharacters || surveyLength(value) <= json.maxCharacters)
+            return true;
+          return t("ai.too_long", {
+            count: surveyLength(value),
+            max: json.maxCharacters,
+            defaultValue:
+              "Your text is too long ({{count}}/{{max}}), please shorten it",
+          });
+        }}
         helperText={
           errorMessage ||
           (!labelInside &&
-            `${(form.watch(json.attributeName) || "").length}/${json.maxCharacters || 100} characters`)
+            `${surveyLength(form.watch(json.attributeName))}/${json.maxCharacters || 100} characters`)
         }
       />
       {suggestion && (

@@ -7,7 +7,6 @@ import { Stepper, Step, StepButton } from "@material-ui/core";
 
 import SurveyStep from "@components/survey/Questions";
 import Country from "@components/field/Country";
-import { surveyLength } from "@components/field/AITextField";
 import useConsultJson from "@components/survey/useQuestions";
 import { useTranslation } from "react-i18next";
 
@@ -41,6 +40,13 @@ export const validateAndFocus = async form => {
   }
   return true;
 };
+
+// questions answered with a text
+const textTypes = [
+  "FreeTextQuestion",
+  "AIAssistedQuestion",
+  "SnowflakeAssistedQuestion",
+];
 
 const Consultation = props => {
   const { t } = useTranslation();
@@ -83,27 +89,16 @@ const Consultation = props => {
     }),
   });
 
-  // last check before sending: a text can change after the survey step was validated
-  // (eg. an AI answer still streaming), and EUSurvey rejects anything over maxCharacters
+  // before sending: clean the texts and check that no required answer is missing
   const prepareData = data => {
     // clean the text answers: no spaces before a line break, trim text
     (questions || []).forEach(q => {
-      if (q.type !== "FreeTextQuestion" && q.type !== "AIAssistedQuestion")
-        return;
+      if (!textTypes.includes(q.type)) return;
       const key = q.attributeName || String(q.id);
       if (typeof data[key] !== "string") return;
       data[key] = data[key].replace(/[ \t]+(?=\r?\n)/g, "").trim();
     });
 
-    const tooLong = (questions || []).find(q => {
-      const value = data[q.attributeName || String(q.id)];
-      return (
-        q.type === "AIAssistedQuestion" && // the only field whose validation counts like EUSurvey
-        q.maxCharacters &&
-        typeof value === "string" &&
-        surveyLength(value) > q.maxCharacters
-      );
-    });
     //  if required question without an answer (eg. the "submit" step was clicked before the
     // questions were loaded
     const missing = (qids.citizen?.questions || []).find(id => {
@@ -121,13 +116,6 @@ const Consultation = props => {
       console.error("missing answer", missing);
       setActiveStep(0);
       setRevalidate(true);
-      return false;
-    }
-
-    if (tooLong) {
-      console.error("too long answer", tooLong.id);
-      setActiveStep(0);
-      setRevalidate(true); // show the error once the survey step is displayed again
       return false;
     }
     return data;
