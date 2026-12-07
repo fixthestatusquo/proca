@@ -18,10 +18,10 @@
   "Next": "次のページ",
   "Organisation": "組織",
   "Other": "その他",
-  "Phone": "電話番号",
+  "Phone": "電話",
   "Postal Code": "郵便番号",
-  "Salutation": "敬称略",
-  "Shareable link": "共有リンク",
+  "Salutation": "挨拶",
+  "Shareable link": "共有可能なリンク",
   "Sorry, we couldn't save": "申し訳ございませんが、保存できませんでした",
   "Street": "ストリート",
   "Subject": "課題",
@@ -29,39 +29,44 @@
   "Your message": "メッセージ",
   "action": {
     "consultation": "送信",
-    "default": "行動を起こす",
+    "default": "行動を起こしましょう",
     "donate": "寄付する",
     "eci": "ECIに署名する",
-    "email": "電子メールを送信する",
+    "email": "メールを送信する",
     "join": "参加",
-    "pledge": "今すぐ誓約を！",
+    "pledge": "今すぐ支援を！",
     "register": "登録",
     "remindeSent": "リマインダーを送信",
-    "reminder": "後で思い出してください",
+    "reminder": "後でリマインドして",
     "reminderEmail": "メールでリマインドする",
     "share": "シェア",
     "sign": "今すぐサイン",
     "stayInformed": "情報提供",
-    "takeAction": "テイクアクション",
+    "takeAction": "行動を起こしましょう",
     "twitter": "ツイート"
   },
   "ai": {
+    "another": "もう一つくれ",
     "button": "書くのを手伝って",
-    "tip": "ここでは、テキスト作成のために箇条書きを挿入し、「{{button}} 」ボタンをクリックするか、ご自身でメッセージを入力することができます。",
-    "loading": "仕事におけるAI",
     "check": "AIがこのメッセージを書きました。",
-    "another": "もう一つくれ"
+    "emoji": "絵文字は送信できません。送信を続けるには、絵文字を削除してください。",
+    "error": "AIではそのメッセージを作成できませんでした。もう一度試すか、ご自身で作成してください。",
+    "loading": "仕事におけるAI",
+    "talkingPoint": "参考になるポイントをご紹介します",
+    "tip": "ここでは、テキスト作成のために箇条書きを挿入し、「{{button}} 」ボタンをクリックするか、ご自身でメッセージを入力することができます。",
+    "too_long": "テキストが長すぎます（{{count}}/{{max}} ）。短縮してください。",
+    "wait": "AIによる文章の作成が完了するまでお待ちください"
   },
   "camera": {
     "start": "カメラを起動する",
     "take": "写真を撮る",
-    "take-another": "もう一枚"
+    "take-another": "もう一つどうぞ"
   },
   "closed": "##Thanks to{{total}} supporters!\n\nこのアクションは終了しましたが、私たちの活動はここで終わりませんので、**次のステップについて情報を得るためにメールを残してください**。",
   "confirm": "本当にいいんですか？",
   "consent": {
     "actionConfirmed": "アクションの確認",
-    "actionRejected": "アクションは正常にキャンセルされました",
+    "actionRejected": "操作は正常にキャンセルされました",
     "button": {
       "opt-in": "といった情報を受け取ることができます。",
       "opt-out": "で、私に情報を与えない"
@@ -82,12 +87,12 @@
     "opt-in": "はい、{{partner}} からのメールによる情報提供を希望します。",
     "opt-in-both": "はい、{{partner}} と{{lead}} からのメールによる情報提供を希望します。",
     "opt-out": "いいえ、今後メールを送ったり、最新情報を入手したりしないでください",
-    "optInConfirmed": "加入確定",
+    "optInConfirmed": "購読の登録が完了しました",
     "processing": "お客様の個人情報は、非公開で安全に保管されます。情報を送信することにより、当社の<1>プライバシーポリシー</1>に従ったデータおよびクッキーの使用に同意したものとみなされます。",
     "processing-nocookie": "お客様の個人情報は、非公開で安全に保管されます。情報を送信することにより、お客様は当社の<1>プライバシーポリシー</1>に従ったデータの使用に同意したものとみなされます。",
     "required": "参加にはご本人の同意が必要です"
   },
-  "customize_text": "その効果を最大限にするために、ぜひお読みいただき、カスタマイズしてください。",
+  "customize_text": "この資料をよくお読みいただき、その効果を最大限に引き出せるよう、ご自身に合わせて調整することをお勧めします。",
   "date": {
     "error": "無効な日付のフォーマットです。DD.MM.YYYY"
   },
@@ -96,12 +101,12 @@
   "donation": {
     "amount": {
       "change": "増減額",
-      "intro": "金額を選択する"
+      "intro": "金額を選択してください"
     },
     "average": "平均的な寄付は{{amount}}",
     "button": {
       "cta": {
-        "monthly": "毎月{{amount}} を寄付する",
+        "monthly": "毎月「{{amount}} 」に寄付する",
         "oneoff": "寄付する{{amount}}"
       }
     },
@@ -129,13 +134,13 @@
         "weekly": "月1回にする？"
       },
       "each": {
-        "monthly": "各週",
+        "monthly": "毎月",
         "oneoff": "一度",
-        "weekly": "毎月"
+        "weekly": "毎週"
       },
       "feedback": {
         "monthly": "寄付する{{amount}} {{frequency}}",
-        "oneoff": "寄付する{{amount}}"
+        "oneoff": "寄付をします{{amount}}"
       },
       "monthly": "毎月",
       "oneoff": "一旦",
@@ -143,29 +148,29 @@
       "yearly": "毎年"
     },
     "iban": "IBAN",
-    "intro": "寄付先{{campaign}}",
-    "payment": "支払い",
+    "intro": "寄付はこちら{{org}}",
+    "payment": "お支払い",
     "payment_methods": {
       "card": "カード",
       "default": "寄付する",
       "intro": "どのように寄付をしますか？",
       "paypal": "ペイパル",
-      "sepa": "セパ",
+      "sepa": "SEPA",
       "title": "支払方法"
     },
     "thanks": "寄付をありがとうございました。",
     "to": "寄付先{{organisation}}"
   },
   "email": {
-    "invalid_domain": "{{domain}} メール受信不可",
-    "salutation": "拝啓",
-    "salutation_female": "Dear {{target.name}}様",
+    "invalid_domain": "{{domain}} メールを受信できない",
+    "salutation": "ご担当者様{{target.last_name}}",
+    "salutation_female": "拝啓、○○様{{target.last_name}}",
     "salutation_info": "(送信前に受信者の名前が入ります）。",
-    "salutation_male": "親愛なる {{target.name}}へ",
+    "salutation_male": "○○様{{target.last_name}}",
     "salutation_placeholder": "拝啓 [受取人]様"
   },
   "error": {
-    "date": "フォーマットはDD.MM.YYYYです。"
+    "date": "形式は「DD.MM.YYYY」にしてください"
   },
   "gender": {
     "female": "女性",
@@ -174,56 +179,56 @@
     "trans": "ノンバイナリー"
   },
   "image": {
-    "addSticker": "シールを貼る",
+    "addSticker": "ステッカーを追加する",
     "addStickerTitle": "クリック/タップで写真にステッカーを追加",
-    "benefit": "次のステップで共有できる画像を追加して送信すると、よりインパクトのあるアクションになります。",
+    "benefit": "送信する画像を追加すると（次のステップで共有することもできます）、そのアクションのインパクトがさらに高まります",
     "options": "をしたいですか？",
     "publish": "良さそうですね、出版!",
     "select": "絵を選ぶ",
-    "takeTitle": "スマホで撮影する",
+    "takeTitle": "スマホで写真を撮ってください",
     "upload": "写真をアップロードする",
     "wanttoadd": "画像を追加しますか？"
   },
   "no": "ノー",
   "party": "パーティー",
-  "party_helper": "パーティーチップをクリックすると、すべてのメンバーが選択されます。",
+  "party_helper": "パーティーチップをクリックすると、そのメンバー全員が選択されます",
   "phone": {
-    "INVALID_COUNTRY": "国コードの欠落または無効",
-    "INVALID_LENGTH": "無効な長さ",
+    "INVALID_COUNTRY": "国コードが欠落しているか、無効です",
+    "INVALID_LENGTH": "長さが不正です",
     "MISSING": "必須項目",
-    "NOT_A_NUMBER": "無効な電話番号",
-    "TOO_LONG": "長すぎる数字",
-    "TOO_SHORT": "短すぎる数字"
+    "NOT_A_NUMBER": "電話番号が無効です",
+    "TOO_LONG": "数字が長すぎます",
+    "TOO_SHORT": "数字が短すぎます"
   },
   "postcode": {
-    "notFound": "この郵便番号はあなたの国には存在しないようです。",
-    "wrongLength": "あなたの国で予想される{{length}} の期間"
+    "notFound": "この郵便番号は、お住まいの国には存在しないようです",
+    "wrongLength": "お住まいの国における{{length}} の予想所要時間"
   },
   "progress": {
-    "donate": "{{total}} が寄付をしました。に行ってみよう。{{goal}}",
-    "email": "{{total}} はメールを送信しました。に行ってみましょう。{{goal}}",
-    "pledge": "{{total}} を誓った。それでは{{goal}}",
-    "register": "{{total}} が登録されています。に行ってみましょう。{{goal}}",
-    "share": "{{total}} が共有しました。に行ってみましょう。{{goal}}",
-    "sign": "{{total}} がサインしました。に行ってみよう。{{goal}}",
-    "twitter": "{{total}} がツッコミを入れました。に行ってみましょう。{{goal}}"
+    "donate": "{{total}} 寄付しました。",
+    "email": "{{total}} メールを送りました。",
+    "pledge": "{{total}} 約束した。",
+    "register": "{{total}} 登録済みです。",
+    "share": "{{total}} 共有しました。",
+    "sign": "{{total}} 署名しました。",
+    "twitter": "{{total}} ツイートした。"
   },
   "progressGoal": {
-    "default": "さあ、始めよう{{goal}}",
-    "sign": "に行こう。{{goal}}"
+    "default": "それでは、本題に入りましょう{{goal}}",
+    "sign": "さあ、行こう{{goal}}"
   },
-  "read more": "読み替える",
+  "read more": "続きを読む",
   "region": "地域",
   "register": "私の名前を追加",
   "reminder": {
-    "intro": "私たちは、あなたの政府が多くの情報を求めていることを知っています。後日、フォームへの記入を促すメールを1通お送りします。"
+    "intro": "ご承知の通り、政府から多くの情報の提供が求められています。後日、フォームへの記入をお忘れにならないよう、リマインダーメールを1通お送りいたします。"
   },
   "required": "要",
   "required field": "必須項目",
   "salutations": {
-    "f": "拝啓{{target.name}}",
-    "m": "拝啓{{target.name}}",
-    "other": "拝啓{{target.name}}"
+    "f": "○○様{{name}}",
+    "m": "○○様{{name}}",
+    "other": "拝啓{{name}}"
   },
   "select_all": "すべて選択",
   "select_options": "最大で{{opt}}件選択できます",
@@ -237,10 +242,10 @@
       "secure": "確保"
     }
   },
-  "submit": "投稿する",
+  "submit": "送信",
   "supporter": {
-    "greeting": "ようこそ{{firstname}} ！",
-    "not_you": "じゃなくて？",
+    "greeting": "{{firstname}} さん、ようこそ！",
+    "not_you": "君じゃないの？",
     "welcome": "おかえりなさい、{{firstname}}!"
   },
   "supporterHint": "{{name}}, {{area}}",
@@ -248,23 +253,23 @@
   "target": {
     "country": {
       "empty": "他の国を選択し、連絡する人がいない。{{country}}",
-      "undefined": "国を選択"
+      "undefined": "国を選択してください"
     },
-    "missing": "の中から1つ以上選んでください。{{total}}",
+    "missing": "以下のうち、少なくとも1つを選択してください{{total}}",
     "postcode": {
       "empty": "での連絡先がない{{area}}",
-      "undefined": "郵便番号を入力"
+      "undefined": "郵便番号を入力してください"
     },
-    "random_one": "{{total}} 最も重要なターゲットのひとつを選んだ。",
-    "random_other": "{{total}} 最重要ターゲットの厳選{{count}}",
+    "random_one": "当社の「{{total}} 」における最重要ターゲットの一つに選定されました",
+    "random_other": "当社の「{{total}} 」における最重要ターゲットの中から選りすぐりの{{count}}",
     "selected": "{{total}} 選り抜き"
   },
   "twitter": {
-    "actionText": "アクションテキスト",
+    "actionText": "actionText",
     "again": "他の人につぶやく",
     "choice": "次にやりたいことは何ですか？",
     "instruction": "新しいウィンドウ（twitter.com）でツイート送信を完了してください。",
-    "organisation": "あなたの組織のTwitterアカウント",
+    "organisation": "貴組織のTwitterアカウント",
     "screenName": "Twitterアカウント"
   },
   "unknown postcode": "不明な郵便番号",
