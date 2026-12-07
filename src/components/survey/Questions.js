@@ -218,6 +218,8 @@ const TextQuestion = ({ json, form }) => {
         inputProps={{
           maxLength: json.maxCharacters || 100,
         }}
+        // update the error (and its count) while the user is fixing the text
+        onChange={() => errorMessage && form.trigger(json.attributeName)}
         validate={value => {
           if (checkEmoji && hasEmoji(value))
             return t(
