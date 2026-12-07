@@ -204,6 +204,8 @@ const TextQuestion = ({ json, form }) => {
   const labelInside = json.title.length <= 30;
   const checkEmoji = json.checkEmoji ?? true; // EUSurvey seems to reject emojis
   const errorMessage = form.formState.errors[json.attributeName]?.message;
+  const length = surveyLength(form.watch(json.attributeName));
+  const tooLong = json.maxCharacters && length > json.maxCharacters;
   const suggestion = t("campaign:survey." + json.id, "");
   return (
     <Box className={classes.elementMarginTop}>
@@ -218,6 +220,7 @@ const TextQuestion = ({ json, form }) => {
         inputProps={{
           maxLength: json.maxCharacters || 100,
         }}
+        error={!!(errorMessage || tooLong)} // red as soon as it's too long
         // update the error (and its count) while the user is fixing the text
         onChange={() => errorMessage && form.trigger(json.attributeName)}
         validate={value => {
@@ -238,8 +241,7 @@ const TextQuestion = ({ json, form }) => {
         }}
         helperText={
           errorMessage ||
-          (!labelInside &&
-            `${surveyLength(form.watch(json.attributeName))}/${json.maxCharacters || 100} characters`)
+          (!labelInside && `${length}/${json.maxCharacters || 100} characters`)
         }
       />
       {suggestion && (
