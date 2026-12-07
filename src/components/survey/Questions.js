@@ -15,6 +15,7 @@ import { useTranslation } from "react-i18next";
 import { hasEmoji } from "@lib/text";
 import Select from "@components/field/Select";
 import { validateAndFocus } from "./EUSurvey";
+import { Alert, AlertTitle } from "@material-ui/lab";
 
 const useStyles = makeStyles(theme => ({
   elementMarginTop: props => ({
@@ -203,6 +204,7 @@ const TextQuestion = ({ json, form }) => {
   const labelInside = json.title.length <= 30;
   const checkEmoji = json.checkEmoji ?? true; // EUSurvey seems to reject emojis
   const errorMessage = form.formState.errors[json.attributeName]?.message;
+  const suggestion = t("campaign:survey." + json.id, "");
   return (
     <Box className={classes.elementMarginTop}>
       {!labelInside && <FormLabel component="legend">{json.title}</FormLabel>}
@@ -230,6 +232,12 @@ const TextQuestion = ({ json, form }) => {
             `${(form.watch(json.attributeName) || "").length}/${json.maxCharacters || 100} characters`)
         }
       />
+      {suggestion && (
+        <Alert severity="info" title="suggestion">
+          <AlertTitle>some talking points for you</AlertTitle>
+          {suggestion}
+        </Alert>
+      )}
     </Box>
   );
 };
