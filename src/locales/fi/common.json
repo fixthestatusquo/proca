@@ -29,7 +29,7 @@
   "Your message": "Viestisi",
   "action": {
     "consultation": "Lähetä",
-    "default": "Ryhdy toimiin",
+    "default": "Ryhdy toimeen",
     "donate": "Lahjoita",
     "eci": "eci",
     "email": "Lähetä sähköpostia",
@@ -42,26 +42,31 @@
     "share": "Jaa",
     "sign": "Allekirjoita",
     "stayInformed": "Liity jakelulistalle",
-    "takeAction": "Ryhdy toimeen!",
+    "takeAction": "Ryhdy toimeen",
     "twitter": "Tweet"
   },
   "ai": {
+    "another": "Anna minulle toinen",
     "button": "Auta minua kirjoittamaan se",
-    "tip": "Voit lisätä tähän luettelomerkkejä tekstin luomista varten ja napsauttaa painiketta ”{{button}} ” tai kirjoittaa viestin itse",
-    "loading": "Tekoäly työssä",
     "check": "Tekoäly kirjoitti tämän viestin, kehotamme sinua lukemaan sen ja muokkaamaan sitä sen vaikutuksen maksimoimiseksi.",
-    "another": "Anna minulle toinen"
+    "emoji": "Emojeja ei voi lähettää. Poista ne, jotta voit jatkaa.",
+    "error": "Tekoäly ei pystynyt kirjoittamaan viestiä. Yritä uudelleen tai kirjoita viesti itse.",
+    "loading": "Tekoäly työssä",
+    "talkingPoint": "Tässä muutamia keskustelunaiheita sinulle",
+    "tip": "Voit lisätä tähän luettelomerkkejä tekstin luomista varten ja napsauttaa painiketta ”{{button}} ” tai kirjoittaa viestin itse",
+    "too_long": "Tekstisi on liian pitkä ({{count}}/{{max}}), lyhennä sitä",
+    "wait": "Odota, kunnes tekoäly on saanut kirjoittamisen valmiiksi"
   },
   "camera": {
     "start": "käynnistä kamera",
     "take": "Ota kuva",
-    "take-another": "Ota toinen"
+    "take-another": "Ota vielä yksi"
   },
   "closed": "##Kiitos {{total}} tukijoille!\n\nOlemme lopettaneet tämän toiminnan, mutta työmme ei lopu tähän, joten **jätä sähköpostiosoitteesi, jotta pysyt ajan tasalla seuraavista vaiheista**.",
   "confirm": "Oletko varma?",
   "consent": {
     "actionConfirmed": "Toiminta vahvistettu",
-    "actionRejected": "Toimenpide peruutettiin onnistuneesti",
+    "actionRejected": "Toiminto peruutettiin onnistuneesti",
     "button": {
       "opt-in": "ja vastaanottaa tietoja",
       "opt-out": "eikä pidä minua ajan tasalla"
@@ -73,26 +78,26 @@
         "opt-out": "Ei, ei päivityksiä, kiitos"
       }
     },
-    "confirm": "<0> Oletko varma? </0> <1> Valitsemalla Ei, et pysty selvittämään, onko tämä kampanja onnistunut vai onko meidän tehtävä muita toimia yhdessä sen voittamiseksi. Jos valitset Kyllä, pidämme sinut ajan tasalla tästä ja muista kiireellisistä kampanjoistamme. </1> <2> Voit peruuttaa tilauksen milloin tahansa. </2>",
-    "confirmAction": "Olemme lähettäneet vahvistuslinkin sähköpostitse seuraavaan osoitteeseen:\n {{email}}\nPyydämme sinua noutamaan sähköpostiviestin heti ja klikkaamaan sen sisältämää linkkiä (tarkista roskapostikansiosi!).\n Vasta sen jälkeen toimintasi lasketaan!\nVahvistuksesi on ratkaisevan tärkeä toiminnan poliittisen painoarvon kannalta. Näin taataan, että jokaisen lähetyksen takana on oikea henkilö. Odotamme vahvistustasi...",
+    "confirm": "<0>Oletko varma?</0><1>Jos valitset ”Ei”, et voi selvittää, onko tämä kampanja menestyksekäs vai tarvitsemmeko vielä lisää yhteisiä toimia sen voittamiseksi. Jos valitset ”Kyllä”, pidämme sinut ajan tasalla tästä ja muista kiireellisistä kampanjoistamme.</1><2>Voit peruuttaa tilauksen milloin tahansa.</2>",
+    "confirmAction": "Ota sähköposti heti esiin ja napsauta siinä olevaa linkkiä (tarkista roskapostikansiosi!).\nVasta sitten toimintasi otetaan huomioon!\nVahvistuksesi on ratkaisevan tärkeää toiminnan poliittisen painoarvon kannalta. Se takaa, että jokaisen lähetyksen takana on oikea ihminen. Odotamme vahvistustasi...",
     "confirmOptIn": "Muista tarkistaa postilaatikkosi (myös roskapostikansiosi!) ja vahvistaa sähköpostitilauksesi.",
-    "emailSent": "Lähetimme sinulle sähköpostia osoitteeseen {email}!",
+    "emailSent": "Lähetimme sinulle sähköpostia osoitteeseen {{email}}!",
     "implicit": "Lähetä tämä lomake saadaksesi sähköpostia {{name}}",
-    "intro": "Hyväksyn, että {{name}} ottaa minuun yhteyttä tärkeistä kampanjoista",
-    "opt-in": "Kyllä, pidä minut ajan tasalla sähköpostitse",
-    "opt-in-both": "Kyllä, haluan {{partner}} ja {{lead}} pitää minut ajan tasalla sähköpostitse",
+    "intro": "Lue lisää kampanjoistamme, toimistamme ja {{campaign}} -hankkeen edistymisestä",
+    "opt-in": "Kyllä, haluan, että {{partner}} pitää minut ajan tasalla sähköpostitse",
+    "opt-in-both": "Kyllä, haluan, että {{partner}} ja {{lead}} pitävät minut ajan tasalla sähköpostitse",
     "opt-out": "Ei, älä lähetä minulle sähköpostia tai pidä minua ajan tasalla tulevaisuudessa",
     "optInConfirmed": "Tilaus vahvistettu",
     "processing": "Henkilötietosi suojataan asianmukaisesti eikä niitä jaeta eteenpäin kolmansille osapuolille. Allekirjoitamalla vetoomuksen hyväksyt tietojesi ja evästeiden käytön <1> tietosuojaselosteemme </1> mukaisesti",
     "processing-nocookie": "Henkilötietosi pidetään yksityisinä ja turvallisesti. Lähettämällä tietoja hyväksyt tietojen ja evästeiden käytön <1> tietosuojakäytäntömme </1> mukaisesti",
     "required": "Osallistuminen edellyttää suostumustasi"
   },
-  "customize_text": "Kannustamme sinua lukemaan ja muokkaamaan sitä, jotta sen vaikutus olisi mahdollisimman suuri.",
+  "customize_text": "Kannustamme sinua lukemaan tämän ja mukauttamaan sitä, jotta sen vaikutus olisi mahdollisimman suuri",
   "date": {
-    "error": "virheellinen päivämäärä. format: MM.VVVV"
+    "error": "Päivämäärä ei kelpaa. Muoto: PP.KK.VVVV"
   },
   "dateFormat": "PP/KK/VVVV",
-  "dialogTitle": "Pidä minut ajan tasalla kampanjasta",
+  "dialogTitle": "Pitäkää minut ajan tasalla kampanjasta",
   "donation": {
     "amount": {
       "change": "Muutosmäärä",
@@ -119,7 +124,7 @@
     },
     "form": {
       "error": {
-        "minimum": "Vähimmäislahjoitus on {{ampount}}"
+        "minimum": "Lahjoituksen vähimmäismäärä on {{amount}}"
       }
     },
     "frequency": {
@@ -131,11 +136,11 @@
       "each": {
         "monthly": "joka kuukausi",
         "oneoff": "Kun",
-        "weekly": "vuosittain"
+        "weekly": "joka viikko"
       },
       "feedback": {
         "monthly": "Minä lahjoitan {{amount}} {{frequency}}",
-        "oneoff": "Lahjoitan {{amount}}"
+        "oneoff": "Teen lahjoituksen {{amount}}"
       },
       "monthly": "kuukausittain",
       "oneoff": "ainutkertainen",
@@ -143,12 +148,12 @@
       "yearly": "vuosittain"
     },
     "iban": "iban",
-    "intro": "Lahjoita osoitteeseen {{campaign}}",
+    "intro": "Lahjoita {{org}}",
     "payment": "Maksu",
     "payment_methods": {
       "card": "Kortti",
       "default": "Lahjoita",
-      "intro": "Miten haluat lahjoittaa?",
+      "intro": "Miten haluat tehdä lahjoituksen?",
       "paypal": "PayPal",
       "sepa": "SEPA",
       "title": "Maksutapa"
@@ -158,14 +163,14 @@
   },
   "email": {
     "invalid_domain": "{{domain}} ei voi vastaanottaa sähköposteja",
-    "salutation": "Hyvä herra/rouva",
-    "salutation_female": "Hyvä {{target.name}}",
+    "salutation": "Arvoisa herra/rouva {{target.last_name}}",
+    "salutation_female": "Arvoisa rouva {{target.last_name}}",
     "salutation_info": "(nimi laitetaan ennen lähettämistä)",
-    "salutation_male": "Hyvä {{target.name}}",
+    "salutation_male": "Arvoisa herra {{target.last_name}}",
     "salutation_placeholder": "Hyvä [vastaanottaja],"
   },
   "error": {
-    "date": "Muodon pitäisi olla DD.MM.YYYY."
+    "date": "muodon tulisi olla PP.KK.VVVV"
   },
   "gender": {
     "female": "Nainen",
@@ -174,30 +179,30 @@
     "trans": "Ei-binäärinen"
   },
   "image": {
-    "addSticker": "lisätä tarroja",
+    "addSticker": "lisää tarroja",
     "addStickerTitle": "Lisää tarra valokuvaan napsauttamalla sitä",
-    "benefit": "Lähetettävän kuvan lisääminen - jonka voit jakaa seuraavassa vaiheessa - tekisi toiminnastasi vaikuttavamman.",
+    "benefit": "Jos lisäisit lähetettävään viestiin kuvan – jonka voit jakaa seuraavassa vaiheessa – tekosi olisi vaikuttavampi",
     "options": "Haluaisitko",
     "publish": "Näyttää hyvältä, julkaise!",
     "select": "valitse kuvasi",
-    "takeTitle": "Ota kuva puhelimella",
+    "takeTitle": "Ota kuva puhelimellasi",
     "upload": "Lataa kuva",
     "wanttoadd": "Haluatko lisätä kuvan?"
   },
   "no": "ei",
-  "party": "Puolue",
-  "party_helper": "Valitse kaikki sen jäsenet valitsemalla puolueen siru.",
+  "party": "Juhla",
+  "party_helper": "Napsauta puolueen merkkiä valitaksesi kaikki sen jäsenet",
   "phone": {
     "INVALID_COUNTRY": "puuttuva tai virheellinen maakoodi",
-    "INVALID_LENGTH": "Virheellinen pituus",
+    "INVALID_LENGTH": "Pituus ei ole sallittu",
     "MISSING": "pakollinen kenttä",
     "NOT_A_NUMBER": "Virheellinen puhelinnumero",
-    "TOO_LONG": "numero liian pitkä",
-    "TOO_SHORT": "numero liian lyhyt"
+    "TOO_LONG": "numero on liian pitkä",
+    "TOO_SHORT": "numero on liian lyhyt"
   },
   "postcode": {
-    "notFound": "Tätä postinumeroa ei näytä olevan olemassa maassasi.",
-    "wrongLength": "{{length}} odotettu kesto maassasi"
+    "notFound": "Tätä postinumeroa ei näytä olevan maassasi",
+    "wrongLength": "{{length}} in arvioitu kesto maassasi"
   },
   "progress": {
     "donate": "{{total}} ovat lahjoittaneet.",
@@ -212,18 +217,18 @@
     "default": "Mennään osoitteeseen {{goal}}",
     "sign": "Tavoite: {{goal}}"
   },
-  "read more": "Lue lisää",
+  "read more": "lue lisää",
   "region": "Alue",
   "register": "Lisää nimeni",
   "reminder": {
-    "intro": "Tiedämme, että hallituksenne pyytää paljon tietoja. Lähetämme sinulle yhden sähköpostiviestin, joka muistuttaa sinua täyttämään lomakkeen myöhemmin."
+    "intro": "Tiedämme, että hallituksenne pyytää paljon tietoja. Lähetämme sinulle yhden sähköpostiviestin muistuttaaksemme sinua täyttämään lomakkeen myöhemmin"
   },
   "required": "Täytä tämä kenttä",
   "required field": "Pakollinen kenttä",
   "salutations": {
-    "f": "Ms.",
-    "m": "Mr.",
-    "other": "Muut"
+    "f": "Arvoisa herra {{name}}",
+    "m": "Arvoisa rouva, {{name}}",
+    "other": "Hyvä {{name}}"
   },
   "select_all": "Valitse kaikki",
   "select_options": "Voit valita enintään {{opt}}",
@@ -239,24 +244,24 @@
   },
   "submit": "Lähetä",
   "supporter": {
-    "greeting": "Tervetuloa {{firstname}}!",
+    "greeting": "Tervetulo {{firstname}}!",
     "not_you": "etkö sinä?",
     "welcome": "Tervetuloa takaisin {{firstname}}!"
   },
   "supporterHint": "{{name}}, {{area}}",
-  "survey": "Tutkimus",
+  "survey": "Kysely",
   "target": {
     "country": {
       "empty": "Valitse toinen maa, ei ole ketään, johon ottaa yhteyttä {{country}}.",
       "undefined": "Valitse maa"
     },
-    "missing": "Valitse vähintään yksi seuraavista {{total}}",
+    "missing": "Valitse vähintään yksi seuraavista: {{total}}",
     "postcode": {
       "empty": "ei ole ketään, johon ottaa yhteyttä {{area}}",
-      "undefined": "Kirjoita postinumerosi"
+      "undefined": "Syötä postinumero"
     },
-    "random_one": "Valittu yksi tärkeimmistä kohteistamme {{total}}...",
-    "random_other": "Valitut {{count}} {{total}} tärkeimmistä kohteistamme.",
+    "random_one": "Valittu yhdeksi tärkeimmistä kohteistamme {{total}}",
+    "random_other": "Valikoituja {{count}} -sivuston {{total}} tärkeimpiä kohteitamme",
     "selected": "{{total}} valitut"
   },
   "twitter": {
