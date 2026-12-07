@@ -20,8 +20,8 @@
   "Other": "Autres",
   "Phone": "Téléphone",
   "Postal Code": "Code postal",
-  "Salutation": "Salutation",
-  "Shareable link": "Lien partageable",
+  "Salutation": "Formule d’appel",
+  "Shareable link": "Lien à partager",
   "Sorry, we couldn't save": "Désolés, nous n'avons pas pu sauvegarder",
   "Street": "Rue",
   "Subject": "Objet",
@@ -29,35 +29,40 @@
   "Your message": "Votre message",
   "action": {
     "consultation": "Envoyer",
-    "default": "Agir",
+    "default": "Agissez!",
     "donate": "Faire un don",
     "eci": "eci",
     "email": "Envoyer un courriel",
     "join": "Rejoignez",
-    "pledge": "S'engager maintenant !",
+    "pledge": "Faites un don dès maintenant!",
     "register": "Registre",
     "remindeSent": "Rappel envoyé",
-    "reminder": "Rappelez-moi plus tard",
+    "reminder": "Rappelle-le-moi plus tard",
     "reminderEmail": "Rappelez-moi par e-mail",
     "share": "Partager",
     "sign": "Signe",
-    "stayInformed": "Restez informé",
-    "takeAction": "Passez à l'action !",
+    "stayInformed": "Restez à l'affût",
+    "takeAction": "Agissez!",
     "twitter": "Tweet"
   },
   "ai": {
+    "another": "Donnez-m'en un autre",
     "button": "Aidez-moi à l'écrire",
-    "tip": "Vous pouvez insérer ici des puces pour la rédaction de texte, puis cliquer sur le bouton «{{button}} » ou rédiger vous-même un message.",
-    "loading": "L'IA au travail",
     "check": "Une IA a écrit ce message, nous vous encourageons à le lire et à le personnaliser pour en maximiser l'impact.",
-    "another": "Donnez-m'en un autre"
+    "emoji": "Les emojis ne peuvent pas être soumis. Supprimez-les pour continuer.",
+    "error": "L'IA n'a pas pu rédiger le message. Veuillez réessayer ou le rédiger vous-même.",
+    "loading": "L'IA au travail",
+    "talkingPoint": "Voici quelques points à aborder",
+    "tip": "Vous pouvez insérer ici des puces pour la rédaction de texte, puis cliquer sur le bouton «{{button}} » ou rédiger vous-même un message.",
+    "too_long": "Votre texte est trop long ({{count}}/{{max}}), veuillez le raccourcir",
+    "wait": "Veuillez patienter jusqu’à ce que l’IA ait fini d’écrire"
   },
   "camera": {
     "start": "démarrer la caméra",
     "take": "Prenez une photo",
     "take-another": "Prends-en un autre."
   },
-  "closed": "##Merci à {{total}} supporters !\n\nNous avons clôturé cette action, mais notre travail ne s'arrête pas là, alors s'il vous plaît **laissez votre email pour rester informé des prochaines étapes**.",
+  "closed": "##Merci aux partisans d’ {{total}}!\n\nNous avons mis fin à cette campagne, mais notre travail ne s’arrête pas là. N’hésitez donc pas à **laisser votre adresse courriel pour rester au courant des prochaines étapes**",
   "confirm": "Vous êtes sûr ?",
   "consent": {
     "actionConfirmed": "Action confirmée",
@@ -87,7 +92,7 @@
     "processing-nocookie": "Vos informations personnelles seront conservées de manière privée et sécurisée. En soumettant les informations vous acceptez l'utilisation de vos données en accord avec notre <1>politique de confidentialité</1>",
     "required": "Votre consentement est nécessaire pour participer"
   },
-  "customize_text": "Nous vous encourageons à le lire et à le personnaliser afin d'en maximiser l'impact.",
+  "customize_text": "Nous vous invitons à le lire et à l'adapter afin d'en maximiser l'impact.",
   "date": {
     "error": "date invalide. format : JJ.MM.AAAA"
   },
@@ -107,7 +112,7 @@
     },
     "error": {
       "card": {
-        "missing": "Le numéro de la carte de crédit est manquant"
+        "missing": "Le numéro de carte de crédit est manquant"
       },
       "form": {
         "invalid": {
@@ -119,7 +124,7 @@
     },
     "form": {
       "error": {
-        "minimum": "Le don minimum est de {{amount}}"
+        "minimum": "Le montant minimal du don est de {{amount}}"
       }
     },
     "frequency": {
@@ -131,7 +136,7 @@
       "each": {
         "monthly": "chaque mois",
         "oneoff": "Une fois",
-        "weekly": "chaque année"
+        "weekly": "chaque semaine"
       },
       "feedback": {
         "monthly": "Je fais un don {{amount}} {{frequency}}",
@@ -143,7 +148,7 @@
       "yearly": "annuel"
     },
     "iban": "IBAN",
-    "intro": "Faire un don à {{campaign}}",
+    "intro": "Faites un don à {{org}}",
     "payment": "Paiement",
     "payment_methods": {
       "card": "Carte",
@@ -158,14 +163,14 @@
   },
   "email": {
     "invalid_domain": "{{domain}} ne peut pas recevoir de courriels",
-    "salutation": "Cher monsieur/madame",
-    "salutation_female": "Cher {{target.name}}",
+    "salutation": "Madame, Monsieur, {{target.last_name}}",
+    "salutation_female": "Chère Madame, {{target.last_name}}",
     "salutation_info": "(le nom sera mis avant l'envoi)",
-    "salutation_male": "Cher {{target.name}}",
+    "salutation_male": "Cher Monsieur {{target.last_name}}",
     "salutation_placeholder": "Cher [destinataire],"
   },
   "error": {
-    "date": "le format doit être DD.MM.YYYY"
+    "date": "Le format doit être JJ.MM.AAAA"
   },
   "gender": {
     "female": "Femme",
@@ -180,24 +185,24 @@
     "options": "Souhaitez-vous",
     "publish": "Ça a l'air bien, publie !",
     "select": "choisissez votre photo",
-    "takeTitle": "Prenez une photo avec votre téléphone",
+    "takeTitle": "Prends une photo avec ton cellulaire",
     "upload": "Télécharger une image",
-    "wanttoadd": "Voulez-vous ajouter une image ?"
+    "wanttoadd": "Voulez-vous ajouter une image?"
   },
   "no": "pas de",
-  "party": "Parti",
-  "party_helper": "Cliquez sur une puce de parti pour sélectionner tous ses membres.",
+  "party": "Fête",
+  "party_helper": "Cliquez sur un jeton de groupe pour sélectionner tous ses membres",
   "phone": {
-    "INVALID_COUNTRY": "code pays manquant ou invalide",
+    "INVALID_COUNTRY": "code de pays manquant ou invalide",
     "INVALID_LENGTH": "Longueur non valide",
     "MISSING": "champ obligatoire",
-    "NOT_A_NUMBER": "Numéro de téléphone invalide",
+    "NOT_A_NUMBER": "Numéro de téléphone non valide",
     "TOO_LONG": "numéro trop long",
-    "TOO_SHORT": "nombre trop court"
+    "TOO_SHORT": "numéro trop court"
   },
   "postcode": {
-    "notFound": "ce code postal ne semble pas exister dans votre pays",
-    "wrongLength": "durée prévue de {{length}} pour votre pays"
+    "notFound": "Ce code postal ne semble pas exister dans votre pays.",
+    "wrongLength": "durée prévue de l’ {{length}} ation pour votre pays"
   },
   "progress": {
     "donate": "{{total}} ont fait des dons.",
@@ -212,7 +217,7 @@
     "default": "Allons à {{goal}}",
     "sign": "Objectif : {{goal}}"
   },
-  "read more": "en savoir plus",
+  "read more": "En savoir plus",
   "region": "Région",
   "register": "Ajouter mon nom",
   "reminder": {
@@ -221,9 +226,9 @@
   "required": "Veuillez remplir ce champ",
   "required field": "Champ obligatoire",
   "salutations": {
-    "f": "Mme.",
-    "m": "Monsieur.",
-    "other": "Autre"
+    "f": "Cher Monsieur, {{name}}",
+    "m": "Chère Madame, {{name}}",
+    "other": "Cher {{name}}"
   },
   "select_all": "Tout sélectionner",
   "select_options": "Vous pouvez sélectionner jusqu'à {{opt}}",
@@ -239,24 +244,24 @@
   },
   "submit": "Soumettre",
   "supporter": {
-    "greeting": "Bienvenue {{firstname}}!",
-    "not_you": "pas vous ?",
+    "greeting": "Bienvenue, {{firstname}}!",
+    "not_you": "Ce n’est pas toi?",
     "welcome": "Bienvenue à nouveau {{firstname}} !"
   },
   "supporterHint": "{{name}}, {{area}}",
-  "survey": "Enquête",
+  "survey": "Sondage",
   "target": {
     "country": {
       "empty": "Sélectionnez un autre pays, il n'y a personne à contacter en {{country}}",
-      "undefined": "Sélectionner un pays"
+      "undefined": "Choisissez un pays"
     },
-    "missing": "Sélectionnez au moins un des éléments suivants {{total}}",
+    "missing": "Choisissez au moins 1 parmi {{total}}",
     "postcode": {
       "empty": "il n'y a personne à contacter en {{area}}",
-      "undefined": "Saisissez votre code postal"
+      "undefined": "Entrez votre code postal"
     },
-    "random_one": "Sélectionné l'un des objectifs les plus importants de notre site {{total}}",
-    "random_other": "Sélection de {{count}} de nos {{total}} cibles les plus importantes",
+    "random_one": "L’une de nos cibles les plus importantes {{total}}",
+    "random_other": "{{count}} s choisies concernant nos cibles les plus importantes {{total}}",
     "selected": "{{total}} sélectionné"
   },
   "twitter": {
@@ -265,7 +270,7 @@
     "choice": "Que voulez-vous faire ensuite ?",
     "instruction": "Veuillez terminer l'envoi du tweet dans la nouvelle fenêtre (sur twitter.com)",
     "organisation": "Compte twitter de votre organisation",
-    "screenName": "Compte Twitter"
+    "screenName": "compte Twitter"
   },
   "unknown postcode": "code postal inconnu",
   "url": "Site Web de l'organisation",
