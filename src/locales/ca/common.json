@@ -3,7 +3,7 @@
   "Amount": "Quantitat",
   "Another": "Un altre",
   "Birthdate": "Data de naixement",
-  "City": "ciutat",
+  "City": "Ciutat",
   "Comment": "Comentari",
   "Copied!": "Copiat!",
   "Copy to clipboard": "Còpia al porta-retalls",
@@ -12,7 +12,7 @@
   "Download explanation": "El vostre document ja està a punt, també us l’enviarem per correu electrònic.",
   "Email": "Correu electrònic",
   "First name": "Nom",
-  "Language": "Llenguatge",
+  "Language": "Llengua",
   "Last name": "Cognoms",
   "Locality": "Localitat",
   "Next": "Següent",
@@ -23,7 +23,7 @@
   "Salutation": "Salutació",
   "Shareable link": "Enllaç compartible",
   "Sorry, we couldn't save": "No hem pogut desar",
-  "Street": "carrer",
+  "Street": "Carrer",
   "Subject": "Assignatura",
   "Thank you": "Gràcies",
   "Your message": "El teu missatge",
@@ -32,36 +32,41 @@
     "default": "Actua",
     "donate": "Dona",
     "eci": "eci",
-    "email": "Enviar un correu electrònic",
+    "email": "Envia un correu electrònic",
     "join": "Uneix-te",
-    "pledge": "Fes el teu compromís ara!",
+    "pledge": "Compromís ara!",
     "register": "Registrar-se",
     "remindeSent": "Recordatori enviat",
     "reminder": "Recorda-m'ho més tard",
     "reminderEmail": "Recorda'm per correu electrònic",
-    "share": "Compartir",
+    "share": "Comparteix",
     "sign": "Signe",
-    "stayInformed": "Manteniu-vos informat",
-    "takeAction": "Actuar!",
+    "stayInformed": "Mantingueu-vos informats",
+    "takeAction": "Actua",
     "twitter": "Tuitejar"
   },
   "ai": {
+    "another": "Genera'n un altre",
     "button": "Ajuda'm a escriure-ho",
-    "tip": "Podeu inserir punts de bala per a la creació de text aquí i fer clic al botó \"{{button}}\" o escriure un missatge vosaltres mateixos.",
-    "loading": "IA en acció",
     "check": "Una IA ha escrit aquest missatge, t'animem a llegir-lo i personalitzar-lo per maximitzar-ne l'impacte.",
-    "another": "Genera'n un altre"
+    "emoji": "Els emojis no es poden enviar. Elimina'ls per continuar.",
+    "error": "L'IA no ha pogut escriure el missatge, si us plau, torneu-ho a provar o escriviu-lo vosaltres mateixos.",
+    "loading": "IA en acció",
+    "talkingPoint": "Alguns punts de conversa per a tu",
+    "tip": "Podeu inserir punts de bala per a la creació de text aquí i fer clic al botó \"{{button}}\" o escriure un missatge vosaltres mateixos.",
+    "too_long": "El teu text és massa llarg ({{count}}/{{max}}), si us plau, escurça'l",
+    "wait": "Si us plau, espereu que la IA hagi acabat d'escriure."
   },
   "camera": {
-    "start": "engegueu la càmera",
+    "start": "Encesa la càmera",
     "take": "Fes una foto",
-    "take-another": "Agafeu-ne un altre"
+    "take-another": "Pren-ne un altre"
   },
   "closed": "##Gràcies als seguidors de {{total}}!\n\nHem tancat aquesta acció, però el nostre treball no acaba aquí, així que si us plau **deixeu el vostre correu electrònic per estar informat sobre els propers passos**",
   "confirm": "Estàs segur?",
   "consent": {
     "actionConfirmed": "Acció confirmada",
-    "actionRejected": "L'acció s'ha cancel·lat correctament",
+    "actionRejected": "L'acció s'ha cancel·lat amb èxit",
     "button": {
       "opt-in": "i rebre informació",
       "opt-out": "i no em mantinguis informat"
@@ -73,10 +78,10 @@
         "opt-out": "No, gràcies, sense actualitzacions."
       }
     },
-    "confirm": "<0>N'esteu segur? </0><1>Si seleccioneu \"No\", no podreu esbrinar si aquesta campanya té èxit o si cal fer més accions per assolir-la. Si seleccioneu \"Sí\", us mantindrem informats sobre aquesta i altres campanyes urgents.</1><2>Podeu cancel·lar la subscripció en qualsevol moment.</2><3>Sí</3>",
-    "confirmAction": "Hem enviat un enllaç de confirmació per correu electrònic a la següent adreça:\n {{email}}\nSi us plau, recupereu el correu electrònic ara mateix i feu clic a l'enllaç que conté (comproveu la vostra carpeta de correu brossa!).\n Només així comptarà la teva acció!\nLa teva confirmació és crucial per al pes polític de l'acció. Això garanteix que hi ha una persona real darrere de cada enviament. Esperem la teva confirmació...",
+    "confirm": "<0>Estàs segur?</0><1>En seleccionar 'No', no podràs saber si aquesta campanya té èxit o si cal que fem més accions plegats per guanyar-la. Si seleccioneu 'Sí', us mantindrem informats sobre aquesta i les nostres altres campanyes urgents.</2><0>Podeu donar-vos de baixa en qualsevol moment.</0>",
+    "confirmAction": "Si us plau, obriu l'email ara mateix i feu clic a l'enllaç que conté (comproveu la carpeta de correu brossa!).\nNomés així la vostra acció comptarà!\nLa vostra confirmació és crucial per al pes polític de l'acció. Això garanteix que hi ha una persona real darrere de cada enviament. Esperarem la vostra confirmació...",
     "confirmOptIn": "No us oblideu de comprovar la vostra bústia de correu (inclosa la carpeta de correu brossa!) i confirmar la vostra subscripció per correu electrònic",
-    "emailSent": "T'hem enviat un correu electrònic a {email}!",
+    "emailSent": "T'hem enviat un correu electrònic a {{email}}!",
     "implicit": "Envieu aquest formulari per rebre correus electrònics de {{name}}",
     "intro": "Obteniu més informació sobre les nostres campanyes, accions i progrés de {{campaign}}",
     "opt-in": "Sí, vull que {{partner}} em mantingui informat per correu electrònic",
@@ -89,7 +94,7 @@
   },
   "customize_text": "Us animem a llegir-lo i personalitzar-lo per maximitzar-ne l'impacte.",
   "date": {
-    "error": "data no vàlida. format: DD.MM.AAAA"
+    "error": "data invàlida. format: DD.MM.AAAA"
   },
   "dateFormat": "DD/MM/AAAA",
   "dialogTitle": "Mantingueu-me informat de la campanya",
@@ -107,7 +112,7 @@
     },
     "error": {
       "card": {
-        "missing": "Falta el número de targeta de crèdit"
+        "missing": "Falta el número de la targeta de crèdit"
       },
       "form": {
         "invalid": {
@@ -119,7 +124,7 @@
     },
     "form": {
       "error": {
-        "minimum": "La donació mínima és {{ampount}}"
+        "minimum": "La donació mínima és {{amount}}"
       }
     },
     "frequency": {
@@ -131,7 +136,7 @@
       "each": {
         "monthly": "cada mes",
         "oneoff": "Un cop",
-        "weekly": "cada any"
+        "weekly": "cada setmana"
       },
       "feedback": {
         "monthly": "Estic donant {{amount}} {{frequency}}",
@@ -140,15 +145,15 @@
       "monthly": "mensual",
       "oneoff": "una sola",
       "weekly": "setmanalment",
-      "yearly": "anualment"
+      "yearly": "anyal"
     },
     "iban": "iban",
-    "intro": "Dona a {{campaign}}",
+    "intro": "Dona a {{org}}",
     "payment": "Pagament",
     "payment_methods": {
       "card": "Targeta",
       "default": "Dona",
-      "intro": "Com vols donar?",
+      "intro": "Com vols fer la donació?",
       "paypal": "PayPal",
       "sepa": "SEPA",
       "title": "Mètode de pagament"
@@ -157,11 +162,11 @@
     "to": "Donació a {{organisation}}"
   },
   "email": {
-    "invalid_domain": "{{domain}} no pot rebre correus electrònics",
-    "salutation": "Estimat Senyor / a",
-    "salutation_female": "Benvolgut {{target.name}}",
+    "invalid_domain": "{{domain}} No es poden rebre correus electrònics",
+    "salutation": "Benvolgut senyor/Benvolguda senyora {{target.last_name}}",
+    "salutation_female": "Benvolguda Sra. {{target.last_name}}",
     "salutation_info": "(el nom es posarà abans de l'enviament)",
-    "salutation_male": "Benvolgut {{target.name}}",
+    "salutation_male": "Benvolgut senyor {{target.last_name}}",
     "salutation_placeholder": "Benvolgut [destinatari],"
   },
   "error": {
@@ -176,9 +181,9 @@
   "image": {
     "addSticker": "afegir adhesius",
     "addStickerTitle": "Feu clic/toqueu per afegir un adhesiu a la foto",
-    "benefit": "Afegir una imatge per enviar -i que podeu compartir al següent pas- faria que la vostra acció sigui més impactant",
+    "benefit": "Afegir una imatge per enviar —i que puguis compartir al següent pas— faria que la teva acció fos més impactant.",
     "options": "T'agradaria",
-    "publish": "Té bona pinta, publica!",
+    "publish": "Sembla bé, publica!",
     "select": "tria la teva imatge",
     "takeTitle": "Fes una foto amb el teu telèfon",
     "upload": "Puja una imatge",
@@ -189,7 +194,7 @@
   "party_helper": "Feu clic en un xip de partit per seleccionar-ne tots els membres.",
   "phone": {
     "INVALID_COUNTRY": "codi de país incorrecte o no vàlid",
-    "INVALID_LENGTH": "Llargada no vàlida",
+    "INVALID_LENGTH": "Longitud no vàlida",
     "MISSING": "camp obligatori",
     "NOT_A_NUMBER": "Número de telèfon invàlid",
     "TOO_LONG": "Número massa llarg",
@@ -197,7 +202,7 @@
   },
   "postcode": {
     "notFound": "Aquest codi postal no sembla existir al vostre país.",
-    "wrongLength": "Llargada esperada d' {{length}} per al vostre país"
+    "wrongLength": "llargada esperada d {{length}} per al vostre país"
   },
   "progress": {
     "donate": "{{total}} han donat.",
@@ -212,20 +217,20 @@
     "default": "Anem a {{goal}}",
     "sign": "Volem arribar a {{goal}}"
   },
-  "read more": "Llegeix més",
+  "read more": "Llegir més",
   "region": "Regió",
   "register": "Afegeix el meu nom",
   "reminder": {
-    "intro": "Sabem que el vostre govern demana molta informació. T'enviarem un únic correu electrònic per recordar-te que has d'omplir el formulari més endavant"
+    "intro": "Sabem que el vostre govern demana molta informació. Us enviarem un sol correu electrònic per recordar-vos que ompliu el formulari més tard."
   },
   "required": "Si us plau, ompliu aquest camp",
-  "required field": "Camp necessari",
+  "required field": "camp obligatori",
   "salutations": {
-    "f": "Senyora.",
-    "m": "Sr.",
-    "other": "Altres"
+    "f": "Benvolgut senyor {{name}}",
+    "m": "Benvolguda Sra. {{name}}",
+    "other": "Benvolgut {{name}}"
   },
-  "select_all": "Selecciona-ho tot",
+  "select_all": "Selecciona tot",
   "select_options": "Podeu seleccionar fins a {{opt}}",
   "share": {
     "intro": "Genial, heu signat 👍. Per multiplicar el vostre impacte, compartiu-lo a tot arreu per assegurar-vos que tothom vegi aquesta petició🙏.",
@@ -240,7 +245,7 @@
   "submit": "Enviar",
   "supporter": {
     "greeting": "Benvingut, {{firstname}}!",
-    "not_you": "no tu?",
+    "not_you": "No tu?",
     "welcome": "Benvingut de nou {{firstname}}!"
   },
   "supporterHint": "{{name}}, {{area}}",
@@ -250,19 +255,19 @@
       "empty": "Seleccioneu un altre país, no hi ha ningú amb qui contactar a {{country}}",
       "undefined": "Seleccioneu un país"
     },
-    "missing": "Seleccioneu almenys un de {{total}}",
+    "missing": "Seleccioneu almenys 1 de {{total}}",
     "postcode": {
       "empty": "no hi ha ningú amb qui contactar a {{area}}",
       "undefined": "Introdueix el teu codi postal"
     },
-    "random_one": "Hem seleccionat un dels nostres objectius més importants {{total}}.",
-    "random_other": "S'han seleccionat {{count}} dels nostres objectius més importants {{total}}.",
+    "random_one": "Seleccionat un dels nostres objectius més importants de l' {{total}}",
+    "random_other": "{{count}} seleccionats dels nostres objectius més importants de {{total}}",
     "selected": "{{total}} seleccionat"
   },
   "twitter": {
     "actionText": "He signat. Tu també ho hauries de fer",
     "again": "Tuitejar a una altra persona",
-    "choice": "Què t'agradaria fer després?",
+    "choice": "Què t'agradaria fer a continuació?",
     "instruction": "Si us plau, completeu l'enviament del tuit a la nova finestra (a twitter.com)",
     "organisation": "El compte de Twitter de la vostra organització",
     "screenName": "Compte de Twitter"
