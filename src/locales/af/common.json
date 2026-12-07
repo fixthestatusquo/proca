@@ -46,11 +46,16 @@
     "twitter": "Tweet"
   },
   "ai": {
+    "another": "Génereer nog een",
     "button": "Help my om dit te skryf",
-    "tip": "Jy kan hier koeëlpunte invoeg vir teksgenerering en op die knoppie \"{{button}}\" klik, of self 'n boodskap skryf.",
-    "loading": "KI aan die werk",
     "check": "'n KI het hierdie boodskap geskryf, ons moedig jou aan om dit te lees en aan te pas om die impak te maksimeer.",
-    "another": "Génereer nog een"
+    "emoji": "Emojis kan nie ingedien word nie. Verwyder hulle om voort te gaan.",
+    "error": "Die KI kon nie die boodskap skryf nie, probeer asseblief weer of skryf dit self.",
+    "loading": "KI aan die werk",
+    "talkingPoint": "Enkele gesprekspunte vir jou",
+    "tip": "Jy kan hier koeëlpunte invoeg vir teksgenerering en op die knoppie \"{{button}}\" klik, of self 'n boodskap skryf.",
+    "too_long": "Jou teks is te lank ({{count}}/{{max}}), maak dit asseblief korter",
+    "wait": "Wag asseblief totdat die KI klaar geskryf het."
   },
   "camera": {
     "start": "start de camera",
@@ -74,9 +79,9 @@
       }
     },
     "confirm": "<0>Weet u het zeker? </0><1>Als u 'Nee' selecteert, zult u niet te weten komen of deze campagne succesvol was, of er meer gezamenlijke actie nodig is om deze campagne te winnen. Als u 'Ja' selecteert, houden we u op de hoogte van deze en onze andere dringende oproepen.</1><2>U kunt zich op elk moment uitschrijven.</2>",
-    "confirmAction": "Wij hebben een bevestigingslink per e-mail naar het volgende adres gestuurd:\n {{email}}\nGelieve de e-mail nu op te halen en op de link te klikken die erin staat (controleer uw spam-map!).\n Alleen dan telt uw actie!\nUw bevestiging is cruciaal voor het politieke gewicht van de actie. Dit garandeert dat er een echt persoon achter elke inzending staat. We wachten op je bevestiging...",
+    "confirmAction": "Haal asseblief nou die e-pos op en klik op die skakel daarin (kontroleer jou rommelpos-lêergids!).\nEers dan sal jou optrede tel!\nJou bevestiging is noodsaaklik vir die politieke gewig van die optrede. Dit waarborg dat daar 'n werklike persoon agter elke indiening is. Ons wag op jou bevestiging...",
     "confirmOptIn": "Vergeet niet uw mailbox te controleren (ook uw spam-map!) en uw e-mailabonnement te bevestigen",
-    "emailSent": "We hebben je een e-mail gestuurd naar {email}!",
+    "emailSent": "Ons het vir jou 'n e-pos gestuur na {{email}}!",
     "implicit": "Verstuur dit formulier om e-mails te ontvangen van {{name}}",
     "intro": "Kom meer te weten over onze campagnes, acties en {{campaign}} updates",
     "opt-in": "Ja, ik wil dat {{partner}} mij via e-mail op de hoogte houdt",
@@ -119,7 +124,7 @@
     },
     "form": {
       "error": {
-        "minimum": "De minimum donatie is {{ampount}}"
+        "minimum": "Die minimum skenking is {{amount}}"
       }
     },
     "frequency": {
@@ -131,7 +136,7 @@
       "each": {
         "monthly": "elke maand",
         "oneoff": "Eenmaal",
-        "weekly": "elk jaar"
+        "weekly": "elke week"
       },
       "feedback": {
         "monthly": "Ik doneer {{amount}} {{frequency}}",
@@ -158,7 +163,7 @@
   },
   "email": {
     "invalid_domain": "{{domain}} kan geen emails ontvangen",
-    "salutation": "Geachte meneer/mevrouw",
+    "salutation": "Geagte heer/mevrou {{target.last_name}}",
     "salutation_female": "Geachte mevrouw {{target.last_name}}",
     "salutation_info": "(de naam zal voor het verzenden worden gezet)",
     "salutation_male": "Geachte heer {{target.last_name}}",
@@ -186,7 +191,7 @@
   },
   "no": "nee",
   "party": "Partij",
-  "party_helper": "Klik op 'n partytjiechip om al sy lede te kies.",
+  "party_helper": "Klik op 'n partytjips om al sy lede te kies",
   "phone": {
     "INVALID_COUNTRY": "landkode ontbreek of is ongeldig",
     "INVALID_LENGTH": "Ongeldige lengte",
@@ -223,7 +228,7 @@
   "salutations": {
     "f": "Geagte Mnr. {{name}}",
     "m": "Geagte Mev. {{name}}",
-    "other": "Andere"
+    "other": "Geagte {{name}}"
   },
   "select_all": "Alles selecteren",
   "select_options": "Jy kan tot kies {{opt}}",
