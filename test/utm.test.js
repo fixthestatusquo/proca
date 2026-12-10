@@ -1,4 +1,4 @@
-import { utm, shareChannel } from "@lib/urlparser";
+import { utm, shareChannel, isShareLanding } from "@lib/urlparser";
 
 const tracking = search => {
   window.history.replaceState({}, "", search ? `/?${search}` : "/");
@@ -100,4 +100,27 @@ test("referrer does not clobber a campaign from the url", () => {
     campaign: "spring",
   });
   delete document.referrer;
+});
+
+test("share landing needs campaign=proca and a channel medium", () => {
+  expect(isShareLanding({ campaign: "proca", medium: "social" })).toBe(true);
+  expect(isShareLanding({ campaign: "proca", medium: "email" })).toBe(true);
+  expect(isShareLanding({ campaign: "proca", medium: "share" })).toBe(true);
+
+  // a third party utm_medium=social link is not one of our shares
+  expect(isShareLanding({ campaign: "spring", medium: "social" })).toBe(false);
+  expect(isShareLanding({ campaign: "", medium: "social" })).toBe(false);
+  expect(isShareLanding({ campaign: "proca", medium: "referrer" })).toBe(
+    false
+  );
+  expect(isShareLanding({ campaign: "proca", medium: "search" })).toBe(false);
+});
+
+test("a shared link opens the share landing", () => {
+  expect(isShareLanding(tracking("utm=proca.facebook.social"))).toBe(true);
+  expect(isShareLanding(tracking("utm=.share.facebook"))).toBe(true);
+  expect(isShareLanding(tracking("utm=spring.facebook.social"))).toBe(false);
+  expect(isShareLanding(tracking("utm_source=facebook&utm_medium=social"))).toBe(
+    false
+  );
 });

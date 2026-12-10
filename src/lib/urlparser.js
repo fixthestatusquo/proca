@@ -83,6 +83,13 @@ const shareChannel = medium => {
   return "social";
 };
 
+const shareChannels = ["social", "email", "share"];
+
+// did the supporter arrive from one of our share links: they always carry the
+// proca campaign (unless the campaign owner overrode it) and a channel medium
+const isShareLanding = utm =>
+  utm.campaign === "proca" && shareChannels.includes(utm.medium);
+
 const socialiseReferrer = (domain, utm) => {
   // this isn't exhaustive, nor meant to be
   if (domain.endsWith("facebook.com")) {
@@ -238,5 +245,6 @@ export {
   displayUrl,
   tokenize,
   shareChannel,
+  isShareLanding,
 };
 export default urlParser;

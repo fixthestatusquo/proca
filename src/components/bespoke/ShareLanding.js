@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import Dialog from "@components/Dialog";
-import Url from "@lib/urlparser";
+import Url, { isShareLanding } from "@lib/urlparser";
 import { useCampaignConfig } from "@hooks/useConfig";
 import { useTranslation } from "react-i18next";
 
@@ -8,8 +8,8 @@ const ShareLanding = () => {
   const [displayed, setDisplayed] = useState(true);
   const body = useRef(null);
   const utm = Url.utm();
-  // share links carry the channel as medium (social/email/share)
-  const landing = ["social", "email", "share"].includes(utm.medium);
+  // our share links carry campaign=proca and a channel medium
+  const landing = isShareLanding(utm);
   const config = useCampaignConfig();
   const { t } = useTranslation();
 

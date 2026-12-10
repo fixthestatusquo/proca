@@ -85,6 +85,12 @@ entirely. See [config.md](config.md).
 `campaign=proca` is a default, not a target — if you want shares attributed to a
 specific campaign, put `utm_campaign=<your-campaign>` in the URL people land on.
 
+Arriving on such a link opens the share landing dialog (`bespoke/ShareLanding.js`,
+`isShareLanding()`): the condition is `campaign=proca` **and** `medium` one of
+`social` / `email` / `share`. Overriding the campaign therefore also stops the
+dialog from triggering, and a third-party `utm_medium=social` link no longer
+qualifies.
+
 ## Legacy share links
 
 Widget 1.x generated `?utm=.share.<platform>`, i.e. `source=share`,
