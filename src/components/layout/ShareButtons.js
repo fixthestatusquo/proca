@@ -88,10 +88,11 @@ export default function ShareAction(props) {
     url.hash = "";
     const params = url.searchParams;
     if (config.component.share?.compact !== false) {
-      params.set("utm", `.share.${medium}`);
+      // the campaign position stays empty, utm() fills it with proca when unset
+      params.set("utm", `.${medium}.share`);
     } else {
-      params.set("utm_source", "share");
-      params.set("utm_medium", medium);
+      params.set("utm_source", medium);
+      params.set("utm_medium", "share");
       //  params.set("utm_campaign", uuid());
       params.set("utm_campaign", "proca");
     }

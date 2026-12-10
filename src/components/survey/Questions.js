@@ -9,7 +9,7 @@ import TextField from "@components/field/TextField";
 import MultiSelectCheckbox from "@components/field/MultiSelect";
 import SingleSelect from "@components/field/SingleSelect";
 import Ranking from "@components/field/Ranking";
-import AITextField from "@components/field/AITextField";
+import AITextField, { surveyLength } from "@components/field/AITextField";
 import SnowflakeTextField from "@components/field/SnowflakeTextField";
 import { useTranslation } from "react-i18next";
 import { hasEmoji } from "@lib/text";
@@ -204,6 +204,8 @@ const TextQuestion = ({ json, form }) => {
   const labelInside = json.title.length <= 30;
   const checkEmoji = json.checkEmoji ?? true; // EUSurvey seems to reject emojis
   const errorMessage = form.formState.errors[json.attributeName]?.message;
+  const length = surveyLength(form.watch(json.attributeName));
+  const tooLong = json.maxCharacters && length > json.maxCharacters;
   const suggestion = t("campaign:survey." + json.id, "");
   return (
     <Box className={classes.elementMarginTop}>
@@ -218,18 +220,28 @@ const TextQuestion = ({ json, form }) => {
         inputProps={{
           maxLength: json.maxCharacters || 100,
         }}
-        validate={value =>
-          !checkEmoji || !hasEmoji(value)
-            ? true
-            : t(
-                "ai.emoji",
-                "Emojis can't be submitted. Remove them to continue."
-              )
-        }
+        error={!!(errorMessage || tooLong)} // red as soon as it's too long
+        // update the error (and its count) while the user is fixing the text
+        onChange={() => errorMessage && form.trigger(json.attributeName)}
+        validate={value => {
+          if (checkEmoji && hasEmoji(value))
+            return t(
+              "ai.emoji",
+              "Emojis can't be submitted. Remove them to continue."
+            );
+          // validate the length in bytes (a line break counts as 2), show the count to the user
+          if (!json.maxCharacters || surveyLength(value) <= json.maxCharacters)
+            return true;
+          return t("ai.too_long", {
+            count: surveyLength(value),
+            max: json.maxCharacters,
+            defaultValue:
+              "Your text is too long ({{count}}/{{max}}), please shorten it",
+          });
+        }}
         helperText={
           errorMessage ||
-          (!labelInside &&
-            `${(form.watch(json.attributeName) || "").length}/${json.maxCharacters || 100} characters`)
+          (!labelInside && `${length}/${json.maxCharacters || 100} characters`)
         }
       />
       {suggestion && (
