@@ -8,7 +8,8 @@ const ShareLanding = () => {
   const [displayed, setDisplayed] = useState(true);
   const body = useRef(null);
   const utm = Url.utm();
-  const landing = utm.source === "share";
+  // share links carry the channel as medium (social/email/share)
+  const landing = ["social", "email", "share"].includes(utm.medium);
   const config = useCampaignConfig();
   const { t } = useTranslation();
 

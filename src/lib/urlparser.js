@@ -75,22 +75,30 @@ const config = prefix => {
   return parse(allowlist, prefix);
 };
 
+// ga-standard channel a share medium belongs to: email/gmail -> email, copy/native -> share, else social
+const shareChannel = medium => {
+  const m = (medium || "").toLowerCase();
+  if (m === "email" || m === "gmail") return "email";
+  if (m === "copy" || m.startsWith("native_")) return "share";
+  return "social";
+};
+
 const socialiseReferrer = (domain, utm) => {
   // this isn't exhaustive, nor meant to be
   if (domain.endsWith("facebook.com")) {
-    utm.source = "social";
-    utm.medium = "facebook";
+    utm.source = "facebook";
+    utm.medium = "social";
     return true;
   }
   if (domain.includes("org.telegram.messenger")) {
-    utm.source = "social";
-    utm.medium = "telegram";
+    utm.source = "telegram";
+    utm.medium = "social";
     return true;
   }
 
   if (domain === "twitter.com" || domain === "t.co") {
-    utm.source = "social";
-    utm.medium = "twitter";
+    utm.source = "twitter";
+    utm.medium = "social";
     return true;
   }
   if (
@@ -98,8 +106,8 @@ const socialiseReferrer = (domain, utm) => {
     domain === "youtube.com" ||
     domain === "www.youtube.com"
   ) {
-    utm.source = "social";
-    utm.medium = "youtube";
+    utm.source = "youtube";
+    utm.medium = "social";
     return true;
   }
   if (
@@ -107,28 +115,28 @@ const socialiseReferrer = (domain, utm) => {
     domain === "com.linkedin.android" ||
     domain === "lnkd.in"
   ) {
-    utm.source = "social";
-    utm.medium = "linkedin";
+    utm.source = "linkedin";
+    utm.medium = "social";
     return true;
   }
   if (domain === "com.google.android.gm" || domain === "mail.google.com") {
-    utm.source = "email";
-    utm.medium = "gmail";
+    utm.source = "gmail";
+    utm.medium = "email";
     return true;
   }
   if (domain === "www.google.com") {
-    utm.source = "search";
-    utm.medium = "google";
+    utm.source = "google";
+    utm.medium = "search";
     return true;
   }
   if (domain === "l.instagram.com") {
-    utm.source = "social";
-    utm.medium = "instagram";
+    utm.source = "instagram";
+    utm.medium = "social";
     return true;
   }
   if (domain === "outlook.live.com") {
-    utm.source = "email";
-    utm.medium = "outlook";
+    utm.source = "outlook";
+    utm.medium = "email";
     return true;
   }
 
@@ -144,7 +152,15 @@ const utm = (record = true) => {
   let shortcut = parse(["utm"]).utm;
   if (shortcut) {
     // instead of having utm_xxx, we can have utm=campaign.source.medium
-    const [campaign, source, medium, content] = shortcut.split(".");
+    let [campaign, source, medium, content] = shortcut.split(".");
+    if (source === "share") {
+      // legacy utm=.share.<platform> had source=share and medium=<platform>
+      [campaign, source, medium] = [
+        campaign || "proca",
+        medium,
+        shareChannel(medium),
+      ];
+    }
     shortcut = { source, medium, campaign, content };
   }
 
@@ -154,21 +170,13 @@ const utm = (record = true) => {
     parse(allowlist, "utm_"),
     parse(allowlist, "mtm_")
   );
-  //mtm_xx is the matomo convention
-  if (!utm.source && utm.campaign) {
-    // some users have (campaign, kwd) instead of (source, campaign)
-    const kwd = parse(["mtm_kwd"]).mtm_kwd;
-    if (kwd) {
-      utm.source = utm.campaign;
-      utm.campaign = kwd;
-    }
-  }
+  //mtm_xx is the matomo convention, it uses the same source/medium axes as utm_*
   if (!utm.source && document.referrer) {
     const u = new URL(document.referrer);
 
-    utm.source = "referrer";
-    utm.medium = u.hostname;
-    utm.campaign = u.hostname + u.pathname;
+    utm.source = u.hostname;
+    utm.medium = "referrer";
+    utm.campaign = utm.campaign || u.hostname + u.pathname;
     socialiseReferrer(u.hostname, utm);
   }
   utm.location = document.location.origin + document.location.pathname;
@@ -219,5 +227,16 @@ const tokenize = (str, values = {}) => {
 };
 
 const urlParser = { utm: utm, data: data, config: config };
-export { utm, data, step, config, isTest, create, parse, displayUrl, tokenize };
+export {
+  utm,
+  data,
+  step,
+  config,
+  isTest,
+  create,
+  parse,
+  displayUrl,
+  tokenize,
+  shareChannel,
+};
 export default urlParser;
