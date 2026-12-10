@@ -9,7 +9,7 @@ import { getMetadata } from "page-metadata-parser";
 import { decodeHtmlEntities, pickOne, tokenize } from "@lib/text";
 import uuid from "@lib/uuid";
 import { addAction } from "@lib/server";
-import Url, { shareChannel } from "@lib/urlparser";
+import Url from "@lib/urlparser";
 import dispatch from "@lib/event";
 import { useTranslation } from "react-i18next";
 import { useCampaignConfig } from "@hooks/useConfig";
@@ -88,10 +88,11 @@ export default function ShareAction(props) {
     url.hash = "";
     const params = url.searchParams;
     if (config.component.share?.compact !== false) {
-      params.set("utm", `proca.${medium}.${shareChannel(medium)}`);
+      // the campaign position stays empty, utm() fills it with proca when unset
+      params.set("utm", `.${medium}.share`);
     } else {
       params.set("utm_source", medium);
-      params.set("utm_medium", shareChannel(medium));
+      params.set("utm_medium", "share");
       //  params.set("utm_campaign", uuid());
       params.set("utm_campaign", "proca");
     }

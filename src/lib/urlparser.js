@@ -75,20 +75,9 @@ const config = prefix => {
   return parse(allowlist, prefix);
 };
 
-// ga-standard channel a share medium belongs to: email/gmail -> email, copy/native -> share, else social
-const shareChannel = medium => {
-  const m = (medium || "").toLowerCase();
-  if (m === "email" || m === "gmail") return "email";
-  if (m === "copy" || m.startsWith("native_")) return "share";
-  return "social";
-};
-
-const shareChannels = ["social", "email", "share"];
-
-// did the supporter arrive from one of our share links: they always carry the
-// proca campaign (unless the campaign owner overrode it) and a channel medium
-const isShareLanding = utm =>
-  utm.campaign === "proca" && shareChannels.includes(utm.medium);
+// to keep organic/paid social traffic (medium=social) apart from traffic arriving
+// through a supporter sharing the page, everything we share carries medium=share
+const isShareLanding = utm => utm.medium === "share";
 
 const socialiseReferrer = (domain, utm) => {
   // this isn't exhaustive, nor meant to be
@@ -162,11 +151,7 @@ const utm = (record = true) => {
     let [campaign, source, medium, content] = shortcut.split(".");
     if (source === "share") {
       // legacy utm=.share.<platform> had source=share and medium=<platform>
-      [campaign, source, medium] = [
-        campaign || "proca",
-        medium,
-        shareChannel(medium),
-      ];
+      [source, medium] = [medium, "share"];
     }
     shortcut = { source, medium, campaign, content };
   }
@@ -177,6 +162,8 @@ const utm = (record = true) => {
     parse(allowlist, "utm_"),
     parse(allowlist, "mtm_")
   );
+  // a share link without a campaign is one of ours
+  if (!utm.campaign && utm.medium === "share") utm.campaign = "proca";
   //mtm_xx is the matomo convention, it uses the same source/medium axes as utm_*
   if (!utm.source && document.referrer) {
     const u = new URL(document.referrer);
@@ -244,7 +231,6 @@ export {
   parse,
   displayUrl,
   tokenize,
-  shareChannel,
   isShareLanding,
 };
 export default urlParser;

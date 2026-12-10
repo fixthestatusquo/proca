@@ -1,47 +1,48 @@
-import { utm, shareChannel, isShareLanding } from "@lib/urlparser";
+import { utm, isShareLanding } from "@lib/urlparser";
 
 const tracking = search => {
   window.history.replaceState({}, "", search ? `/?${search}` : "/");
   return utm();
 };
 
-test("share medium maps to a ga-standard channel", () => {
-  expect(shareChannel("Facebook")).toBe("social");
-  expect(shareChannel("gmail")).toBe("email");
-  expect(shareChannel("Email")).toBe("email");
-  expect(shareChannel("copy")).toBe("share");
-  expect(shareChannel("native_ios")).toBe("share");
-  expect(shareChannel(undefined)).toBe("social");
+test("a share link is source=<platform>, medium=share", () => {
+  expect(tracking("utm=.facebook.share")).toMatchObject({
+    source: "facebook",
+    medium: "share",
+    campaign: "proca",
+  });
 });
 
-test("compact share url is source=<platform>, medium=<channel>", () => {
-  expect(tracking("utm=proca.facebook.social")).toMatchObject({
-    source: "facebook",
-    medium: "social",
+test("no campaign in the url is filled with proca", () => {
+  expect(tracking("utm=.facebook.share")).toMatchObject({ campaign: "proca" });
+  expect(tracking("utm_source=facebook&utm_medium=share")).toMatchObject({
     campaign: "proca",
+  });
+  expect(tracking("utm=.facebook.share&utm_campaign=")).toMatchObject({
+    campaign: "proca",
+  });
+});
+
+test("a campaign in the url is kept", () => {
+  expect(tracking("utm=spring.facebook.share")).toMatchObject({
+    source: "facebook",
+    medium: "share",
+    campaign: "spring",
+  });
+  expect(tracking("utm=.facebook.share&utm_campaign=spring")).toMatchObject({
+    campaign: "spring",
   });
 });
 
 test("legacy utm=.share.<platform> is read as the new format", () => {
   expect(tracking("utm=.share.facebook")).toMatchObject({
     source: "facebook",
-    medium: "social",
+    medium: "share",
     campaign: "proca",
   });
-});
-
-test("legacy share url keeps a campaign if it has one", () => {
-  expect(tracking("utm=spring.share.whatsapp")).toMatchObject({
-    source: "whatsapp",
-    medium: "social",
-    campaign: "spring",
-  });
-});
-
-test("legacy share url maps non social media", () => {
-  expect(tracking("utm=.share.email")).toMatchObject({
-    source: "email",
-    medium: "email",
+  expect(tracking("utm=.share.Email")).toMatchObject({
+    source: "Email",
+    medium: "share",
   });
   expect(tracking("utm=.share.copy")).toMatchObject({
     source: "copy",
@@ -53,11 +54,19 @@ test("legacy share url maps non social media", () => {
   });
 });
 
-test("utm_campaign in the url wins over the legacy campaign", () => {
-  expect(tracking("utm=.share.facebook&utm_campaign=spring")).toMatchObject({
+test("legacy share url keeps a campaign if it has one", () => {
+  expect(tracking("utm=spring.share.whatsapp")).toMatchObject({
+    source: "whatsapp",
+    medium: "share",
+    campaign: "spring",
+  });
+});
+
+test("organic social traffic stays medium=social, without a campaign", () => {
+  expect(tracking("utm_source=facebook&utm_medium=social")).toMatchObject({
     source: "facebook",
     medium: "social",
-    campaign: "spring",
+    campaign: "",
   });
 });
 
@@ -102,24 +111,24 @@ test("referrer does not clobber a campaign from the url", () => {
   delete document.referrer;
 });
 
-test("share landing needs campaign=proca and a channel medium", () => {
-  expect(isShareLanding({ campaign: "proca", medium: "social" })).toBe(true);
-  expect(isShareLanding({ campaign: "proca", medium: "email" })).toBe(true);
+test("share landing triggers on medium=share only", () => {
   expect(isShareLanding({ campaign: "proca", medium: "share" })).toBe(true);
+  expect(isShareLanding({ campaign: "spring", medium: "share" })).toBe(true);
+  expect(isShareLanding({ campaign: "", medium: "share" })).toBe(true);
 
-  // a third party utm_medium=social link is not one of our shares
-  expect(isShareLanding({ campaign: "spring", medium: "social" })).toBe(false);
+  // organic or paid social traffic is not a share
+  expect(isShareLanding({ campaign: "proca", medium: "social" })).toBe(false);
   expect(isShareLanding({ campaign: "", medium: "social" })).toBe(false);
-  expect(isShareLanding({ campaign: "proca", medium: "referrer" })).toBe(
-    false
-  );
-  expect(isShareLanding({ campaign: "proca", medium: "search" })).toBe(false);
+  expect(isShareLanding({ campaign: "proca", medium: "email" })).toBe(false);
+  expect(isShareLanding({ campaign: "proca", medium: "referrer" })).toBe(false);
 });
 
 test("a shared link opens the share landing", () => {
-  expect(isShareLanding(tracking("utm=proca.facebook.social"))).toBe(true);
+  expect(isShareLanding(tracking("utm=.facebook.share"))).toBe(true);
   expect(isShareLanding(tracking("utm=.share.facebook"))).toBe(true);
-  expect(isShareLanding(tracking("utm=spring.facebook.social"))).toBe(false);
+  expect(isShareLanding(tracking("utm_source=facebook&utm_medium=share"))).toBe(
+    true
+  );
   expect(isShareLanding(tracking("utm_source=facebook&utm_medium=social"))).toBe(
     false
   );

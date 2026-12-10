@@ -8,7 +8,7 @@ const ShareLanding = () => {
   const [displayed, setDisplayed] = useState(true);
   const body = useRef(null);
   const utm = Url.utm();
-  // our share links carry campaign=proca and a channel medium
+  // share links carry medium=share, organic social traffic carries medium=social
   const landing = isShareLanding(utm);
   const config = useCampaignConfig();
   const { t } = useTranslation();
