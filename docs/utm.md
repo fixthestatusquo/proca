@@ -60,8 +60,9 @@ common case is just:
 
 Empty positions are fine — keep the dots. The shortcut is shorter, but **not**
 understood by GTM/GA/Matomo directly; it only works because the widget parses it
-and hands the expanded values to the backend. Use the long form if the link is
-also consumed by another analytics tool.
+and hands the expanded values to the backend. If the link is also consumed by
+another analytics tool, either use the long form or expand it there — see
+[Google Analytics and GTM](#google-analytics-and-gtm).
 
 ## Precedence
 
@@ -147,6 +148,125 @@ When no `source` is present, the referring domain is classified:
 The unknown case also sets `campaign=<hostname><pathname>` unless a campaign is
 already known.
 
+## Google Analytics and GTM
+
+GA4 and GTM read the campaign from the landing URL when their tag fires, which is
+**before** the widget finishes loading (it fetches its config from the API). And a
+`utm=.facebook.share` shortcut is not a parameter GA knows anyway. So with the
+default compact format, GA sees the visit but attributes no campaign to it.
+
+This only affects GA/GTM. The backend always receives the expanded
+`source`/`medium`/`campaign` in the action payload.
+
+Also note that the *action* is reported to GA4 independently: the widget pushes
+`{ event: "share", medium: "<platform>", source: "proca" }` onto `dataLayer`, so
+"a supporter shared this" is measurable (consent permitting — see
+[events.md](events.md)). The gap is only the campaign attribution of the
+**recipient** landing on the shared link.
+
+Pick one of the two options below.
+
+### Option A — use the long form for campaigns that need GA
+
+```json
+{ "component": { "share": { "compact": false } } }
+```
+
+Share links then carry `utm_source=facebook&utm_medium=share&utm_campaign=proca`,
+which GA4 parses natively. Nothing else to do. The cost is a longer shared URL,
+which is exactly the trade-off `compact` exists for.
+
+The rest of this section is for campaigns that want short links *and* GA
+attribution.
+
+### Option B — expand the shortcut in GTM
+
+GTM evaluates variables at tag-fire time, so this works whatever the order the
+widget and GA load in. Nothing has to change in the widget.
+
+1. Open the GTM container that loads on the pages embedding the widget
+   (Container → Workspace).
+
+2. **Variables → New → Custom JavaScript.** Name it
+   `cJS - proca page_location` and paste:
+
+    ```js
+    function () {
+      var u = new URL(window.location.href);
+      var s = u.searchParams.get("utm");
+      if (!s) return u.toString();
+      var p = s.split(".");
+      var campaign = p[0];
+      var source = p[1];
+      var medium = p[2];
+      var content = p[3];
+      u.searchParams.delete("utm");
+      if (source === "share") {
+        // legacy utm=.share.<platform>
+        source = p[2];
+        medium = "share";
+        content = undefined;
+      }
+      if (!campaign && medium === "share") campaign = "proca";
+      [
+        ["source", source],
+        ["medium", medium],
+        ["campaign", campaign],
+        ["content", content],
+      ].forEach(function (kv) {
+        if (kv[1]) u.searchParams.set("utm_" + kv[0], kv[1]);
+      });
+      return u.toString();
+    }
+    ```
+
+   Save.
+
+3. Open your **Google tag** (or GA4 Configuration) tag → **Fields to set** →
+   **Add row**:
+
+   | Field name      | Value                           |
+   | --------------- | ------------------------------- |
+   | `page_location` | `{{cJS - proca page_location}}` |
+
+   Save the tag.
+
+4. **Preview** (Tag Assistant) and load a page with `?utm=.facebook.share`. In the
+   GA4 tag's request, the `dl` parameter must read
+   `...?utm_source=facebook&utm_medium=share&utm_campaign=proca`. GA4's DebugView
+   shows the same.
+
+5. **Publish** the container.
+
+6. Verify in GA4 under *Reports → Acquisition → Traffic acquisition*, with
+   session source / medium as the dimension. Campaign attribution is fixed at
+   **session start**, so test with a fresh session (new private window, or wait
+   for the 30 minute timeout).
+
+Caveats:
+
+- If another tag already overrides `page_location`, merge the two rather than
+  adding a second override.
+- Matomo users: the equivalent is `_paq.push(["setCustomUrl", url])` before the
+  first `trackPageView`, or a `mtm_*` rewrite in a Matomo Tag Manager variable.
+- Report data only covers visitors whose consent allows the GA tag to fire —
+  typically well under half the audience in the EU (see [events.md](events.md)).
+
+### What *not* to do
+
+Sending a synthetic `page_view` after load
+(`gtag("event", "page_view", { page_location: ... })`) does get the campaign
+parsed, because GA4 derives it from `page_location`. Don't: it inflates
+pageviews, distorts bounce/engagement metrics, and may still not move the
+session attribution that GA already fixed when the session started.
+
+If what you want is "this supporter shared" inside GA4 rather than campaign
+attribution, use the `dataLayer` event the widget already pushes (`event: share`)
+and register its parameters as event-scoped custom dimensions — no extra tag
+needed, no page-view noise. Remember that in that payload `source` is hardcoded
+to `proca` (the widget marker) and the platform arrives as `medium`, so don't
+confuse it with the `utm_source` axis.
+
 ## Database migration (backend)
 
 The backend stores this in `sources(source, medium, campaign, content)`, unique on
@@ -168,7 +288,8 @@ medium=facebook)` becomes `(facebook, social)` — organic traffic.
   referrer only (`google`/`search`, or the generic hostname rules).
 - `medium=share` is not a canonical GA medium, so GA's default channel grouping
   files it under Referral/Unassigned rather than Social. A custom channel
-  grouping (`medium matches share`) is needed there.
+  grouping (`medium matches share`) is needed there, and the compact format needs
+  the expansion described in [Google Analytics and GTM](#google-analytics-and-gtm).
 - Casing is not normalised: `source` from a share button is `<ButtonName>`
   (`Facebook`) or `email`/`copy`/`native_ios` for the others, while the referrer
   table produces lowercase (`facebook`). Group by `lower(source)` until this is
