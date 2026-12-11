@@ -136,20 +136,6 @@ const src = props => {
     });
   }, [promocode, promocode_phone, bannerid, applied, setConfig]);
 
-  useEffect(() => {
-    if (!bannerid) return;
-    document.querySelectorAll("a[href]").forEach(link => {
-      // TODO: only update the donation link
-      try {
-        const url = new URL(link.href, window.location.origin);
-        url.searchParams.set("BannerID", bannerid);
-        link.href = url.toString();
-      } catch (_e) {
-        console.warn("Malformed URL:", link.href);
-      }
-    });
-  }, [bannerid]);
-
   if (config.test && open)
     return (
       <Grid item xs={12}>
