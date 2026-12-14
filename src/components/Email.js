@@ -1,4 +1,3 @@
-
 import EmailAction from "@components/email/Action";
 import NonEngagement from "@components/email/NonEngagment";
 import TextField from "@components/field/TextField";
@@ -425,9 +424,7 @@ const EmailComponent = props => {
 
   return (
     <Container maxWidth="sm">
-      {config.component.email?.counter && (
-        <ProgressCounter actionPage={props.actionPage} />
-      )}
+      <ProgressCounter actionPage={props.actionPage} />
       <Filter form={form} />
       {selectable && (
         <>
