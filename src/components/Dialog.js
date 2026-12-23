@@ -68,6 +68,7 @@ function OpenDialog(props) {
   //{cloneElement(props.children, { setTitle: setTitle, title: title })}
   return (
     <Dialog
+      id={props.id}
       open={open}
       onClose={handleClose}
       TransitionComponent={Transition}

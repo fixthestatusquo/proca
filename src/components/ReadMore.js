@@ -17,14 +17,17 @@ const ReadMore = ({ dangerouslySet }) => {
   return (
     <Box className="proca-intro" py={2}>
       <Dialog
+        id="proca-readmore"
         dialog={open}
         close={() => setOpen(false)}
         name={t("campaign:title")}
       >
-        <Markdown
-          text={t("campaign:description", "")}
-          dangerouslySet={dangerouslySet}
-        />
+        <Box className="content">
+          <Markdown
+            text={t("campaign:description", "")}
+            dangerouslySet={dangerouslySet}
+          />
+        </Box>
       </Dialog>
       <Markdown
         text={t("campaign:intro", "")}
