@@ -1,8 +1,16 @@
-import { useTranslation } from "react-i18next";
+import Alert from "@components/Alert";
 import useData from "@hooks/useData";
+import Portal from "@material-ui/core/Portal";
 import MailIcon from "@material-ui/icons/MailOutline";
 import { AlertTitle } from "@material-ui/lab";
-import Alert from "@components/Alert";
+import { useTranslation } from "react-i18next";
+
+// A host page can put the entire widget in a stacking context below its header.
+const EmailNotice = props => (
+  <Portal>
+    <Alert autoHideDuration={15000} icon={<MailIcon />} {...props} />
+  </Portal>
+);
 
 const PreviousStepConfirm = props => {
   const { t, i18n } = useTranslation();
@@ -18,18 +26,18 @@ const PreviousStepConfirm = props => {
     (data.privacy === "opt-in" || data.privacy === "opt-in-both")
   ) {
     return (
-      <Alert severity="info" autoHideDuration={15000} icon={<MailIcon />}>
+      <EmailNotice severity="info">
         <ConfirmTitle email={data.email} />
         {t("consent.confirmOptIn")}
-      </Alert>
+      </EmailNotice>
     );
   }
   if (props.email?.confirmAction && (data.privacy || data.privacy === null)) {
     return (
-      <Alert severity="warning" autoHideDuration={15000} icon={<MailIcon />}>
+      <EmailNotice severity="warning">
         <ConfirmTitle email={data.email} />
         {t("consent.confirmAction", { email: data.email })}
-      </Alert>
+      </EmailNotice>
     );
   }
   if (data.privacy) {
