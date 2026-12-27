@@ -1,4 +1,5 @@
 import ConfirmProcessing from "@components/consent/ConfirmProcessing";
+import ConsentProcessing from "@components/consent/Processing";
 import { useCampaignConfig } from "@hooks/useConfig";
 import {
   Button,
@@ -11,11 +12,10 @@ import {
   Radio,
   RadioGroup,
 } from "@material-ui/core";
+import { makeStyles } from "@material-ui/core/styles";
 import { Alert, AlertTitle } from "@material-ui/lab";
 import { useState } from "react";
 import { Trans, useTranslation } from "react-i18next";
-import ConsentProcessing from "@components/consent/Processing";
-import { makeStyles } from "@material-ui/core/styles";
 
 const useStyles = makeStyles(theme => ({
   label: {
@@ -30,12 +30,19 @@ const useStyles = makeStyles(theme => ({
 const RadioConsent = props => {
   const classes = useStyles();
   const { t } = useTranslation();
-  const [value, setValue] = useState(false);
+  const [value, setValue] = useState("");
   const config = useCampaignConfig();
   const {
     formState: { errors },
     register,
   } = props.form;
+  const splitConsent =
+    config.component?.consent?.split &&
+    config.lead?.name &&
+    config.lead.name !== config.org?.name;
+  const consentId = config.actionpage
+    ? `privacy-consent-${config.actionpage}`
+    : "privacy-consent";
   const consentIntro =
     config.component?.consent?.intro === false || props.intro === false
       ? null
@@ -62,59 +69,49 @@ const RadioConsent = props => {
           {consentIntro && (
             <FormLabel
               component="legend"
+              id={`${consentId}-label`}
+              required
               error={typeof errors.privacy === "object"}
             >
-              {consentIntro} *
+              {consentIntro}
             </FormLabel>
           )}
           <RadioGroup
-            aria-label="privacy consent"
+            aria-label={consentIntro ? undefined : "privacy consent"}
+            aria-labelledby={consentIntro ? `${consentId}-label` : undefined}
+            aria-describedby={
+              errors.privacy?.message ? `${consentId}-error` : undefined
+            }
+            aria-invalid={errors.privacy ? true : undefined}
+            aria-required="true"
+            value={value}
             name="privacy"
             onChange={handleChange}
-            required
           >
-            {(!config.component?.consent?.split || coordinator) && (
+            <FormControlLabel
+              value="opt-in"
+              className={classes.label}
+              control={
+                <Radio
+                  color="primary"
+                  {...register("privacy", { required: true })}
+                />
+              }
+              label={t("consent.opt-in", { partner: config.organisation })}
+            />
+            {splitConsent && (
               <FormControlLabel
-                value="opt-in"
-                checked={value === "opt-in"}
+                value="opt-in-both"
                 className={classes.label}
-                control={
-                  <Radio
-                    color="primary"
-                    {...register("privacy", { required: true })}
-                  />
-                }
-                label={t("consent.opt-in", { partner: config.organisation })}
+                control={<Radio {...register("privacy")} color="primary" />}
+                label={t("consent.opt-in-both", {
+                  lead: config.lead.title,
+                  partner: config.organisation,
+                })}
               />
-            )}
-            {config.component?.consent?.split && !coordinator && (
-              <>
-                <FormControlLabel
-                  value="opt-in"
-                  className={classes.label}
-                  checked={value === "opt-in"}
-                  control={
-                    <Radio
-                      color="primary"
-                      {...register("privacy", { required: true })}
-                    />
-                  }
-                  label={t("consent.opt-in", { partner: config.organisation })}
-                />
-                <FormControlLabel
-                  value="opt-in-both"
-                  className={classes.label}
-                  control={<Radio {...register("privacy")} color="primary" />}
-                  label={t("consent.opt-in-both", {
-                    lead: config.lead.title,
-                    partner: config.organisation,
-                  })}
-                />
-              </>
             )}
             <FormControlLabel
               value="opt-out"
-              checked={value === "opt-out"}
               control={
                 <Radio
                   {...register("privacy", {
@@ -126,7 +123,7 @@ const RadioConsent = props => {
               label={t("consent.opt-out")}
             />
             {confirmOptOut && (
-              <Collapse in={value === "opt-out"}>
+              <Collapse in={value === "opt-out"} mountOnEnter unmountOnExit>
                 <Alert severity="warning">
                   <Trans i18nKey="consent.confirm">
                     <AlertTitle>Sure?</AlertTitle>
@@ -140,7 +137,11 @@ const RadioConsent = props => {
               </Collapse>
             )}
           </RadioGroup>
-          <FormHelperText>{errors?.privacy?.message}</FormHelperText>
+          {errors.privacy?.message && (
+            <FormHelperText id={`${consentId}-error`} role="alert">
+              {errors.privacy.message}
+            </FormHelperText>
+          )}
         </FormControl>
         <ConfirmProcessing form={props.form} />
       </Grid>

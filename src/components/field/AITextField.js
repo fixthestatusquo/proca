@@ -1,16 +1,14 @@
-import { useEffect, useRef, useState } from "react";
-
-import { useTranslation } from "react-i18next";
-import { useCampaignConfig } from "@hooks/useConfig";
-import { FormLabel, Grid, Button, CircularProgress } from "@material-ui/core";
 import TextField from "@components/field/TextField";
-import AIIcon from "../../images/AI";
-import SvgIcon from "@material-ui/core/SvgIcon";
-import { useTheme } from "@material-ui/core/styles";
-import Alert from "@material-ui/lab/Alert";
+import { useCampaignConfig } from "@hooks/useConfig";
 import dispatch from "@lib/event";
 import { hasEmoji } from "@lib/text";
-import { makeStyles } from "@material-ui/core/styles";
+import { Button, CircularProgress, FormLabel, Grid } from "@material-ui/core";
+import SvgIcon from "@material-ui/core/SvgIcon";
+import { makeStyles, useTheme } from "@material-ui/core/styles";
+import Alert from "@material-ui/lab/Alert";
+import { useEffect, useRef, useState } from "react";
+import { useTranslation } from "react-i18next";
+import AIIcon from "../../images/AI";
 
 // length as EUSurvey might count it, the strictest version: UTF-8 bytes (ä, é, č... are 2 bytes)
 // with every line break as \r\n (2 bytes), the way the browser submits a textarea
@@ -234,6 +232,9 @@ const Comment = ({
 
   const text = form.watch(name) || "";
   const labelInside = label.length <= 30;
+  const labelId = labelInside
+    ? undefined
+    : `proca-${config.actionpage ?? "field"}-${name}-label`;
 
   const fieldError = form.formState.errors[name];
 
@@ -249,6 +250,7 @@ const Comment = ({
         {!labelInside && (
           <FormLabel
             component="legend"
+            id={labelId}
             required={required}
             style={{ color: fieldError ? theme.palette.error.main : undefined }}
           >
@@ -260,6 +262,7 @@ const Comment = ({
           form={form}
           name={name}
           multiline
+          inputProps={{ "aria-labelledby": labelId }}
           required={required}
           label={labelInside ? label : ""}
           maxRows="10"
