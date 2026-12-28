@@ -82,6 +82,23 @@ describe("consent radio", () => {
     expect(radios()).toHaveLength(2); // opt-in + opt-out
   });
 
+  it("keeps a single selection when changing a split choice", () => {
+    config = baseConfig({ split: true, intro: false });
+    const { getByRole } = render(<Harness />);
+    const group = getByRole("radiogroup", { name: "privacy consent" });
+    expect(group).not.toHaveAttribute("aria-labelledby");
+
+    const [partner, both, neither] = radios();
+    fireEvent.click(both);
+    expect(both).toBeChecked();
+    fireEvent.click(neither);
+    expect(neither).toBeChecked();
+    fireEvent.click(getByRole("button"));
+    expect(partner).toBeChecked();
+    expect(both).not.toBeChecked();
+    expect(neither).not.toBeChecked();
+  });
+
   it("shows both opt-ins for a supporting org", () => {
     config = baseConfig({ split: true });
     render(<Harness />);

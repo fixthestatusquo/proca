@@ -1,9 +1,8 @@
-import { useState, useEffect } from "react";
-
-import { useTranslation } from "react-i18next";
-import { useCampaignConfig } from "@hooks/useConfig";
-import { FormLabel, Grid, Button, } from "@material-ui/core";
 import TextField from "@components/field/TextField";
+import { useCampaignConfig } from "@hooks/useConfig";
+import { Button, FormLabel, Grid } from "@material-ui/core";
+import { useEffect, useState } from "react";
+import { useTranslation } from "react-i18next";
 
 const Comment = ({
   form,
@@ -51,8 +50,7 @@ const Comment = ({
     };
 
     try {
-      let url =
-        loaders.url || `https://${config.campaign.name}.proca.app/`;
+      let url = loaders.url || `https://${config.campaign.name}.proca.app/`;
       if (loaders.url === false) return null;
       if (loaders.appendLocale === true) url += lang;
 
@@ -73,16 +71,24 @@ const Comment = ({
   };
 
   const labelInside = label.length <= 30;
+  const labelId = labelInside
+    ? undefined
+    : `proca-${config.actionpage ?? "field"}-${name}-label`;
 
   return (
     <>
       <Grid item xs={12} className={classField}>
-        {!labelInside && <FormLabel component="legend">{label}</FormLabel>}
+        {!labelInside && (
+          <FormLabel component="legend" id={labelId}>
+            {label}
+          </FormLabel>
+        )}
 
         <TextField
           form={form}
           name={name}
           multiline
+          inputProps={{ "aria-labelledby": labelId }}
           label={labelInside && label}
           maxRows="10"
           required={
