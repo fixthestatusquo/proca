@@ -60,7 +60,7 @@ const nextStep = (value, steps) => {
       500000, 1000000, 1200000, 1500000, 2000000, 5000000,
     ];
   }
-  let next = 1;
+  let next = (Math.floor(value / 1000000) + 1) * 1000000;
   steps.some(step => {
     if (value < step) {
       next = step;
@@ -151,7 +151,7 @@ export default function Progress(props) {
       {/* biome-ignore lint/correctness/useUniqueElementIds: Single global instance, unique ID guaranteed */}
       <div className={classes.root} ref={ref} id="action-progress-label">
         <span className="count">{countResult.res}</span>
-        {countResult.usedKey !== "progress" && (
+        {Number.isFinite(goal) && countResult.usedKey !== "progress" && (
           <span className="goal">
             {t([`progressGoal.${actionName}`, "progressGoal.default"], {
               goal: formatNumber(goal, separator),
