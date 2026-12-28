@@ -1,14 +1,14 @@
-import { useMemo } from "react";
-import {
-  StylesProvider,
-  createGenerateClassName,
-  createTheme,
-  ThemeProvider,
-} from "@material-ui/core/styles";
-import { makeStyles, createStyles } from "@material-ui/core";
 //import CssBaseline from '@material-ui/core/ScopedCssBaseline';
 //import ScopedCssBaseline from '@material-ui/core/ScopedCssBaseline';
 import { useLayout } from "@hooks/useLayout";
+import { createStyles, makeStyles } from "@material-ui/core";
+import {
+  createGenerateClassName,
+  createTheme,
+  StylesProvider,
+  ThemeProvider,
+} from "@material-ui/core/styles";
+import { useMemo } from "react";
 
 const generateClassName = createGenerateClassName({
   disableGlobal: false,
@@ -63,7 +63,8 @@ export default function ProcaStyle(props) {
           htmlFontSize: Number.parseInt(
             window
               .getComputedStyle(document.getElementsByTagName("html")[0], null)
-              .getPropertyValue("font-size"), 10
+              .getPropertyValue("font-size"),
+            10
           ), // get the actual font size
           //    fontFamily: `-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif`,
           //    fontSize: 14,
@@ -72,9 +73,6 @@ export default function ProcaStyle(props) {
           MuiSnackbar: {
             anchorOriginTopCenter: {
               top: layout.snackTop && `${layout.snackTop}px!important`,
-            },
-            root: {
-              zIndex: 30003,
             },
           },
           MuiContainer: {
